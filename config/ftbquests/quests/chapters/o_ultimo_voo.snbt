@@ -11,7 +11,7 @@
 		{
 			description: [
 				"Com o True Ending, a dragoa tem novos ataques, fases e uma trilha sonora à altura. Não é a luta que você lembra."
-				"Kit sugerido: balde de água para as quedas, flechas para os cristais e maçãs douradas para os sustos. A tarefa só confere a mochila; ir ou não ir é decisão sua."
+				"Kit sugerido: balde de água para as quedas, flechas para os cristais e maçãs douradas para os sustos."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -26,29 +26,29 @@
 			size: 1.0d
 			subtitle: "&bA — Aprendizado"
 			tasks: [
-				{
-					consume_items: false
-					id: "7A18200000000001"
-					item: "minecraft:water_bucket"
-					match_nbt: false
-					type: "item"
-				}
-				{
-					consume_items: false
-					count: 64L
-					id: "7A18200000000002"
-					item: "minecraft:arrow"
-					match_nbt: false
-					type: "item"
-				}
-				{
-					consume_items: false
-					count: 2L
-					id: "7A18200000000003"
-					item: "minecraft:golden_apple"
-					match_nbt: false
-					type: "item"
-				}
+			{
+				consume_items: false
+				id: "7A18200000000001"
+				item: "minecraft:water_bucket"
+				match_nbt: false
+				type: "item"
+			}
+			{
+				consume_items: false
+				count: 64L
+				id: "7A18200000000002"
+				item: "minecraft:arrow"
+				match_nbt: false
+				type: "item"
+			}
+			{
+				consume_items: false
+				count: 2L
+				id: "7A18200000000003"
+				item: "minecraft:golden_apple"
+				match_nbt: false
+				type: "item"
+			}
 			]
 			title: "&eAntes de pular"
 			x: 0.0d
@@ -58,7 +58,7 @@
 			dependencies: ["7A18100000000001"]
 			description: [
 				"O céu do End fica em silêncio. Seja qual for o seu jeito de jogar, isto é uma história para contar na volta."
-				"O marco usa o avanço do True Ending: quem já venceu não precisa repetir. O resto do livro continua aberto antes e depois deste combate."
+				"O resto do livro continua aberto antes e depois deste combate."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -87,7 +87,6 @@
 			dependencies: ["7A18100000000002"]
 			description: [
 				"Recolha o sopro da dragoa em garrafas de vidro durante o combate. Serve para poções persistentes e para contar vantagem."
-				"A tarefa registra posse, sem consumir: troca e presente também valem."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -117,7 +116,6 @@
 			dependencies: ["7A18100000000002"]
 			description: [
 				"O ovo teleporta quando tocado. Um pistão ou uma tocha embaixo resolvem. Fica lindo sobre a lareira."
-				"A tarefa registra posse, sem consumir: troca e presente também valem."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -147,7 +145,6 @@
 			dependencies: ["7A18100000000004"]
 			description: [
 				"Quatro cristais em volta do portal de saída chamam a dragoa de volta. Para quem achou pouco."
-				"A tarefa detecta um cristal colocado sobre a rocha-mãe."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false

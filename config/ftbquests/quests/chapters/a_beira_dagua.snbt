@@ -223,7 +223,6 @@
 		{
 			description: [
 				"Com o Tide, cada rio, lago, caverna e oceano tem seus próprios peixes, e clima, hora e profundidade mudam o que morde."
-				"Qualquer vara de pesca serve para começar."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -252,7 +251,6 @@
 			dependencies: ["7A07100000000001"]
 			description: [
 				"O primeiro peixe do dia. Daqui em diante é paciência, isca e conversa fiada na beira d'água."
-				"O marco detecta a fisgada de verdade."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -281,7 +279,6 @@
 			dependencies: ["7A07100000000001"]
 			description: [
 				"Iscas aceleram a fisgada e algumas atraem peixes específicos. Elas vão no compartimento da vara, pela mesa de pesca."
-				"Qualquer isca do Tide conta."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -309,7 +306,6 @@
 		{
 			description: [
 				"O diário do Tide registra cada espécie, onde vive e do que gosta. A grade abaixo resume o que cada peixe pede; o diário guarda os recordes."
-				"A tarefa registra posse, sem consumir: troca e presente também valem."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -338,7 +334,6 @@
 			dependencies: ["7A07100000000004"]
 			description: [
 				"Metade das espécies registradas. Você já sabe ler a água melhor que muita gaivota."
-				"O marco usa o avanço do próprio Tide."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -367,7 +362,6 @@
 			dependencies: ["7A07100000000005"]
 			description: [
 				"Todas as espécies, de todos os lugares. Um projeto para muitas estações, sem pressa nenhuma."
-				"Usa o avanço do próprio Tide. Nada no livro depende disso."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -396,7 +390,6 @@
 		{
 			description: [
 				"Na mesa de pesca você troca linha, anzol e boia da vara e guarda iscas nela."
-				"A tarefa registra posse, sem consumir: troca e presente também valem."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -425,7 +418,6 @@
 			dependencies: ["7A07100000000007"]
 			description: [
 				"Linhas e anzóis mudam o comportamento da vara: mais sorte, mais alcance, resistência a lava. Boias são só charme, e charme conta."
-				"A tarefa pede uma linha e um anzol básicos."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -462,7 +454,6 @@
 		{
 			description: [
 				"Às vezes o que vem na linha não é peixe. Caixotes trazem materiais e surpresas do fundo."
-				"A tarefa detecta o caixote fisgado."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -491,7 +482,6 @@
 		{
 			description: [
 				"Peixes lendários existem, por mais que ninguém acredite na sua história. O diário dá pistas de onde e quando."
-				"A tarefa detecta a fisgada de qualquer lendário."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -520,7 +510,6 @@
 		{
 			description: [
 				"Um expositor para pendurar a melhor pescaria na parede da sala. Tamanho do peixe a critério do narrador."
-				"A tarefa registra posse, sem consumir: troca e presente também valem."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -608,7 +597,6 @@
 			description: [
 				"&3Onde:&r Em água doce, acima de Y 40."
 				"&3Clima:&r prefere águas frias; aparece mais em biomas assim."
-				"A tarefa registra a posse do peixe, sem consumir: pode soltá-lo ou cozinhá-lo depois."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -637,7 +625,6 @@
 			description: [
 				"&3Onde:&r Em água doce, acima de Y 40."
 				"&3Clima:&r prefere águas amenas; aparece mais em biomas assim."
-				"A tarefa registra a posse do peixe, sem consumir: pode soltá-lo ou cozinhá-lo depois."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -666,7 +653,6 @@
 			description: [
 				"&3Onde:&r Em água doce, acima de Y 40."
 				"&3Clima:&r prefere águas amenas; aparece mais em biomas assim."
-				"A tarefa registra a posse do peixe, sem consumir: pode soltá-lo ou cozinhá-lo depois."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -695,7 +681,6 @@
 			description: [
 				"&3Onde:&r Em água doce, acima de Y 40."
 				"&3Clima:&r prefere águas amenas; aparece mais em biomas assim."
-				"A tarefa registra a posse do peixe, sem consumir: pode soltá-lo ou cozinhá-lo depois."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -725,7 +710,6 @@
 				"&3Onde:&r Em água doce, acima de Y 40."
 				"&3Quando:&r das 0h às 18h."
 				"&3Clima:&r prefere águas amenas; aparece mais em biomas assim."
-				"A tarefa registra a posse do peixe, sem consumir: pode soltá-lo ou cozinhá-lo depois."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -754,7 +738,6 @@
 			description: [
 				"&3Onde:&r Em água doce, acima de Y 40."
 				"&3Clima:&r prefere águas amenas; aparece mais em biomas assim."
-				"A tarefa registra a posse do peixe, sem consumir: pode soltá-lo ou cozinhá-lo depois."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -783,7 +766,6 @@
 			description: [
 				"&3Onde:&r Em água doce, acima de Y 40."
 				"&3Clima:&r prefere águas frias; aparece mais em biomas assim."
-				"A tarefa registra a posse do peixe, sem consumir: pode soltá-lo ou cozinhá-lo depois."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -812,7 +794,6 @@
 			description: [
 				"&3Onde:&r Em água doce, acima de Y 40."
 				"&3Clima:&r prefere águas frias; aparece mais em biomas assim."
-				"A tarefa registra a posse do peixe, sem consumir: pode soltá-lo ou cozinhá-lo depois."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -841,7 +822,6 @@
 			description: [
 				"&3Onde:&r Em água doce, acima de Y 40."
 				"&3Clima:&r prefere águas amenas; aparece mais em biomas assim."
-				"A tarefa registra a posse do peixe, sem consumir: pode soltá-lo ou cozinhá-lo depois."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -870,7 +850,6 @@
 			description: [
 				"&3Onde:&r Em água doce, acima de Y 40."
 				"&3Clima:&r prefere águas amenas; aparece mais em biomas assim."
-				"A tarefa registra a posse do peixe, sem consumir: pode soltá-lo ou cozinhá-lo depois."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -900,7 +879,6 @@
 				"&3Onde:&r Em água doce, acima de Y 40."
 				"&3Quando:&r das 3h às 21h."
 				"&3Clima:&r prefere águas amenas; aparece mais em biomas assim."
-				"A tarefa registra a posse do peixe, sem consumir: pode soltá-lo ou cozinhá-lo depois."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -930,7 +908,6 @@
 				"&3Onde:&r Em água doce, acima de Y 40."
 				"&3Quando:&r das 18h às 6h."
 				"&3Clima:&r prefere águas quentes; aparece mais em biomas assim."
-				"A tarefa registra a posse do peixe, sem consumir: pode soltá-lo ou cozinhá-lo depois."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -959,7 +936,6 @@
 			description: [
 				"&3Onde:&r Em água doce, acima de Y 40."
 				"&3Clima:&r prefere águas quentes; aparece mais em biomas assim."
-				"A tarefa registra a posse do peixe, sem consumir: pode soltá-lo ou cozinhá-lo depois."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -989,7 +965,6 @@
 				"&3Onde:&r Em água doce, acima de Y 40."
 				"&3Quando:&r das 15h às 10h."
 				"&3Clima:&r prefere águas frias; aparece mais em biomas assim."
-				"A tarefa registra a posse do peixe, sem consumir: pode soltá-lo ou cozinhá-lo depois."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -1017,7 +992,6 @@
 		{
 			description: [
 				"&3Onde:&r Em água doce de selvas ou de pântanos, acima de Y 40."
-				"A tarefa registra a posse do peixe, sem consumir: pode soltá-lo ou cozinhá-lo depois."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -1045,7 +1019,6 @@
 		{
 			description: [
 				"&3Onde:&r Em água doce de bosques de cerejeiras, acima de Y 40."
-				"A tarefa registra a posse do peixe, sem consumir: pode soltá-lo ou cozinhá-lo depois."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -1073,7 +1046,6 @@
 		{
 			description: [
 				"&3Onde:&r Em qualquer água de biomas gelados ou nevados, acima de Y 40."
-				"A tarefa registra a posse do peixe, sem consumir: pode soltá-lo ou cozinhá-lo depois."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -1102,7 +1074,6 @@
 			description: [
 				"&3Onde:&r Em água doce de desertos e badlands, acima de Y 40."
 				"&3Quando:&r das 18h às 6h."
-				"A tarefa registra a posse do peixe, sem consumir: pode soltá-lo ou cozinhá-lo depois."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -1131,7 +1102,6 @@
 			description: [
 				"&3Onde:&r Em água doce de desertos e badlands, acima de Y 40."
 				"&3Quando:&r das 15h às 9h."
-				"A tarefa registra a posse do peixe, sem consumir: pode soltá-lo ou cozinhá-lo depois."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -1159,7 +1129,6 @@
 		{
 			description: [
 				"&3Onde:&r Em água doce de pântanos, acima de Y 40."
-				"A tarefa registra a posse do peixe, sem consumir: pode soltá-lo ou cozinhá-lo depois."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -1188,7 +1157,6 @@
 			description: [
 				"&3Onde:&r Em água doce, acima de Y 40."
 				"&3Clima:&r prefere águas frias; aparece mais em biomas assim."
-				"A tarefa registra a posse do peixe, sem consumir: pode soltá-lo ou cozinhá-lo depois."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -1218,7 +1186,6 @@
 				"&3Onde:&r Em água doce de rios, acima de Y 40."
 				"&3Quando:&r das 17h às 8h."
 				"&3Clima:&r prefere águas quentes e quase não aparece fora delas."
-				"A tarefa registra a posse do peixe, sem consumir: pode soltá-lo ou cozinhá-lo depois."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -1248,7 +1215,6 @@
 				"&3Onde:&r Em água doce, acima de Y 40."
 				"&3Quando:&r das 18h às 7h."
 				"&3Clima:&r prefere águas frias e quase não aparece fora delas."
-				"A tarefa registra a posse do peixe, sem consumir: pode soltá-lo ou cozinhá-lo depois."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -1277,7 +1243,6 @@
 			description: [
 				"&3Onde:&r Em água salgada, acima de Y 40."
 				"&3Clima:&r prefere águas frias; aparece mais em biomas assim."
-				"A tarefa registra a posse do peixe, sem consumir: pode soltá-lo ou cozinhá-lo depois."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -1306,7 +1271,6 @@
 			description: [
 				"&3Onde:&r Em água salgada, acima de Y 40."
 				"&3Clima:&r prefere águas quentes; aparece mais em biomas assim."
-				"A tarefa registra a posse do peixe, sem consumir: pode soltá-lo ou cozinhá-lo depois."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -1335,7 +1299,6 @@
 			description: [
 				"&3Onde:&r Em água salgada, acima de Y 40."
 				"&3Clima:&r prefere águas amenas; aparece mais em biomas assim."
-				"A tarefa registra a posse do peixe, sem consumir: pode soltá-lo ou cozinhá-lo depois."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -1364,7 +1327,6 @@
 			description: [
 				"&3Onde:&r Em água salgada, acima de Y 40."
 				"&3Clima:&r prefere águas amenas; aparece mais em biomas assim."
-				"A tarefa registra a posse do peixe, sem consumir: pode soltá-lo ou cozinhá-lo depois."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -1393,7 +1355,6 @@
 			description: [
 				"&3Onde:&r Em água salgada, acima de Y 40."
 				"&3Clima:&r prefere águas amenas; aparece mais em biomas assim."
-				"A tarefa registra a posse do peixe, sem consumir: pode soltá-lo ou cozinhá-lo depois."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -1422,7 +1383,6 @@
 			description: [
 				"&3Onde:&r Em água salgada, acima de Y 40."
 				"&3Clima:&r prefere águas frias; aparece mais em biomas assim."
-				"A tarefa registra a posse do peixe, sem consumir: pode soltá-lo ou cozinhá-lo depois."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -1451,7 +1411,6 @@
 			description: [
 				"&3Onde:&r Em água salgada, acima de Y 40."
 				"&3Clima:&r prefere águas frias; aparece mais em biomas assim."
-				"A tarefa registra a posse do peixe, sem consumir: pode soltá-lo ou cozinhá-lo depois."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -1480,7 +1439,6 @@
 			description: [
 				"&3Onde:&r Em água salgada de praias e costas pedregosas, acima de Y 40."
 				"&3Clima:&r prefere águas amenas; aparece mais em biomas assim."
-				"A tarefa registra a posse do peixe, sem consumir: pode soltá-lo ou cozinhá-lo depois."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -1509,7 +1467,6 @@
 			description: [
 				"&3Onde:&r Em água salgada, acima de Y 40."
 				"&3Clima:&r prefere águas amenas; aparece mais em biomas assim."
-				"A tarefa registra a posse do peixe, sem consumir: pode soltá-lo ou cozinhá-lo depois."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -1538,7 +1495,6 @@
 			description: [
 				"&3Onde:&r Em água salgada, acima de Y 40."
 				"&3Clima:&r prefere águas quentes; aparece mais em biomas assim."
-				"A tarefa registra a posse do peixe, sem consumir: pode soltá-lo ou cozinhá-lo depois."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -1567,7 +1523,6 @@
 			description: [
 				"&3Onde:&r Em água salgada, acima de Y 40."
 				"&3Clima:&r prefere águas quentes; aparece mais em biomas assim."
-				"A tarefa registra a posse do peixe, sem consumir: pode soltá-lo ou cozinhá-lo depois."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -1596,7 +1551,6 @@
 			description: [
 				"&3Onde:&r Em água salgada, acima de Y 40."
 				"&3Clima:&r prefere águas quentes; aparece mais em biomas assim."
-				"A tarefa registra a posse do peixe, sem consumir: pode soltá-lo ou cozinhá-lo depois."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -1625,7 +1579,6 @@
 			description: [
 				"&3Onde:&r Em água salgada, acima de Y 40."
 				"&3Clima:&r prefere águas quentes; aparece mais em biomas assim."
-				"A tarefa registra a posse do peixe, sem consumir: pode soltá-lo ou cozinhá-lo depois."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -1654,7 +1607,6 @@
 			description: [
 				"&3Onde:&r Em água salgada, acima de Y 40."
 				"&3Clima:&r prefere águas quentes; aparece mais em biomas assim."
-				"A tarefa registra a posse do peixe, sem consumir: pode soltá-lo ou cozinhá-lo depois."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -1682,7 +1634,6 @@
 		{
 			description: [
 				"&3Onde:&r Em qualquer água de ilhas de cogumelos, acima de Y 40."
-				"A tarefa registra a posse do peixe, sem consumir: pode soltá-lo ou cozinhá-lo depois."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -1711,7 +1662,6 @@
 			description: [
 				"&3Onde:&r Em água salgada, acima de Y 40."
 				"&3Clima:&r prefere águas quentes; aparece mais em biomas assim."
-				"A tarefa registra a posse do peixe, sem consumir: pode soltá-lo ou cozinhá-lo depois."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -1740,7 +1690,6 @@
 			description: [
 				"&3Onde:&r Em qualquer água, dentro de monumentos oceânicos."
 				"Pesque na água de dentro do monumento, não no mar em volta. Cuidado com os guardiões."
-				"A tarefa registra a posse do peixe, sem consumir: pode soltá-lo ou cozinhá-lo depois."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -1770,7 +1719,6 @@
 				"&3Onde:&r Em água salgada, acima de Y 40."
 				"&3Quando:&r das 17h às 23h e das 4h às 9h."
 				"&3Clima:&r prefere águas amenas e quase não aparece fora delas."
-				"A tarefa registra a posse do peixe, sem consumir: pode soltá-lo ou cozinhá-lo depois."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -1799,7 +1747,6 @@
 			description: [
 				"&3Onde:&r Em água salgada, acima de Y 40."
 				"&3Quando:&r na lua minguante gibosa ou na lua crescente gibosa."
-				"A tarefa registra a posse do peixe, sem consumir: pode soltá-lo ou cozinhá-lo depois."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -1828,7 +1775,6 @@
 			description: [
 				"&3Onde:&r Em água salgada, acima de Y 40."
 				"&3Quando:&r na lua nova."
-				"A tarefa registra a posse do peixe, sem consumir: pode soltá-lo ou cozinhá-lo depois."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -1857,7 +1803,6 @@
 			description: [
 				"&3Onde:&r Em água salgada, acima de Y 40."
 				"&3Quando:&r na lua minguante ou na lua crescente."
-				"A tarefa registra a posse do peixe, sem consumir: pode soltá-lo ou cozinhá-lo depois."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -1886,7 +1831,6 @@
 			description: [
 				"&3Onde:&r Em água salgada, acima de Y 40."
 				"&3Quando:&r no quarto crescente."
-				"A tarefa registra a posse do peixe, sem consumir: pode soltá-lo ou cozinhá-lo depois."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -1916,7 +1860,6 @@
 				"&3Onde:&r Em água salgada, acima de Y 40."
 				"&3Quando:&r das 5h às 18h, na lua cheia."
 				"Pesca de dia, mas conta a fase da lua daquele dia: confira no calendário lunar."
-				"A tarefa registra a posse do peixe, sem consumir: pode soltá-lo ou cozinhá-lo depois."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -1945,7 +1888,6 @@
 			description: [
 				"&3Onde:&r Em água salgada, acima de Y 40."
 				"&3Quando:&r no quarto minguante."
-				"A tarefa registra a posse do peixe, sem consumir: pode soltá-lo ou cozinhá-lo depois."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -1976,7 +1918,6 @@
 				"&3Quando:&r das 19h às 5h, com chuva ou tempestade."
 				"&3Clima:&r prefere águas quentes e quase não aparece fora delas."
 				"Noite, chuva e oceano profundo ao mesmo tempo: o rádio meteorológico avisa quando o tempo vira."
-				"A tarefa registra a posse do peixe, sem consumir: pode soltá-lo ou cozinhá-lo depois."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -2006,7 +1947,6 @@
 				"&3Onde:&r Em água salgada de oceanos profundos, acima de Y 40."
 				"&3Quando:&r das 19h às 5h, na lua cheia."
 				"Uma noite de lua cheia sobre oceano profundo. O calendário lunar mostra a fase."
-				"A tarefa registra a posse do peixe, sem consumir: pode soltá-lo ou cozinhá-lo depois."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -2034,7 +1974,6 @@
 		{
 			description: [
 				"&3Onde:&r Em qualquer água, entre Y -30 e Y 40."
-				"A tarefa registra a posse do peixe, sem consumir: pode soltá-lo ou cozinhá-lo depois."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -2062,7 +2001,6 @@
 		{
 			description: [
 				"&3Onde:&r Em qualquer água, entre Y -45 e Y 40."
-				"A tarefa registra a posse do peixe, sem consumir: pode soltá-lo ou cozinhá-lo depois."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -2090,7 +2028,6 @@
 		{
 			description: [
 				"&3Onde:&r Em qualquer água, abaixo de Y 30."
-				"A tarefa registra a posse do peixe, sem consumir: pode soltá-lo ou cozinhá-lo depois."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -2118,7 +2055,6 @@
 		{
 			description: [
 				"&3Onde:&r Em qualquer água, abaixo de Y 10."
-				"A tarefa registra a posse do peixe, sem consumir: pode soltá-lo ou cozinhá-lo depois."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -2146,7 +2082,6 @@
 		{
 			description: [
 				"&3Onde:&r Em qualquer água, abaixo de Y -20."
-				"A tarefa registra a posse do peixe, sem consumir: pode soltá-lo ou cozinhá-lo depois."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -2174,7 +2109,6 @@
 		{
 			description: [
 				"&3Onde:&r Em qualquer água, entre Y -20 e Y 40."
-				"A tarefa registra a posse do peixe, sem consumir: pode soltá-lo ou cozinhá-lo depois."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -2202,7 +2136,6 @@
 		{
 			description: [
 				"&3Onde:&r Em qualquer água, abaixo de Y 35."
-				"A tarefa registra a posse do peixe, sem consumir: pode soltá-lo ou cozinhá-lo depois."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -2230,7 +2163,6 @@
 		{
 			description: [
 				"&3Onde:&r Em qualquer água de cavernas de espeleotemas, abaixo de Y 40."
-				"A tarefa registra a posse do peixe, sem consumir: pode soltá-lo ou cozinhá-lo depois."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -2258,7 +2190,6 @@
 		{
 			description: [
 				"&3Onde:&r Em qualquer água, entre Y -50 e Y 40."
-				"A tarefa registra a posse do peixe, sem consumir: pode soltá-lo ou cozinhá-lo depois."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -2286,7 +2217,6 @@
 		{
 			description: [
 				"&3Onde:&r Em qualquer água, abaixo de Y 50."
-				"A tarefa registra a posse do peixe, sem consumir: pode soltá-lo ou cozinhá-lo depois."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -2314,7 +2244,6 @@
 		{
 			description: [
 				"&3Onde:&r Em qualquer água, abaixo de Y 20."
-				"A tarefa registra a posse do peixe, sem consumir: pode soltá-lo ou cozinhá-lo depois."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -2342,7 +2271,6 @@
 		{
 			description: [
 				"&3Onde:&r Em qualquer água, abaixo de Y -20."
-				"A tarefa registra a posse do peixe, sem consumir: pode soltá-lo ou cozinhá-lo depois."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -2370,7 +2298,6 @@
 		{
 			description: [
 				"&3Onde:&r Em qualquer água, abaixo de Y 10."
-				"A tarefa registra a posse do peixe, sem consumir: pode soltá-lo ou cozinhá-lo depois."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -2398,7 +2325,6 @@
 		{
 			description: [
 				"&3Onde:&r Em qualquer água, abaixo de Y 30."
-				"A tarefa registra a posse do peixe, sem consumir: pode soltá-lo ou cozinhá-lo depois."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -2426,7 +2352,6 @@
 		{
 			description: [
 				"&3Onde:&r Em qualquer água, abaixo de Y 5."
-				"A tarefa registra a posse do peixe, sem consumir: pode soltá-lo ou cozinhá-lo depois."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -2455,7 +2380,6 @@
 			description: [
 				"&3Onde:&r Em qualquer água, abaixo de Y -20."
 				"Guarde uma: clicar com ela na bedrock faz a enguia comer o bloco. É assim que se abre caminho até o vazio do Overworld."
-				"A tarefa registra a posse do peixe, sem consumir: pode soltá-lo ou cozinhá-lo depois."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -2483,7 +2407,6 @@
 		{
 			description: [
 				"&3Onde:&r Em qualquer água da Escuridão Profunda ou de cidades ancestrais, abaixo de Y 30."
-				"A tarefa registra a posse do peixe, sem consumir: pode soltá-lo ou cozinhá-lo depois."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -2512,7 +2435,6 @@
 			description: [
 				"&3Onde:&r Em qualquer água, entre Y 20 e Y 30."
 				"A faixa é estreita: de Y 20 a Y 30. O medidor de profundidade conta a partir do nível do mar (Y 63), então procure de 33 a 43 nele."
-				"A tarefa registra a posse do peixe, sem consumir: pode soltá-lo ou cozinhá-lo depois."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -2542,7 +2464,6 @@
 				"&3Onde:&r Em qualquer água, abaixo de Y 41."
 				"&3Sorte:&r pelo menos 5 de sorte de pesca."
 				"Sorte 5 sai, por exemplo, de Sorte do Mar III na vara mais a isca da sorte (+2). A linha dourada e a vara de ouro somam +1 cada."
-				"A tarefa registra a posse do peixe, sem consumir: pode soltá-lo ou cozinhá-lo depois."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -2571,7 +2492,6 @@
 			description: [
 				"&3Onde:&r Lava de qualquer dimensão, Overworld ou Nether."
 				"Precisa do anzol à prova de lava (Lavaproof Hook) ou de uma vara de netherita."
-				"A tarefa registra a posse do peixe, sem consumir: pode soltá-lo ou cozinhá-lo depois."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -2600,7 +2520,6 @@
 			description: [
 				"&3Onde:&r Lava de qualquer dimensão, Overworld ou Nether."
 				"Precisa do anzol à prova de lava (Lavaproof Hook) ou de uma vara de netherita."
-				"A tarefa registra a posse do peixe, sem consumir: pode soltá-lo ou cozinhá-lo depois."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -2629,7 +2548,6 @@
 			description: [
 				"&3Onde:&r Lava de qualquer dimensão, Overworld ou Nether."
 				"Precisa do anzol à prova de lava (Lavaproof Hook) ou de uma vara de netherita."
-				"A tarefa registra a posse do peixe, sem consumir: pode soltá-lo ou cozinhá-lo depois."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -2658,7 +2576,6 @@
 			description: [
 				"&3Onde:&r Lava de qualquer dimensão, Overworld ou Nether."
 				"Precisa do anzol à prova de lava (Lavaproof Hook) ou de uma vara de netherita."
-				"A tarefa registra a posse do peixe, sem consumir: pode soltá-lo ou cozinhá-lo depois."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -2687,7 +2604,6 @@
 			description: [
 				"&3Onde:&r Lava de qualquer dimensão, Overworld ou Nether."
 				"Precisa do anzol à prova de lava (Lavaproof Hook) ou de uma vara de netherita."
-				"A tarefa registra a posse do peixe, sem consumir: pode soltá-lo ou cozinhá-lo depois."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -2716,7 +2632,6 @@
 			description: [
 				"&3Onde:&r Lava do Nether."
 				"Precisa do anzol à prova de lava (Lavaproof Hook) ou de uma vara de netherita."
-				"A tarefa registra a posse do peixe, sem consumir: pode soltá-lo ou cozinhá-lo depois."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -2745,7 +2660,6 @@
 			description: [
 				"&3Onde:&r Lava de qualquer dimensão, Overworld ou Nether."
 				"Precisa do anzol à prova de lava (Lavaproof Hook) ou de uma vara de netherita."
-				"A tarefa registra a posse do peixe, sem consumir: pode soltá-lo ou cozinhá-lo depois."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -2774,7 +2688,6 @@
 			description: [
 				"&3Onde:&r Lava do Nether."
 				"Precisa do anzol à prova de lava (Lavaproof Hook) ou de uma vara de netherita."
-				"A tarefa registra a posse do peixe, sem consumir: pode soltá-lo ou cozinhá-lo depois."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -2803,7 +2716,6 @@
 			description: [
 				"&3Onde:&r Lava do Nether."
 				"Precisa do anzol à prova de lava (Lavaproof Hook) ou de uma vara de netherita."
-				"A tarefa registra a posse do peixe, sem consumir: pode soltá-lo ou cozinhá-lo depois."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -2832,7 +2744,6 @@
 			description: [
 				"&3Onde:&r Lava do Nether."
 				"Precisa do anzol à prova de lava (Lavaproof Hook) ou de uma vara de netherita."
-				"A tarefa registra a posse do peixe, sem consumir: pode soltá-lo ou cozinhá-lo depois."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -2862,7 +2773,6 @@
 				"&3Onde:&r Lava do Nether."
 				"Com a vara flamejante (Blazing Fishing Rod), os peixes do Nether mordem em qualquer lava."
 				"Precisa do anzol à prova de lava (Lavaproof Hook) ou de uma vara de netherita."
-				"A tarefa registra a posse do peixe, sem consumir: pode soltá-lo ou cozinhá-lo depois."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -2890,7 +2800,6 @@
 		{
 			description: [
 				"&3Onde:&r Vazio do Overworld, abaixo da bedrock: abra caminho com uma Chasm Eel e pesque com o anzol do vazio (Hook of the Depths)."
-				"A tarefa registra a posse do peixe, sem consumir: pode soltá-lo ou cozinhá-lo depois."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -2918,7 +2827,6 @@
 		{
 			description: [
 				"&3Onde:&r Vazio do Overworld, abaixo da bedrock: abra caminho com uma Chasm Eel e pesque com o anzol do vazio (Hook of the Depths)."
-				"A tarefa registra a posse do peixe, sem consumir: pode soltá-lo ou cozinhá-lo depois."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -2946,7 +2854,6 @@
 		{
 			description: [
 				"&3Onde:&r Vazio do Overworld, abaixo da bedrock: abra caminho com uma Chasm Eel e pesque com o anzol do vazio (Hook of the Depths)."
-				"A tarefa registra a posse do peixe, sem consumir: pode soltá-lo ou cozinhá-lo depois."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -2974,7 +2881,6 @@
 		{
 			description: [
 				"&3Onde:&r Vazio do Overworld, abaixo da bedrock: abra caminho com uma Chasm Eel e pesque com o anzol do vazio (Hook of the Depths)."
-				"A tarefa registra a posse do peixe, sem consumir: pode soltá-lo ou cozinhá-lo depois."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -3002,7 +2908,6 @@
 		{
 			description: [
 				"&3Onde:&r Vazio do Overworld, abaixo da bedrock: abra caminho com uma Chasm Eel e pesque com o anzol do vazio (Hook of the Depths)."
-				"A tarefa registra a posse do peixe, sem consumir: pode soltá-lo ou cozinhá-lo depois."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -3030,7 +2935,6 @@
 		{
 			description: [
 				"&3Onde:&r Vazio do Overworld, abaixo da bedrock: abra caminho com uma Chasm Eel e pesque com o anzol do vazio (Hook of the Depths)."
-				"A tarefa registra a posse do peixe, sem consumir: pode soltá-lo ou cozinhá-lo depois."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -3058,7 +2962,6 @@
 		{
 			description: [
 				"&3Onde:&r Vazio do Overworld, abaixo da bedrock: abra caminho com uma Chasm Eel e pesque com o anzol do vazio (Hook of the Depths)."
-				"A tarefa registra a posse do peixe, sem consumir: pode soltá-lo ou cozinhá-lo depois."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -3086,7 +2989,6 @@
 		{
 			description: [
 				"&3Onde:&r Vazio do Overworld, abaixo da bedrock: abra caminho com uma Chasm Eel e pesque com o anzol do vazio (Hook of the Depths)."
-				"A tarefa registra a posse do peixe, sem consumir: pode soltá-lo ou cozinhá-lo depois."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -3114,7 +3016,6 @@
 		{
 			description: [
 				"&3Onde:&r Vazio do Overworld, abaixo da bedrock: abra caminho com uma Chasm Eel e pesque com o anzol do vazio (Hook of the Depths)."
-				"A tarefa registra a posse do peixe, sem consumir: pode soltá-lo ou cozinhá-lo depois."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -3142,7 +3043,6 @@
 		{
 			description: [
 				"&3Onde:&r Vazio do Overworld, abaixo da bedrock: abra caminho com uma Chasm Eel e pesque com o anzol do vazio (Hook of the Depths)."
-				"A tarefa registra a posse do peixe, sem consumir: pode soltá-lo ou cozinhá-lo depois."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -3170,7 +3070,6 @@
 		{
 			description: [
 				"&3Onde:&r Vazio do Overworld, abaixo da bedrock: abra caminho com uma Chasm Eel e pesque com o anzol do vazio (Hook of the Depths)."
-				"A tarefa registra a posse do peixe, sem consumir: pode soltá-lo ou cozinhá-lo depois."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -3198,7 +3097,6 @@
 		{
 			description: [
 				"&3Onde:&r Vazio do Overworld, abaixo da bedrock: abra caminho com uma Chasm Eel e pesque com o anzol do vazio (Hook of the Depths)."
-				"A tarefa registra a posse do peixe, sem consumir: pode soltá-lo ou cozinhá-lo depois."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -3226,7 +3124,6 @@
 		{
 			description: [
 				"&3Onde:&r Vazio do End: lance a linha da borda de uma ilha, com o anzol do vazio (Hook of the Depths) na vara."
-				"A tarefa registra a posse do peixe, sem consumir: pode soltá-lo ou cozinhá-lo depois."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -3254,7 +3151,6 @@
 		{
 			description: [
 				"&3Onde:&r Vazio do End: lance a linha da borda de uma ilha, com o anzol do vazio (Hook of the Depths) na vara."
-				"A tarefa registra a posse do peixe, sem consumir: pode soltá-lo ou cozinhá-lo depois."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -3282,7 +3178,6 @@
 		{
 			description: [
 				"&3Onde:&r Vazio do End: lance a linha da borda de uma ilha, com o anzol do vazio (Hook of the Depths) na vara."
-				"A tarefa registra a posse do peixe, sem consumir: pode soltá-lo ou cozinhá-lo depois."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -3310,7 +3205,6 @@
 		{
 			description: [
 				"&3Onde:&r Vazio do End: lance a linha da borda de uma ilha, com o anzol do vazio (Hook of the Depths) na vara."
-				"A tarefa registra a posse do peixe, sem consumir: pode soltá-lo ou cozinhá-lo depois."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -3338,7 +3232,6 @@
 		{
 			description: [
 				"&3Onde:&r Vazio do End: lance a linha da borda de uma ilha, com o anzol do vazio (Hook of the Depths) na vara."
-				"A tarefa registra a posse do peixe, sem consumir: pode soltá-lo ou cozinhá-lo depois."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -3366,7 +3259,6 @@
 		{
 			description: [
 				"&3Onde:&r Vazio do End: lance a linha da borda de uma ilha, com o anzol do vazio (Hook of the Depths) na vara."
-				"A tarefa registra a posse do peixe, sem consumir: pode soltá-lo ou cozinhá-lo depois."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -3394,7 +3286,6 @@
 		{
 			description: [
 				"&3Onde:&r Vazio do End: lance a linha da borda de uma ilha, com o anzol do vazio (Hook of the Depths) na vara."
-				"A tarefa registra a posse do peixe, sem consumir: pode soltá-lo ou cozinhá-lo depois."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -3422,7 +3313,6 @@
 		{
 			description: [
 				"&3Onde:&r Vazio do End: lance a linha da borda de uma ilha, com o anzol do vazio (Hook of the Depths) na vara."
-				"A tarefa registra a posse do peixe, sem consumir: pode soltá-lo ou cozinhá-lo depois."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -3450,7 +3340,6 @@
 		{
 			description: [
 				"&3Onde:&r Vazio do End: lance a linha da borda de uma ilha, com o anzol do vazio (Hook of the Depths) na vara."
-				"A tarefa registra a posse do peixe, sem consumir: pode soltá-lo ou cozinhá-lo depois."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -3478,7 +3367,6 @@
 		{
 			description: [
 				"&3Onde:&r Vazio do End: lance a linha da borda de uma ilha, com o anzol do vazio (Hook of the Depths) na vara."
-				"A tarefa registra a posse do peixe, sem consumir: pode soltá-lo ou cozinhá-lo depois."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -3506,7 +3394,6 @@
 		{
 			description: [
 				"&3Onde:&r Vazio do End: lance a linha da borda de uma ilha, com o anzol do vazio (Hook of the Depths) na vara."
-				"A tarefa registra a posse do peixe, sem consumir: pode soltá-lo ou cozinhá-lo depois."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -3534,7 +3421,6 @@
 		{
 			description: [
 				"&3Onde:&r Vazio do End: lance a linha da borda de uma ilha, com o anzol do vazio (Hook of the Depths) na vara."
-				"A tarefa registra a posse do peixe, sem consumir: pode soltá-lo ou cozinhá-lo depois."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -3562,7 +3448,6 @@
 		{
 			description: [
 				"&3Onde:&r Vazio do End: lance a linha da borda de uma ilha, com o anzol do vazio (Hook of the Depths) na vara."
-				"A tarefa registra a posse do peixe, sem consumir: pode soltá-lo ou cozinhá-lo depois."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -3590,7 +3475,6 @@
 		{
 			description: [
 				"&3Onde:&r Vazio do End: lance a linha da borda de uma ilha, com o anzol do vazio (Hook of the Depths) na vara."
-				"A tarefa registra a posse do peixe, sem consumir: pode soltá-lo ou cozinhá-lo depois."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false

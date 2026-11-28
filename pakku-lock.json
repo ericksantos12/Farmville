@@ -835,44 +835,6 @@
             ]
         },
         {
-            "pakku_id": "Ew9cPPM6QM8JphV8",
-            "type": "MOD",
-            "slug": {
-                "curseforge": "camerapture"
-            },
-            "name": {
-                "curseforge": "Camerapture"
-            },
-            "id": {
-                "curseforge": "1051342"
-            },
-            "files": [
-                {
-                    "type": "curseforge",
-                    "file_name": "Camerapture-1.10.12+mc1.20.1-forge.jar",
-                    "mc_versions": [
-                        "1.20.1",
-                        "1.20"
-                    ],
-                    "loaders": [
-                        "forge",
-                        "neoforge"
-                    ],
-                    "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/7519/87/Camerapture-1.10.12+mc1.20.1-forge.jar",
-                    "id": "7519087",
-                    "parent_id": "1051342",
-                    "hashes": {
-                        "sha1": "32be993335016cd0ed02573c580b8f094240b311",
-                        "md5": "00d360065f2bca5f0304391137c1b17d"
-                    },
-                    "required_dependencies": [],
-                    "size": 2157918,
-                    "date_published": "2026-01-24T17:17:03.583Z"
-                }
-            ]
-        },
-        {
             "pakku_id": "1z3fAsplcLVDAbv5",
             "type": "MOD",
             "slug": {
@@ -907,6 +869,42 @@
                     "required_dependencies": [],
                     "size": 439457,
                     "date_published": "2023-11-19T22:32:08.460Z"
+                }
+            ]
+        },
+        {
+            "pakku_id": "eb7GjmOR0Ladjhf2",
+            "type": "MOD",
+            "slug": {
+                "curseforge": "chalk"
+            },
+            "name": {
+                "curseforge": "Chalk"
+            },
+            "id": {
+                "curseforge": "533748"
+            },
+            "files": [
+                {
+                    "type": "curseforge",
+                    "file_name": "chalk-1.20.1-1.6.7.jar",
+                    "mc_versions": [
+                        "1.20.1"
+                    ],
+                    "loaders": [
+                        "forge"
+                    ],
+                    "release_type": "release",
+                    "url": "https://edge.forgecdn.net/files/7370/654/chalk-1.20.1-1.6.7.jar",
+                    "id": "7370654",
+                    "parent_id": "533748",
+                    "hashes": {
+                        "sha1": "42f34947910ca428497fac0bf2566a45959a51a5",
+                        "md5": "0f916c5dc990ba5fd942824f2b6d45f9"
+                    },
+                    "required_dependencies": [],
+                    "size": 322379,
+                    "date_published": "2025-12-23T19:44:45.250Z"
                 }
             ]
         },
@@ -3111,6 +3109,83 @@
                     "required_dependencies": [],
                     "size": 97476,
                     "date_published": "2026-09-24T17:42:23.403Z"
+                }
+            ]
+        },
+        {
+            "pakku_id": "IXBYLA28AuKzkvnb",
+            "type": "MOD",
+            "slug": {
+                "curseforge": "exposure"
+            },
+            "name": {
+                "curseforge": "Exposure"
+            },
+            "id": {
+                "curseforge": "871755"
+            },
+            "files": [
+                {
+                    "type": "curseforge",
+                    "file_name": "exposure-forge-1.20.1-1.9.24.jar",
+                    "mc_versions": [
+                        "1.20.1"
+                    ],
+                    "loaders": [
+                        "forge"
+                    ],
+                    "release_type": "beta",
+                    "url": "https://edge.forgecdn.net/files/9529/903/exposure-forge-1.20.1-1.9.24.jar",
+                    "id": "9529903",
+                    "parent_id": "871755",
+                    "hashes": {
+                        "sha1": "5af123b2ac6e553d7fbd13491487b8e35a9b621d",
+                        "md5": "5203e6fb4465841e946209de808fbc56"
+                    },
+                    "required_dependencies": [],
+                    "size": 2249680,
+                    "date_published": "2026-11-09T17:49:39.637Z"
+                }
+            ]
+        },
+        {
+            "pakku_id": "2BziqbYLL5VpMaKz",
+            "pakku_links": [
+                "IXBYLA28AuKzkvnb"
+            ],
+            "type": "MOD",
+            "slug": {
+                "curseforge": "exposure-polaroid"
+            },
+            "name": {
+                "curseforge": "Exposure: Polaroid"
+            },
+            "id": {
+                "curseforge": "1207005"
+            },
+            "files": [
+                {
+                    "type": "curseforge",
+                    "file_name": "exposure_polaroid-forge-1.20.1-1.1.4.jar",
+                    "mc_versions": [
+                        "1.20.1"
+                    ],
+                    "loaders": [
+                        "forge"
+                    ],
+                    "release_type": "release",
+                    "url": "https://edge.forgecdn.net/files/8032/489/exposure_polaroid-forge-1.20.1-1.1.4.jar",
+                    "id": "8032489",
+                    "parent_id": "1207005",
+                    "hashes": {
+                        "sha1": "da0c148b1253f6b9cbf48217273f35b2eb5a9ecb",
+                        "md5": "ede02d366c15bf6d940c39814b0d38e4"
+                    },
+                    "required_dependencies": [
+                        "871755"
+                    ],
+                    "size": 347523,
+                    "date_published": "2026-05-03T14:07:43.843Z"
                 }
             ]
         },
@@ -6007,6 +6082,42 @@
             ]
         },
         {
+            "pakku_id": "lMkrrYqbfcMT98rC",
+            "type": "MOD",
+            "slug": {
+                "curseforge": "scholar"
+            },
+            "name": {
+                "curseforge": "Scholar"
+            },
+            "id": {
+                "curseforge": "961802"
+            },
+            "files": [
+                {
+                    "type": "curseforge",
+                    "file_name": "scholar-1.20.1-1.2.11-forge.jar",
+                    "mc_versions": [
+                        "1.20.1"
+                    ],
+                    "loaders": [
+                        "forge"
+                    ],
+                    "release_type": "release",
+                    "url": "https://edge.forgecdn.net/files/9745/294/scholar-1.20.1-1.2.11-forge.jar",
+                    "id": "9745294",
+                    "parent_id": "961802",
+                    "hashes": {
+                        "sha1": "9356ca2991f5a439de2216c9da98e60f10d48d9c",
+                        "md5": "f303fb205e9a8231f7a066014d5abc57"
+                    },
+                    "required_dependencies": [],
+                    "size": 848284,
+                    "date_published": "2026-11-22T03:43:20.477Z"
+                }
+            ]
+        },
+        {
             "pakku_id": "rpXuqwdchyMoYPro",
             "type": "MOD",
             "slug": {
@@ -6227,6 +6338,42 @@
                     "required_dependencies": [],
                     "size": 287857,
                     "date_published": "2026-11-04T16:38:08.863Z"
+                }
+            ]
+        },
+        {
+            "pakku_id": "OFP6Fw8mJAnXOoSR",
+            "type": "MOD",
+            "slug": {
+                "curseforge": "sooty-chimneys"
+            },
+            "name": {
+                "curseforge": "Sooty Chimneys"
+            },
+            "id": {
+                "curseforge": "634005"
+            },
+            "files": [
+                {
+                    "type": "curseforge",
+                    "file_name": "sootychimneys-forge-1.20.1-1.3.4.jar",
+                    "mc_versions": [
+                        "1.20.1"
+                    ],
+                    "loaders": [
+                        "forge"
+                    ],
+                    "release_type": "release",
+                    "url": "https://edge.forgecdn.net/files/7671/379/sootychimneys-forge-1.20.1-1.3.4.jar",
+                    "id": "7671379",
+                    "parent_id": "634005",
+                    "hashes": {
+                        "sha1": "2243c7cd658953be02ae2e08fe14f2709705b75e",
+                        "md5": "63a4c7bf6d8b45978ac333dd00246c8d"
+                    },
+                    "required_dependencies": [],
+                    "size": 363887,
+                    "date_published": "2026-02-24T07:41:57.617Z"
                 }
             ]
         },

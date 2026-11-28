@@ -104,7 +104,7 @@
 			description: [
 				"Obtenha sua primeira mochila Sophisticated. Ela leva ferramentas e provisões sem ocupar todos os espaços do inventário."
 				"Abra-a pelo item ou pelo atalho configurado em Opções > Controles. Os módulos entram nos espaços de upgrade, não nos slots comuns; as cores são apenas variantes."
-				"A tarefa registra a mochila no inventário, sem consumi-la. Confira a receita no EMI."
+				"Confira a receita no EMI."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -135,7 +135,7 @@
 			dependencies: ["6A110000000003E9"]
 			description: [
 				"O Módulo de Coleta ajuda a recolher itens diretamente para a mochila. Instale-o em um espaço de upgrade e abra sua configuração para escolher o que coletar."
-				"Deixe espaço livre e confira o filtro antes de uma expedição. Esta tarefa pede apenas obter o módulo; instalar e configurar é a prática sugerida, não uma ação detectada automaticamente."
+				"Deixe espaço livre e confira o filtro antes de uma expedição."
 				"Você pode continuar usando a mochila sem este módulo. A Base do Módulo é um ingrediente, não uma função pronta; consulte o EMI."
 			]
 			hide_details_until_startable: false
@@ -167,7 +167,7 @@
 			description: [
 				"Obtenha um baú Sophisticated para organizar a base e experimentar módulos. Madeiras e cores diferentes contam como o mesmo recipiente básico."
 				"Baú e barril são alternativas: você não precisa obter os dois nem montar uma rede Tom’s. Abra o recipiente para consultar seus espaços e os slots de upgrade."
-				"Esta tarefa pede o baú no inventário, sem consumi-lo. O EMI mostra a receita; para converter um bloco vanilla já colocado, consulte o upgrade básico."
+				"O EMI mostra a receita; para converter um bloco vanilla já colocado, consulte o upgrade básico."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -196,9 +196,9 @@
 		}
 		{
 			description: [
-				"Prefere barris? O barril Sophisticated é outra entrada para um depósito com módulos. Não é necessário concluir a quest do baú antes dele."
+				"Prefere barris? O barril Sophisticated é outra entrada para um depósito com módulos."
 				"Abra o recipiente para consultar a capacidade e os espaços de upgrade. Acabamentos são escolhas visuais, não uma coleção obrigatória."
-				"A tarefa registra um barril no inventário, sem consumo. Confira no EMI a receita e as opções de decoração."
+				"Confira no EMI a receita e as opções de decoração."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -267,7 +267,7 @@
 				"O Conector de Inventário do Tom’s reúne inventários encostados. Para começar, coloque-o junto de um pequeno conjunto de baús e acrescente um terminal de armazenamento."
 				"Os itens continuam nos baús. Trim pode atravessar espaços; cabos e conectores de cabo servem à expansão e não são uma lista obrigatória para uma rede compacta."
 				"No Lilyvale, as peças do Tom’s usam componentes do Create. Conector e terminal pedem só liga de andesito e revestimento de andesito, ambos feitos na mesa de trabalho; filtros, terminal de fabricação e terminal sem fio pedem peças mais avançadas da Oficina de Engenhos."
-				"O sistema é independente dos recipientes Sophisticated. Esta tarefa pede apenas obter o conector; depois acrescente um terminal para acessar os inventários da rede."
+				"O sistema é independente dos recipientes Sophisticated. Depois do conector, acrescente um terminal para acessar os inventários da rede."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -299,7 +299,7 @@
 			description: [
 				"O terminal permite pesquisar, guardar e retirar itens dos inventários acessíveis pela rede Tom’s. Coloque-o sobre uma face de um inventário conectado."
 				"Para estender o acesso por cabos, use o conector de cabo adequado: cabo sozinho não substitui a conexão. O EMI mostra os componentes, mas você não precisa fabricar todos para começar."
-				"Obter o terminal conclui esta tarefa sem consumi-lo. Depois de instalá-lo, teste uma busca e retire um item para conferir sua rede; essa dica não é uma tarefa adicional."
+				"Depois de instalar o terminal, teste uma busca e retire um item para conferir sua rede."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false

@@ -11,7 +11,6 @@
 		{
 			description: [
 				"O Youkai's Feasts traz uma culinária inteira de Gensokyo. Pés de chá selvagens aparecem pelo mundo; plante as sementes para ter a sua plantação."
-				"A tarefa detecta o plantio."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -40,7 +39,6 @@
 			dependencies: ["7A1E100000000001"]
 			description: [
 				"As folhas frescas viram chá verde, amarelo, branco, oolong, preto ou escuro, conforme secam, fermentam ou torram. O EMI mostra cada caminho."
-				"A tarefa registra posse, sem consumir: troca e presente também valem."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -69,7 +67,6 @@
 			dependencies: ["7A1E100000000002"]
 			description: [
 				"A chaleira de Gensokyo prepara os chás sobre o fogo. Tenha xícaras à mão."
-				"A tarefa registra posse, sem consumir: troca e presente também valem."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -97,8 +94,7 @@
 		{
 			dependencies: ["7A1E100000000003"]
 			description: [
-				"Uma xícara de chá feita do pé ao bule. Qualquer chá do Youkai's Feasts conta."
-				"O marco registra o chá no inventário."
+				"Uma xícara de chá feita do pé ao bule."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -133,7 +129,6 @@
 			dependencies: ["7A1E100000000004"]
 			description: [
 				"Verde, amarelo, branco, oolong, preto e escuro. Cada um com seu tempo de preparo e seu sabor."
-				"Usa o avanço do próprio mod."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -162,7 +157,6 @@
 		{
 			description: [
 				"Uvas tintas, brancas e pretas crescem em parreiras que sobem e se espalham. Uvas selvagens aparecem pelo mundo."
-				"A tarefa detecta o plantio."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -191,7 +185,6 @@
 			dependencies: ["7A1E100000000006"]
 			description: [
 				"Cachos maduros pendem da parreira. Podar os galhos mantém a planta produzindo."
-				"A tarefa detecta a colheita."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -220,7 +213,6 @@
 			dependencies: ["7A1E100000000007"]
 			description: [
 				"O tanque fermenta sucos em vinhos e arroz em saquê. Uma torneira de cobre facilita encher as garrafas."
-				"A tarefa registra posse, sem consumir: troca e presente também valem."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -248,8 +240,7 @@
 		{
 			dependencies: ["7A1E100000000008"]
 			description: [
-				"Tinto, branco, Borgonha, champanhe e outros rótulos. Qualquer vinho conta."
-				"O marco registra a garrafa no inventário."
+				"Tinto, branco, Borgonha, champanhe e outros rótulos."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -283,7 +274,6 @@
 		{
 			description: [
 				"Soja selvagem aparece pelo mundo. É a base de tofu, molho de soja, missô e natto."
-				"A tarefa detecta o plantio."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -312,7 +302,6 @@
 			dependencies: ["7A1E10000000000A"]
 			description: [
 				"A bacia de madeira espreme soja, uvas e outros ingredientes. Pule ou clique para prensar."
-				"A tarefa detecta o uso da bacia."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -341,7 +330,6 @@
 			dependencies: ["7A1E10000000000B"]
 			description: [
 				"Leite de soja coalhado e prensado: o tofu abre caminho para mapo tofu, hambúrguer de tofu e muito mais."
-				"O marco registra o tofu no inventário."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -369,7 +357,6 @@
 		{
 			description: [
 				"Na tábua de culinária, sushis, rolinhos e pratos montados são feitos colocando os ingredientes na ordem certa."
-				"A tarefa detecta o uso da tábua."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -397,7 +384,6 @@
 		{
 			description: [
 				"Panelinha, panela baixa e caldeirão grande cozinham sopas e ensopados sobre o fogo."
-				"A tarefa detecta o cozimento."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -425,7 +411,6 @@
 		{
 			description: [
 				"Empilhe bandejas de vapor sobre uma panela com água no fogo e tampe. Pãezinhos, ovos e peixes saem macios."
-				"A tarefa detecta o primeiro cozimento a vapor."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -453,7 +438,6 @@
 		{
 			description: [
 				"O varal seca peixes, folhas de chá, uvas-passas e couro ao sol."
-				"A tarefa registra posse, sem consumir: troca e presente também valem."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -482,7 +466,6 @@
 			dependencies: ["7A1E10000000000D"]
 			description: [
 				"Otoro, gunkan de ovas, nigiri de atum e outros: cortes precisos na tábua de culinária."
-				"Usa o avanço do próprio mod."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -512,7 +495,6 @@
 			dependencies: ["7A1E10000000000F"]
 			description: [
 				"Quanto mais bandejas, mais coisas cozinham juntas. Até onde vai a sua torre?"
-				"Usa o avanço do próprio mod."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -542,7 +524,6 @@
 			dependencies: ["7A1E10000000000E"]
 			description: [
 				"Um prato servido dentro do bambu, digno de uma princesa da lua."
-				"A tarefa registra posse, sem consumir: troca e presente também valem."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -571,7 +552,6 @@
 		{
 			description: [
 				"Dizem que a udumbara floresce uma vez a cada três mil anos. Em Lilyvale, com paciência e o cuidado certo, um pouco antes."
-				"A tarefa registra posse, sem consumir: troca e presente também valem."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -598,7 +578,9 @@
 			y: 8.0d
 		}
 		{
-			description: ["Um prato do banquete de Gensokyo. Registrar exige apenas ter o item uma vez; nada é consumido. A receita e a estação de preparo estão no EMI."]
+			description: [
+				"Um prato do banquete de Gensokyo. A receita e a estação de preparo estão no EMI."
+			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
 			icon: "youkaisfeasts:mapo_tofu"
@@ -623,7 +605,9 @@
 			y: 12.0d
 		}
 		{
-			description: ["Um prato do banquete de Gensokyo. Registrar exige apenas ter o item uma vez; nada é consumido. A receita e a estação de preparo estão no EMI."]
+			description: [
+				"Um prato do banquete de Gensokyo. A receita e a estação de preparo estão no EMI."
+			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
 			icon: "youkaisfeasts:tofu_burger"
@@ -648,7 +632,9 @@
 			y: 12.0d
 		}
 		{
-			description: ["Um prato do banquete de Gensokyo. Registrar exige apenas ter o item uma vez; nada é consumido. A receita e a estação de preparo estão no EMI."]
+			description: [
+				"Um prato do banquete de Gensokyo. A receita e a estação de preparo estão no EMI."
+			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
 			icon: "youkaisfeasts:stinky_tofu"
@@ -673,7 +659,9 @@
 			y: 12.0d
 		}
 		{
-			description: ["Um prato do banquete de Gensokyo. Registrar exige apenas ter o item uma vez; nada é consumido. A receita e a estação de preparo estão no EMI."]
+			description: [
+				"Um prato do banquete de Gensokyo. A receita e a estação de preparo estão no EMI."
+			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
 			icon: "youkaisfeasts:cold_tofu"
@@ -698,7 +686,9 @@
 			y: 12.0d
 		}
 		{
-			description: ["Um prato do banquete de Gensokyo. Registrar exige apenas ter o item uma vez; nada é consumido. A receita e a estação de preparo estão no EMI."]
+			description: [
+				"Um prato do banquete de Gensokyo. A receita e a estação de preparo estão no EMI."
+			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
 			icon: "youkaisfeasts:miso_soup"
@@ -723,7 +713,9 @@
 			y: 12.0d
 		}
 		{
-			description: ["Um prato do banquete de Gensokyo. Registrar exige apenas ter o item uma vez; nada é consumido. A receita e a estação de preparo estão no EMI."]
+			description: [
+				"Um prato do banquete de Gensokyo. A receita e a estação de preparo estão no EMI."
+			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
 			icon: "youkaisfeasts:seafood_miso_soup"
@@ -748,7 +740,9 @@
 			y: 12.0d
 		}
 		{
-			description: ["Um prato do banquete de Gensokyo. Registrar exige apenas ter o item uma vez; nada é consumido. A receita e a estação de preparo estão no EMI."]
+			description: [
+				"Um prato do banquete de Gensokyo. A receita e a estação de preparo estão no EMI."
+			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
 			icon: "youkaisfeasts:longevity_noodles"
@@ -773,7 +767,9 @@
 			y: 14.0d
 		}
 		{
-			description: ["Um prato do banquete de Gensokyo. Registrar exige apenas ter o item uma vez; nada é consumido. A receita e a estação de preparo estão no EMI."]
+			description: [
+				"Um prato do banquete de Gensokyo. A receita e a estação de preparo estão no EMI."
+			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
 			icon: "youkaisfeasts:lions_head"
@@ -798,7 +794,9 @@
 			y: 14.0d
 		}
 		{
-			description: ["Um prato do banquete de Gensokyo. Registrar exige apenas ter o item uma vez; nada é consumido. A receita e a estação de preparo estão no EMI."]
+			description: [
+				"Um prato do banquete de Gensokyo. A receita e a estação de preparo estão no EMI."
+			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
 			icon: "youkaisfeasts:onigili"
@@ -823,7 +821,9 @@
 			y: 14.0d
 		}
 		{
-			description: ["Um prato do banquete de Gensokyo. Registrar exige apenas ter o item uma vez; nada é consumido. A receita e a estação de preparo estão no EMI."]
+			description: [
+				"Um prato do banquete de Gensokyo. A receita e a estação de preparo estão no EMI."
+			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
 			icon: "youkaisfeasts:pork_rice_ball"
@@ -848,7 +848,9 @@
 			y: 14.0d
 		}
 		{
-			description: ["Um prato do banquete de Gensokyo. Registrar exige apenas ter o item uma vez; nada é consumido. A receita e a estação de preparo estão no EMI."]
+			description: [
+				"Um prato do banquete de Gensokyo. A receita e a estação de preparo estão no EMI."
+			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
 			icon: "youkaisfeasts:grilled_eel_over_rice"
@@ -873,7 +875,9 @@
 			y: 14.0d
 		}
 		{
-			description: ["Um prato do banquete de Gensokyo. Registrar exige apenas ter o item uma vez; nada é consumido. A receita e a estação de preparo estão no EMI."]
+			description: [
+				"Um prato do banquete de Gensokyo. A receita e a estação de preparo estão no EMI."
+			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
 			icon: "youkaisfeasts:kabayaki"
@@ -898,7 +902,9 @@
 			y: 14.0d
 		}
 		{
-			description: ["Um prato do banquete de Gensokyo. Registrar exige apenas ter o item uma vez; nada é consumido. A receita e a estação de preparo estão no EMI."]
+			description: [
+				"Um prato do banquete de Gensokyo. A receita e a estação de preparo estão no EMI."
+			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
 			icon: "youkaisfeasts:tamagoyaki"
@@ -923,7 +929,9 @@
 			y: 16.0d
 		}
 		{
-			description: ["Um prato do banquete de Gensokyo. Registrar exige apenas ter o item uma vez; nada é consumido. A receita e a estação de preparo estão no EMI."]
+			description: [
+				"Um prato do banquete de Gensokyo. A receita e a estação de preparo estão no EMI."
+			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
 			icon: "youkaisfeasts:steamed_egg_in_bamboo"
@@ -948,7 +956,9 @@
 			y: 16.0d
 		}
 		{
-			description: ["Um prato do banquete de Gensokyo. Registrar exige apenas ter o item uma vez; nada é consumido. A receita e a estação de preparo estão no EMI."]
+			description: [
+				"Um prato do banquete de Gensokyo. A receita e a estação de preparo estão no EMI."
+			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
 			icon: "youkaisfeasts:mantou"
@@ -973,7 +983,9 @@
 			y: 16.0d
 		}
 		{
-			description: ["Um prato do banquete de Gensokyo. Registrar exige apenas ter o item uma vez; nada é consumido. A receita e a estação de preparo estão no EMI."]
+			description: [
+				"Um prato do banquete de Gensokyo. A receita e a estação de preparo estão no EMI."
+			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
 			icon: "youkaisfeasts:bun"
@@ -998,7 +1010,9 @@
 			y: 16.0d
 		}
 		{
-			description: ["Um prato do banquete de Gensokyo. Registrar exige apenas ter o item uma vez; nada é consumido. A receita e a estação de preparo estão no EMI."]
+			description: [
+				"Um prato do banquete de Gensokyo. A receita e a estação de preparo estão no EMI."
+			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
 			icon: "youkaisfeasts:oyaki"
@@ -1023,7 +1037,9 @@
 			y: 16.0d
 		}
 		{
-			description: ["Um prato do banquete de Gensokyo. Registrar exige apenas ter o item uma vez; nada é consumido. A receita e a estação de preparo estão no EMI."]
+			description: [
+				"Um prato do banquete de Gensokyo. A receita e a estação de preparo estão no EMI."
+			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
 			icon: "youkaisfeasts:steamed_crab"
@@ -1048,7 +1064,9 @@
 			y: 16.0d
 		}
 		{
-			description: ["Um prato do banquete de Gensokyo. Registrar exige apenas ter o item uma vez; nada é consumido. A receita e a estação de preparo estão no EMI."]
+			description: [
+				"Um prato do banquete de Gensokyo. A receita e a estação de preparo estão no EMI."
+			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
 			icon: "youkaisfeasts:tekka_maki"
@@ -1073,7 +1091,9 @@
 			y: 18.0d
 		}
 		{
-			description: ["Um prato do banquete de Gensokyo. Registrar exige apenas ter o item uma vez; nada é consumido. A receita e a estação de preparo estão no EMI."]
+			description: [
+				"Um prato do banquete de Gensokyo. A receita e a estação de preparo estão no EMI."
+			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
 			icon: "youkaisfeasts:kappa_maki"
@@ -1098,7 +1118,9 @@
 			y: 18.0d
 		}
 		{
-			description: ["Um prato do banquete de Gensokyo. Registrar exige apenas ter o item uma vez; nada é consumido. A receita e a estação de preparo estão no EMI."]
+			description: [
+				"Um prato do banquete de Gensokyo. A receita e a estação de preparo estão no EMI."
+			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
 			icon: "youkaisfeasts:california_roll"
@@ -1123,7 +1145,9 @@
 			y: 18.0d
 		}
 		{
-			description: ["Um prato do banquete de Gensokyo. Registrar exige apenas ter o item uma vez; nada é consumido. A receita e a estação de preparo estão no EMI."]
+			description: [
+				"Um prato do banquete de Gensokyo. A receita e a estação de preparo estão no EMI."
+			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
 			icon: "youkaisfeasts:tuna_nigiri"
@@ -1148,7 +1172,9 @@
 			y: 18.0d
 		}
 		{
-			description: ["Um prato do banquete de Gensokyo. Registrar exige apenas ter o item uma vez; nada é consumido. A receita e a estação de preparo estão no EMI."]
+			description: [
+				"Um prato do banquete de Gensokyo. A receita e a estação de preparo estão no EMI."
+			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
 			icon: "youkaisfeasts:egg_nigiri"
@@ -1173,7 +1199,9 @@
 			y: 18.0d
 		}
 		{
-			description: ["Um prato do banquete de Gensokyo. Registrar exige apenas ter o item uma vez; nada é consumido. A receita e a estação de preparo estão no EMI."]
+			description: [
+				"Um prato do banquete de Gensokyo. A receita e a estação de preparo estão no EMI."
+			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
 			icon: "youkaisfeasts:volcano_roll"
@@ -1198,7 +1226,9 @@
 			y: 18.0d
 		}
 		{
-			description: ["Um prato do banquete de Gensokyo. Registrar exige apenas ter o item uma vez; nada é consumido. A receita e a estação de preparo estão no EMI."]
+			description: [
+				"Um prato do banquete de Gensokyo. A receita e a estação de preparo estão no EMI."
+			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
 			icon: "youkaisfeasts:mochi"
@@ -1223,7 +1253,9 @@
 			y: 20.0d
 		}
 		{
-			description: ["Um prato do banquete de Gensokyo. Registrar exige apenas ter o item uma vez; nada é consumido. A receita e a estação de preparo estão no EMI."]
+			description: [
+				"Um prato do banquete de Gensokyo. A receita e a estação de preparo estão no EMI."
+			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
 			icon: "youkaisfeasts:sakura_mochi"
@@ -1248,7 +1280,9 @@
 			y: 20.0d
 		}
 		{
-			description: ["Um prato do banquete de Gensokyo. Registrar exige apenas ter o item uma vez; nada é consumido. A receita e a estação de preparo estão no EMI."]
+			description: [
+				"Um prato do banquete de Gensokyo. A receita e a estação de preparo estão no EMI."
+			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
 			icon: "youkaisfeasts:matcha_mochi"
@@ -1273,7 +1307,9 @@
 			y: 20.0d
 		}
 		{
-			description: ["Um prato do banquete de Gensokyo. Registrar exige apenas ter o item uma vez; nada é consumido. A receita e a estação de preparo estão no EMI."]
+			description: [
+				"Um prato do banquete de Gensokyo. A receita e a estação de preparo estão no EMI."
+			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
 			icon: "youkaisfeasts:mitarashi_dango"
@@ -1298,7 +1334,9 @@
 			y: 20.0d
 		}
 		{
-			description: ["Um prato do banquete de Gensokyo. Registrar exige apenas ter o item uma vez; nada é consumido. A receita e a estação de preparo estão no EMI."]
+			description: [
+				"Um prato do banquete de Gensokyo. A receita e a estação de preparo estão no EMI."
+			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
 			icon: "youkaisfeasts:tsukimi_dango"
@@ -1323,7 +1361,9 @@
 			y: 20.0d
 		}
 		{
-			description: ["Um prato do banquete de Gensokyo. Registrar exige apenas ter o item uma vez; nada é consumido. A receita e a estação de preparo estão no EMI."]
+			description: [
+				"Um prato do banquete de Gensokyo. A receita e a estação de preparo estão no EMI."
+			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
 			icon: "youkaisfeasts:assorted_dango"
@@ -1348,7 +1388,9 @@
 			y: 20.0d
 		}
 		{
-			description: ["Um prato do banquete de Gensokyo. Registrar exige apenas ter o item uma vez; nada é consumido. A receita e a estação de preparo estão no EMI."]
+			description: [
+				"Um prato do banquete de Gensokyo. A receita e a estação de preparo estão no EMI."
+			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
 			icon: "youkaisfeasts:senbei"
@@ -1373,7 +1415,9 @@
 			y: 22.0d
 		}
 		{
-			description: ["Um prato do banquete de Gensokyo. Registrar exige apenas ter o item uma vez; nada é consumido. A receita e a estação de preparo estão no EMI."]
+			description: [
+				"Um prato do banquete de Gensokyo. A receita e a estação de preparo estão no EMI."
+			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
 			icon: "youkaisfeasts:candy_apple"
@@ -1398,7 +1442,9 @@
 			y: 22.0d
 		}
 		{
-			description: ["Um prato do banquete de Gensokyo. Registrar exige apenas ter o item uma vez; nada é consumido. A receita e a estação de preparo estão no EMI."]
+			description: [
+				"Um prato do banquete de Gensokyo. A receita e a estação de preparo estão no EMI."
+			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
 			icon: "youkaisfeasts:avgolemono"
@@ -1423,7 +1469,9 @@
 			y: 22.0d
 		}
 		{
-			description: ["Um prato do banquete de Gensokyo. Registrar exige apenas ter o item uma vez; nada é consumido. A receita e a estação de preparo estão no EMI."]
+			description: [
+				"Um prato do banquete de Gensokyo. A receita e a estação de preparo estão no EMI."
+			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
 			icon: "youkaisfeasts:pastitsio"
@@ -1448,7 +1496,9 @@
 			y: 22.0d
 		}
 		{
-			description: ["Um prato do banquete de Gensokyo. Registrar exige apenas ter o item uma vez; nada é consumido. A receita e a estação de preparo estão no EMI."]
+			description: [
+				"Um prato do banquete de Gensokyo. A receita e a estação de preparo estão no EMI."
+			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
 			icon: "youkaisfeasts:tuscan_salmon"
@@ -1473,7 +1523,9 @@
 			y: 22.0d
 		}
 		{
-			description: ["Um prato do banquete de Gensokyo. Registrar exige apenas ter o item uma vez; nada é consumido. A receita e a estação de preparo estão no EMI."]
+			description: [
+				"Um prato do banquete de Gensokyo. A receita e a estação de preparo estão no EMI."
+			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
 			icon: "youkaisfeasts:blazing_red_curry"
@@ -1498,7 +1550,9 @@
 			y: 22.0d
 		}
 		{
-			description: ["Uma bebida da casa de chá. Chás vêm da chaleira; vinhos e saquês, do tanque de fermentação. Registrar exige apenas ter o item uma vez; nada é consumido. A receita e a estação de preparo estão no EMI."]
+			description: [
+				"Uma bebida da casa de chá. Chás vêm da chaleira; vinhos e saquês, do tanque de fermentação. A receita e a estação de preparo estão no EMI."
+			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
 			icon: "youkaisfeasts:green_tea"
@@ -1523,7 +1577,9 @@
 			y: 12.0d
 		}
 		{
-			description: ["Uma bebida da casa de chá. Chás vêm da chaleira; vinhos e saquês, do tanque de fermentação. Registrar exige apenas ter o item uma vez; nada é consumido. A receita e a estação de preparo estão no EMI."]
+			description: [
+				"Uma bebida da casa de chá. Chás vêm da chaleira; vinhos e saquês, do tanque de fermentação. A receita e a estação de preparo estão no EMI."
+			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
 			icon: "youkaisfeasts:yellow_tea"
@@ -1548,7 +1604,9 @@
 			y: 12.0d
 		}
 		{
-			description: ["Uma bebida da casa de chá. Chás vêm da chaleira; vinhos e saquês, do tanque de fermentação. Registrar exige apenas ter o item uma vez; nada é consumido. A receita e a estação de preparo estão no EMI."]
+			description: [
+				"Uma bebida da casa de chá. Chás vêm da chaleira; vinhos e saquês, do tanque de fermentação. A receita e a estação de preparo estão no EMI."
+			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
 			icon: "youkaisfeasts:white_tea"
@@ -1573,7 +1631,9 @@
 			y: 12.0d
 		}
 		{
-			description: ["Uma bebida da casa de chá. Chás vêm da chaleira; vinhos e saquês, do tanque de fermentação. Registrar exige apenas ter o item uma vez; nada é consumido. A receita e a estação de preparo estão no EMI."]
+			description: [
+				"Uma bebida da casa de chá. Chás vêm da chaleira; vinhos e saquês, do tanque de fermentação. A receita e a estação de preparo estão no EMI."
+			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
 			icon: "youkaisfeasts:oolong_tea"
@@ -1598,7 +1658,9 @@
 			y: 14.0d
 		}
 		{
-			description: ["Uma bebida da casa de chá. Chás vêm da chaleira; vinhos e saquês, do tanque de fermentação. Registrar exige apenas ter o item uma vez; nada é consumido. A receita e a estação de preparo estão no EMI."]
+			description: [
+				"Uma bebida da casa de chá. Chás vêm da chaleira; vinhos e saquês, do tanque de fermentação. A receita e a estação de preparo estão no EMI."
+			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
 			icon: "youkaisfeasts:black_tea"
@@ -1623,7 +1685,9 @@
 			y: 14.0d
 		}
 		{
-			description: ["Uma bebida da casa de chá. Chás vêm da chaleira; vinhos e saquês, do tanque de fermentação. Registrar exige apenas ter o item uma vez; nada é consumido. A receita e a estação de preparo estão no EMI."]
+			description: [
+				"Uma bebida da casa de chá. Chás vêm da chaleira; vinhos e saquês, do tanque de fermentação. A receita e a estação de preparo estão no EMI."
+			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
 			icon: "youkaisfeasts:dark_tea"
@@ -1648,7 +1712,9 @@
 			y: 14.0d
 		}
 		{
-			description: ["Uma bebida da casa de chá. Chás vêm da chaleira; vinhos e saquês, do tanque de fermentação. Registrar exige apenas ter o item uma vez; nada é consumido. A receita e a estação de preparo estão no EMI."]
+			description: [
+				"Uma bebida da casa de chá. Chás vêm da chaleira; vinhos e saquês, do tanque de fermentação. A receita e a estação de preparo estão no EMI."
+			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
 			icon: "youkaisfeasts:genmai_tea"
@@ -1673,7 +1739,9 @@
 			y: 16.0d
 		}
 		{
-			description: ["Uma bebida da casa de chá. Chás vêm da chaleira; vinhos e saquês, do tanque de fermentação. Registrar exige apenas ter o item uma vez; nada é consumido. A receita e a estação de preparo estão no EMI."]
+			description: [
+				"Uma bebida da casa de chá. Chás vêm da chaleira; vinhos e saquês, do tanque de fermentação. A receita e a estação de preparo estão no EMI."
+			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
 			icon: "youkaisfeasts:sakura_honey_tea"
@@ -1698,7 +1766,9 @@
 			y: 16.0d
 		}
 		{
-			description: ["Uma bebida da casa de chá. Chás vêm da chaleira; vinhos e saquês, do tanque de fermentação. Registrar exige apenas ter o item uma vez; nada é consumido. A receita e a estação de preparo estão no EMI."]
+			description: [
+				"Uma bebida da casa de chá. Chás vêm da chaleira; vinhos e saquês, do tanque de fermentação. A receita e a estação de preparo estão no EMI."
+			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
 			icon: "youkaisfeasts:red_wine"
@@ -1723,7 +1793,9 @@
 			y: 16.0d
 		}
 		{
-			description: ["Uma bebida da casa de chá. Chás vêm da chaleira; vinhos e saquês, do tanque de fermentação. Registrar exige apenas ter o item uma vez; nada é consumido. A receita e a estação de preparo estão no EMI."]
+			description: [
+				"Uma bebida da casa de chá. Chás vêm da chaleira; vinhos e saquês, do tanque de fermentação. A receita e a estação de preparo estão no EMI."
+			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
 			icon: "youkaisfeasts:white_wine"
@@ -1748,7 +1820,9 @@
 			y: 18.0d
 		}
 		{
-			description: ["Uma bebida da casa de chá. Chás vêm da chaleira; vinhos e saquês, do tanque de fermentação. Registrar exige apenas ter o item uma vez; nada é consumido. A receita e a estação de preparo estão no EMI."]
+			description: [
+				"Uma bebida da casa de chá. Chás vêm da chaleira; vinhos e saquês, do tanque de fermentação. A receita e a estação de preparo estão no EMI."
+			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
 			icon: "youkaisfeasts:burgundy"
@@ -1773,7 +1847,9 @@
 			y: 18.0d
 		}
 		{
-			description: ["Uma bebida da casa de chá. Chás vêm da chaleira; vinhos e saquês, do tanque de fermentação. Registrar exige apenas ter o item uma vez; nada é consumido. A receita e a estação de preparo estão no EMI."]
+			description: [
+				"Uma bebida da casa de chá. Chás vêm da chaleira; vinhos e saquês, do tanque de fermentação. A receita e a estação de preparo estão no EMI."
+			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
 			icon: "youkaisfeasts:champagne"
@@ -1798,7 +1874,9 @@
 			y: 18.0d
 		}
 		{
-			description: ["Uma bebida da casa de chá. Chás vêm da chaleira; vinhos e saquês, do tanque de fermentação. Registrar exige apenas ter o item uma vez; nada é consumido. A receita e a estação de preparo estão no EMI."]
+			description: [
+				"Uma bebida da casa de chá. Chás vêm da chaleira; vinhos e saquês, do tanque de fermentação. A receita e a estação de preparo estão no EMI."
+			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
 			icon: "youkaisfeasts:mead"
@@ -1823,7 +1901,9 @@
 			y: 20.0d
 		}
 		{
-			description: ["Uma bebida da casa de chá. Chás vêm da chaleira; vinhos e saquês, do tanque de fermentação. Registrar exige apenas ter o item uma vez; nada é consumido. A receita e a estação de preparo estão no EMI."]
+			description: [
+				"Uma bebida da casa de chá. Chás vêm da chaleira; vinhos e saquês, do tanque de fermentação. A receita e a estação de preparo estão no EMI."
+			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
 			icon: "youkaisfeasts:dassai"
@@ -1848,7 +1928,9 @@
 			y: 20.0d
 		}
 		{
-			description: ["Uma bebida da casa de chá. Chás vêm da chaleira; vinhos e saquês, do tanque de fermentação. Registrar exige apenas ter o item uma vez; nada é consumido. A receita e a estação de preparo estão no EMI."]
+			description: [
+				"Uma bebida da casa de chá. Chás vêm da chaleira; vinhos e saquês, do tanque de fermentação. A receita e a estação de preparo estão no EMI."
+			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
 			icon: "youkaisfeasts:kiku"
@@ -1873,7 +1955,9 @@
 			y: 20.0d
 		}
 		{
-			description: ["Uma bebida da casa de chá. Chás vêm da chaleira; vinhos e saquês, do tanque de fermentação. Registrar exige apenas ter o item uma vez; nada é consumido. A receita e a estação de preparo estão no EMI."]
+			description: [
+				"Uma bebida da casa de chá. Chás vêm da chaleira; vinhos e saquês, do tanque de fermentação. A receita e a estação de preparo estão no EMI."
+			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
 			icon: "youkaisfeasts:hakutsuru"
@@ -1898,7 +1982,9 @@
 			y: 22.0d
 		}
 		{
-			description: ["Uma bebida da casa de chá. Chás vêm da chaleira; vinhos e saquês, do tanque de fermentação. Registrar exige apenas ter o item uma vez; nada é consumido. A receita e a estação de preparo estão no EMI."]
+			description: [
+				"Uma bebida da casa de chá. Chás vêm da chaleira; vinhos e saquês, do tanque de fermentação. A receita e a estação de preparo estão no EMI."
+			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
 			icon: "youkaisfeasts:red_grape_juice"
@@ -1923,7 +2009,9 @@
 			y: 22.0d
 		}
 		{
-			description: ["Uma bebida da casa de chá. Chás vêm da chaleira; vinhos e saquês, do tanque de fermentação. Registrar exige apenas ter o item uma vez; nada é consumido. A receita e a estação de preparo estão no EMI."]
+			description: [
+				"Uma bebida da casa de chá. Chás vêm da chaleira; vinhos e saquês, do tanque de fermentação. A receita e a estação de preparo estão no EMI."
+			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
 			icon: "youkaisfeasts:white_grape_juice"

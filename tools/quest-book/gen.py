@@ -13,7 +13,7 @@ import zipfile
 
 sys.path.insert(0, os.path.dirname(__file__))
 import core  # noqa: E402
-import chapters_a, chapters_b, chapters_c, chapters_farm, chapters_ships  # noqa: E402
+import chapters_a, chapters_album, chapters_b, chapters_c, chapters_farm, chapters_ships, engenhos  # noqa: E402
 
 ROOT = core.ROOT
 CH = 'config/ftbquests/quests/chapters/'
@@ -41,7 +41,7 @@ def main():
     rare = jar_tag('perfectplushies', api + 'rare_treasure_plushies.json') + jar_tag('perfectplushies', api + 'rare_village_plushies.json')
     village = [p for p in village if p not in rare]
 
-    chapters = (chapters_a.build() + chapters_farm.build() + chapters_b.build() + chapters_ships.build()
+    chapters = (chapters_a.build() + chapters_farm.build() + chapters_b.build() + chapters_ships.build() + chapters_album.build()
                 + chapters_c.build(village, treasure, rare))
     by_code = {c.code: c for c in chapters}
 
@@ -64,6 +64,22 @@ def main():
     ef01.raw = [bl[i] for i in od]
     ef01.header = head
     blocks.update(bl)
+
+    # ---------------- Engenhos e Ferrovias: posições das quests legadas e decoração (engenhos.py)
+    imgs = engenhos.imagens()
+    for ch, pos in ((ef01, engenhos.EF01_POS), (by_code['EF02'], engenhos.EF02_POS), (by_code['EF03'], engenhos.EF03_POS)):
+        moved = []
+        for b in ch.raw:
+            qid = re.search(r'^			id: "([0-9A-F]{16})"', b, re.M).group(1)
+            if qid in pos:
+                b = core.move(b, *pos[qid])
+            if ch is ef01 and qid in engenhos.EF01_DEPS:
+                b = engenhos.set_deps(b, engenhos.EF01_DEPS[qid])
+            moved.append(b)
+        ch.raw = moved
+    ef01.header = core.header_with_images(ef01.header, imgs['EF01'])
+    by_code['EF02'].images = imgs['EF02']
+    by_code['EF03'].images = imgs['EF03']
     mblocks = {}
 
     chapters.append(ef01)

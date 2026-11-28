@@ -297,7 +297,7 @@
 		{
 			description: [
 				"Com um instrumento na mão, clique com o botão direito para abrir a lista de melodias. Você pode tocar as que vêm com o mod ou importar arquivos MIDI."
-				"Quem estiver por perto ouve: dá para montar banda, serenata e festa de colheita. Qualquer instrumento conta; a coleção abaixo é toda opcional."
+				"Quem estiver por perto ouve: dá para montar banda, serenata e festa de colheita."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false

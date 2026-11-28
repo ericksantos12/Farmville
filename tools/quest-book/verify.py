@@ -17,9 +17,9 @@ def parse(s):
             while True:
                 ws()
                 if s[i] == '}': i += 1; return d
-                m = re.compile(r'[A-Za-z0-9_.]+').match(s, i)
+                m = re.compile(r'[A-Za-z0-9_.]+|"[^"\\]*"').match(s, i)   # chave nua ou entre aspas ("patchouli:book")
                 assert m, 'chave inválida em %d: %r' % (i, s[i:i+30])
-                k = m.group(0); i = m.end(); ws()
+                k = m.group(0).strip('"'); i = m.end(); ws()
                 assert s[i] == ':', 'faltou : em %d' % i
                 i += 1
                 assert k not in d, 'chave repetida %s' % k

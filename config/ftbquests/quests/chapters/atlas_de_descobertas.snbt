@@ -11,7 +11,7 @@
 		{
 			description: [
 				"Com o Lootr, baús de estruturas guardam um saque separado para cada jogador. Quem chega depois ainda encontra a sua parte."
-				"Por isso, não quebre esses baús: deixe-os para o próximo viajante. A tarefa detecta a abertura."
+				"Por isso, não quebre esses baús: deixe-os para o próximo viajante."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -40,7 +40,6 @@
 			dependencies: ["7A0A100000000001"]
 			description: [
 				"Dez tesouros abertos pelo mundo. Você já conhece o cheiro de ruína, de mina abandonada e de navio afundado."
-				"O marco usa a contagem do próprio Lootr."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -99,7 +98,6 @@
 			dependencies: ["7A0A100000000001"]
 			description: [
 				"Barris de vilas e estruturas também têm saque individual."
-				"A tarefa detecta a abertura."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -128,7 +126,6 @@
 		{
 			description: [
 				"Minas abandonadas escondem carrinhos com baú. Leve tochas e cuidado com as aranhas."
-				"A tarefa detecta a abertura."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -157,7 +154,7 @@
 		{
 			description: [
 				"Bordos de outono, pomares, bétulas prateadas, magnólias e salgueiros: florestas temperadas para passear sem pressa."
-				"Qualquer bioma da família conta: ninguém precisa visitar todos. A Bússola da Natureza ajuda a encontrar um deles."
+				"A Bússola da Natureza ajuda a encontrar essas paisagens."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -185,7 +182,7 @@
 		{
 			description: [
 				"Taigas boreais, sequoias gigantes, tundras e picos gelados. Leve agasalho e uma boa sopa."
-				"Qualquer bioma da família conta: ninguém precisa visitar todos. A Bússola da Natureza ajuda a encontrar um deles."
+				"A Bússola da Natureza ajuda a encontrar essas paisagens."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -213,7 +210,7 @@
 		{
 			description: [
 				"Campos de papoulas, trevos, cevada e abóboras, pradarias e colinas lilases: paisagens abertas, boas para fazenda e cavalo."
-				"Qualquer bioma da família conta: ninguém precisa visitar todos. A Bússola da Natureza ajuda a encontrar um deles."
+				"A Bússola da Natureza ajuda a encontrar essas paisagens."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -241,7 +238,7 @@
 		{
 			description: [
 				"Desertos de cactos e iúcas, savanas de baobás, o outback e paredões de pedra. Água na mochila, sempre."
-				"Qualquer bioma da família conta: ninguém precisa visitar todos. A Bússola da Natureza ajuda a encontrar um deles."
+				"A Bússola da Natureza ajuda a encontrar essas paisagens."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -269,7 +266,7 @@
 		{
 			description: [
 				"Pântanos, brejos, rios, recifes, praias e florestas tropicais. Onde há água, há vida e geralmente um bom ponto de pesca."
-				"Qualquer bioma da família conta: ninguém precisa visitar todos. A Bússola da Natureza ajuda a encontrar um deles."
+				"A Bússola da Natureza ajuda a encontrar essas paisagens."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -297,7 +294,7 @@
 		{
 			description: [
 				"Cavernas de cogumelos luminosos, abismos de prismarinho, galerias de redstone e fornalhas naturais."
-				"Qualquer bioma da família conta: ninguém precisa visitar todos. A Bússola da Natureza ajuda a encontrar um deles."
+				"A Bússola da Natureza ajuda a encontrar essas paisagens."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false

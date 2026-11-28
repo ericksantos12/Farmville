@@ -72,7 +72,7 @@
 			dependencies: ["7A10100000000001"]
 			description: [
 				"Quatro lingotes de ferro reforçam a netherita. É a liga mais barata e a porta de entrada das outras."
-				"O marco registra um lingote da liga. Você não precisa refazer todo o equipamento a cada nível."
+				"Você não precisa refazer todo o equipamento a cada nível."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -101,7 +101,6 @@
 			dependencies: ["7A10100000000002"]
 			description: [
 				"Escolha uma única peça para melhorar: a picareta de sempre, a espada preferida ou as botas de estimação."
-				"Qualquer ferramenta ou peça de armadura desta liga conta. O conjunto completo não é pedido em lugar nenhum."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -137,7 +136,7 @@
 			dependencies: ["7A10100000000002"]
 			description: [
 				"A liga de ouro parte da de ferro. Piglins respeitam quem a veste, como respeitam o ouro."
-				"O marco registra um lingote da liga. Você não precisa refazer todo o equipamento a cada nível."
+				"Você não precisa refazer todo o equipamento a cada nível."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -166,7 +165,6 @@
 			dependencies: ["7A10100000000004"]
 			description: [
 				"Escolha uma única peça para melhorar: a picareta de sempre, a espada preferida ou as botas de estimação."
-				"Qualquer ferramenta ou peça de armadura desta liga conta. O conjunto completo não é pedido em lugar nenhum."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -202,7 +200,7 @@
 			dependencies: ["7A10100000000004"]
 			description: [
 				"A liga de esmeralda parte da de ouro. Dizem que aldeões olham com outros olhos para quem a carrega."
-				"O marco registra um lingote da liga. Você não precisa refazer todo o equipamento a cada nível."
+				"Você não precisa refazer todo o equipamento a cada nível."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -231,7 +229,6 @@
 			dependencies: ["7A10100000000006"]
 			description: [
 				"Escolha uma única peça para melhorar: a picareta de sempre, a espada preferida ou as botas de estimação."
-				"Qualquer ferramenta ou peça de armadura desta liga conta. O conjunto completo não é pedido em lugar nenhum."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -267,7 +264,7 @@
 			dependencies: ["7A10100000000006"]
 			description: [
 				"A liga de diamante é o topo: parte da de esmeralda e fecha a linha de melhorias."
-				"O marco registra um lingote da liga. Você não precisa refazer todo o equipamento a cada nível."
+				"Você não precisa refazer todo o equipamento a cada nível."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -296,7 +293,6 @@
 			dependencies: ["7A10100000000008"]
 			description: [
 				"Escolha uma única peça para melhorar: a picareta de sempre, a espada preferida ou as botas de estimação."
-				"Qualquer ferramenta ou peça de armadura desta liga conta. O conjunto completo não é pedido em lugar nenhum."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false

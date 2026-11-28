@@ -217,7 +217,6 @@
 				"Depois de montar a planta, clique com &etábuas&r em cada armação: a primeira tábua define a madeira e mais três completam a armação, ou seja, quatro tábuas por armação. Use a mesma madeira no casco inteiro: é ela que dá a cor do barco e os materiais das próximas etapas. São 24 tábuas no total."
 				"Por fim, coloque uma forqueta em cima de cada armação do meio, uma de cada lado, de fora do barco e olhando para o casco. Tábuas e forquetas podem vir em qualquer ordem: quando o casco estiver completo e as duas forquetas no lugar, o barco aparece."
 				"Se aparecer \"No Valid Hull Structure Found\", confira a direção das setas e se todas as armações levaram as quatro tábuas."
-				"O marco usa o avanço do próprio mod."
 				"{@pagebreak}"
 				"&3&lControles padrão"
 				"&eW&r / &eS&r: remar para a frente e para trás."
@@ -358,7 +357,6 @@
 				"10. Âncora: 1"
 				"11. Cordame: 8 laços"
 				"Na conta final: 34 toras descascadas, 116 tábuas, 24 lãs brancas, 16 cercas, 8 laços, uma âncora e quatro cunhos."
-				"O marco usa o avanço do próprio mod."
 				"{@pagebreak}"
 				"&3&lControles padrão"
 				"Sente-se no lugar do leme, na popa: é ele que pilota."
@@ -395,7 +393,6 @@
 		{
 			description: [
 				"O sloop tem lugares próprios para canhões: clique num lugar vazio com o canhão (Cannon) e, se ele não encaixar, tente outro. A munição (Cannonball) sai de ferro, papel e pólvora. Ninguém precisa de guerra para gostar de um estrondo bonito."
-				"Usa o avanço do próprio mod."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -425,7 +422,6 @@
 			dependencies: ["7A20100000000007"]
 			description: [
 				"Com três canhões do mesmo lado do sloop, dispare todos juntos."
-				"Usa o avanço do próprio mod."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -454,7 +450,6 @@
 		{
 			description: [
 				"Todo marinheiro solitário merece companhia. Coloque um suporte de armadura num dos lugares do barco."
-				"Usa o avanço do próprio mod."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -483,7 +478,6 @@
 		{
 			description: [
 				"Os lugares do barco aceitam blocos: clique num assento vazio com um baú, barril, fornalha ou bancada e ele vira um compartimento. Agora experimente viajar dentro de um barril."
-				"Usa o avanço do próprio mod."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -512,7 +506,6 @@
 		{
 			description: [
 				"Tinja o barco de preto e batize-o com uma etiqueta de nome: \"The Black Pearl\". O resto da lenda é com você."
-				"Usa o avanço do próprio mod."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false

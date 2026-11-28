@@ -11,7 +11,6 @@
 		{
 			description: [
 				"No Icy's Better Horses, cavalos têm raça, temperamento e vínculo com o dono. Dome um, dê um nome e cuide: ele retribui."
-				"A tarefa usa o avanço do mod, concedido quando o cavalo passa a ser seu."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -40,7 +39,6 @@
 			dependencies: ["7A12100000000001"]
 			description: [
 				"A sela reforçada abre espaços de equipamento no cavalo: ferraduras, kit médico, estabilizador, engate de carroça."
-				"A tarefa registra posse, sem consumir: troca e presente também valem."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -69,7 +67,6 @@
 			dependencies: ["7A12100000000002"]
 			description: [
 				"Ferraduras protegem os cascos em viagens longas e o kit médico cuida do cavalo quando o passeio dá errado."
-				"A tarefa pede as duas peças; instalá-las é com você e com a sela reforçada."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -84,20 +81,20 @@
 			size: 1.0d
 			subtitle: "&bA — Aprendizado"
 			tasks: [
-				{
-					consume_items: false
-					id: "7A12200000000003"
-					item: "icys-better-horses:horse_hooves_gear"
-					match_nbt: false
-					type: "item"
-				}
-				{
-					consume_items: false
-					id: "7A12200000000004"
-					item: "icys-better-horses:horse_medkit_gear"
-					match_nbt: false
-					type: "item"
-				}
+			{
+				consume_items: false
+				id: "7A12200000000003"
+				item: "icys-better-horses:horse_hooves_gear"
+				match_nbt: false
+				type: "item"
+			}
+			{
+				consume_items: false
+				id: "7A12200000000004"
+				item: "icys-better-horses:horse_medkit_gear"
+				match_nbt: false
+				type: "item"
+			}
 			]
 			title: "&dFerraduras"
 			x: 4.0d
@@ -107,7 +104,6 @@
 			dependencies: ["7A12100000000001"]
 			description: [
 				"Todo cavalo precisa de uma baia para chamar de casa. Com a casa definida, ele sabe para onde voltar."
-				"A tarefa detecta a casa definida."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -136,7 +132,7 @@
 			dependencies: ["7A12100000000004"]
 			description: [
 				"Passeios, cuidado e petiscos constroem o vínculo. No máximo, vocês dois se entendem sem rédea."
-				"O marco usa o avanço do mod. Não há atalho: é convivência."
+				"Não há atalho: é convivência."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -164,11 +160,17 @@
 		{
 			description: [
 				"O manual do próprio mod explica raças, equipamento, vínculo e criação com mais detalhe do que cabe aqui."
-				"A tarefa registra posse, sem consumir: troca e presente também valem."
+				"Sai de um livro comum com um baú ou uma peça de estábulo, como a sela reforçada, na bancada."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
-			icon: "icys-better-horses:stable_handbook_book"
+			icon: {
+				Count: 1
+				id: "patchouli:guide_book"
+				tag: {
+					"patchouli:book": "icys_better_horses:stable_handbook"
+				}
+			}
 			id: "7A12100000000006"
 			rewards: [{
 				id: "7A12300000000006"
@@ -181,8 +183,15 @@
 			tasks: [{
 				consume_items: false
 				id: "7A12200000000007"
-				item: "icys-better-horses:stable_handbook_book"
-				match_nbt: false
+				item: {
+					Count: 1
+					id: "patchouli:guide_book"
+					tag: {
+						"patchouli:book": "icys_better_horses:stable_handbook"
+					}
+				}
+				match_nbt: true
+				title: "Obtenha o Stable Handbook"
 				type: "item"
 			}]
 			title: "&dManual do estábulo"
@@ -192,7 +201,6 @@
 		{
 			description: [
 				"Dois cavalos bem cuidados, um pouco de privacidade e logo há um potro desengonçado no pasto."
-				"A tarefa detecta o nascimento."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -222,7 +230,6 @@
 			dependencies: ["7A12100000000007"]
 			description: [
 				"Cruzar raças combina características dos pais. Criadores pacientes chegam a cavalos sob medida."
-				"A tarefa detecta o potro mestiço."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -280,7 +287,6 @@
 		{
 			description: [
 				"O engate de carroça transforma o cavalo em transporte de carga e de passageiros. Ótimo com as estradas do Via Romana."
-				"A tarefa registra posse, sem consumir: troca e presente também valem."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -296,21 +302,21 @@
 			size: 1.0d
 			subtitle: "&dC — Opcional"
 			tasks: [
-				{
-					consume_items: false
-					id: "7A1220000000000B"
-					item: "icys-better-horses:horse_cart_gear"
-					match_nbt: false
-					type: "item"
-				}
-				{
-					consume_items: false
-					count: 2L
-					id: "7A1220000000000C"
-					item: "icys-better-horses:wheel"
-					match_nbt: false
-					type: "item"
-				}
+			{
+				consume_items: false
+				id: "7A1220000000000B"
+				item: "icys-better-horses:horse_cart_gear"
+				match_nbt: false
+				type: "item"
+			}
+			{
+				consume_items: false
+				count: 2L
+				id: "7A1220000000000C"
+				item: "icys-better-horses:wheel"
+				match_nbt: false
+				type: "item"
+			}
 			]
 			title: "&dCarroça atrelada"
 			x: 6.0d
@@ -319,7 +325,6 @@
 		{
 			description: [
 				"Raça, treino e estrada boa: descubra quão rápido seu melhor cavalo consegue ir."
-				"Usa o avanço do mod, que mede a velocidade máxima."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -348,7 +353,7 @@
 		{
 			description: [
 				"Uma raça para o caderno do criador. Cada uma prefere certas paisagens e tem porte e temperamento próprios."
-				"Chegue perto e mire no cavalo até a tarefa registrar. Observar basta; domar é opcional."
+				"Observar já é um começo; domar fica para quando você se apaixonar."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -377,7 +382,7 @@
 		{
 			description: [
 				"Uma raça para o caderno do criador. Cada uma prefere certas paisagens e tem porte e temperamento próprios."
-				"Chegue perto e mire no cavalo até a tarefa registrar. Observar basta; domar é opcional."
+				"Observar já é um começo; domar fica para quando você se apaixonar."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -406,7 +411,7 @@
 		{
 			description: [
 				"Uma raça para o caderno do criador. Cada uma prefere certas paisagens e tem porte e temperamento próprios."
-				"Chegue perto e mire no cavalo até a tarefa registrar. Observar basta; domar é opcional."
+				"Observar já é um começo; domar fica para quando você se apaixonar."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -435,7 +440,7 @@
 		{
 			description: [
 				"Uma raça para o caderno do criador. Cada uma prefere certas paisagens e tem porte e temperamento próprios."
-				"Chegue perto e mire no cavalo até a tarefa registrar. Observar basta; domar é opcional."
+				"Observar já é um começo; domar fica para quando você se apaixonar."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -464,7 +469,7 @@
 		{
 			description: [
 				"Uma raça para o caderno do criador. Cada uma prefere certas paisagens e tem porte e temperamento próprios."
-				"Chegue perto e mire no cavalo até a tarefa registrar. Observar basta; domar é opcional."
+				"Observar já é um começo; domar fica para quando você se apaixonar."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -493,7 +498,7 @@
 		{
 			description: [
 				"Uma raça para o caderno do criador. Cada uma prefere certas paisagens e tem porte e temperamento próprios."
-				"Chegue perto e mire no cavalo até a tarefa registrar. Observar basta; domar é opcional."
+				"Observar já é um começo; domar fica para quando você se apaixonar."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -522,7 +527,7 @@
 		{
 			description: [
 				"Uma raça para o caderno do criador. Cada uma prefere certas paisagens e tem porte e temperamento próprios."
-				"Chegue perto e mire no cavalo até a tarefa registrar. Observar basta; domar é opcional."
+				"Observar já é um começo; domar fica para quando você se apaixonar."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -551,7 +556,7 @@
 		{
 			description: [
 				"Uma raça para o caderno do criador. Cada uma prefere certas paisagens e tem porte e temperamento próprios."
-				"Chegue perto e mire no cavalo até a tarefa registrar. Observar basta; domar é opcional."
+				"Observar já é um começo; domar fica para quando você se apaixonar."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -580,7 +585,7 @@
 		{
 			description: [
 				"Uma raça para o caderno do criador. Cada uma prefere certas paisagens e tem porte e temperamento próprios."
-				"Chegue perto e mire no cavalo até a tarefa registrar. Observar basta; domar é opcional."
+				"Observar já é um começo; domar fica para quando você se apaixonar."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -609,7 +614,7 @@
 		{
 			description: [
 				"Uma raça para o caderno do criador. Cada uma prefere certas paisagens e tem porte e temperamento próprios."
-				"Chegue perto e mire no cavalo até a tarefa registrar. Observar basta; domar é opcional."
+				"Observar já é um começo; domar fica para quando você se apaixonar."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -638,7 +643,7 @@
 		{
 			description: [
 				"Uma raça para o caderno do criador. Cada uma prefere certas paisagens e tem porte e temperamento próprios."
-				"Chegue perto e mire no cavalo até a tarefa registrar. Observar basta; domar é opcional."
+				"Observar já é um começo; domar fica para quando você se apaixonar."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -667,7 +672,7 @@
 		{
 			description: [
 				"Uma raça para o caderno do criador. Cada uma prefere certas paisagens e tem porte e temperamento próprios."
-				"Chegue perto e mire no cavalo até a tarefa registrar. Observar basta; domar é opcional."
+				"Observar já é um começo; domar fica para quando você se apaixonar."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -696,7 +701,7 @@
 		{
 			description: [
 				"Uma raça para o caderno do criador. Cada uma prefere certas paisagens e tem porte e temperamento próprios."
-				"Chegue perto e mire no cavalo até a tarefa registrar. Observar basta; domar é opcional."
+				"Observar já é um começo; domar fica para quando você se apaixonar."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -725,7 +730,7 @@
 		{
 			description: [
 				"Uma raça para o caderno do criador. Cada uma prefere certas paisagens e tem porte e temperamento próprios."
-				"Chegue perto e mire no cavalo até a tarefa registrar. Observar basta; domar é opcional."
+				"Observar já é um começo; domar fica para quando você se apaixonar."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -754,7 +759,7 @@
 		{
 			description: [
 				"Uma raça para o caderno do criador. Cada uma prefere certas paisagens e tem porte e temperamento próprios."
-				"Chegue perto e mire no cavalo até a tarefa registrar. Observar basta; domar é opcional."
+				"Observar já é um começo; domar fica para quando você se apaixonar."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false

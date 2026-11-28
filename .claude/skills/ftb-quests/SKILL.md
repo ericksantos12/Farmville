@@ -41,6 +41,7 @@ config/ftbquests/quests/
 - Item serialization is version-specific: Lilyvale 1.20.1 uses string item IDs for the simple tasks, rewards, and icons shown in its chapters
 - Reward `type` values are **plain strings** without namespace prefix: use `"item"`, `"command"`, `"custom"`, NOT `"ftbquests:item"`
 - The KubeJS event for custom rewards is `FTBQuestsEvents.customReward()` (NOT `FTBQuestsKubeJSEvents`)
+- **Lilyvale descriptions talk about the mod, not the quest mechanics.** Never explain how the task is checked or what counts: no "A tarefa registra posse, sem consumir", "A tarefa detecta...", "Usa o avanço do próprio mod", "Qualquer cor/material conta", "o check é uma confirmação manual" or similar lines. The task list and its titles already show that. Describe what the item or mod does, how to get it, and how to use it in play.
 
 For the full SNBT syntax reference, see `references/snbt-format.md`.
 For complete task/reward type specifications, see `references/tasks-and-rewards.md`.
