@@ -31,7 +31,7 @@ XP = {'A': 50, 'M': 150, 'C': 25}
 class Registry:
     def __init__(self):
         self.items, self.advs, self.ents = set(), set(), set()
-        self.biomes, self.structs, self.dims = set(), set(), set()
+        self.biomes, self.structs, self.dims, self.books = set(), set(), set(), set()
         jars = glob.glob(os.path.join(ROOT, 'mods', '*.jar')) + [MC_JAR]
         # Pastas extras de JARs (separadas por ;) para validar mods ainda não baixados em mods/.
         for extra in filter(None, os.environ.get('QUEST_EXTRA_JARS', '').split(';')):
@@ -45,6 +45,10 @@ class Registry:
                 m = re.match(r'assets/([^/]+)/models/item/([^/]+)\.json$', n)
                 if m:
                     self.items.add(m.group(1) + ':' + m.group(2))
+                    continue
+                m = re.match(r'data/([^/]+)/patchouli_books/([^/]+)/book\.json$', n)
+                if m:
+                    self.books.add(m.group(1) + ':' + m.group(2))
                     continue
                 m = re.match(r'data/([^/]+)/advancements/(.+)\.json$', n)
                 if m:
@@ -110,6 +114,12 @@ class Chapter:
                                 optional=(kind == 'C') if optional is None else optional))
         return qid
 
+    def retire(self, tasks, xp=True):
+        """Quest removida: consome os IDs (quest, tarefas e recompensa) que ela ocupava, sem escrevê-la.
+        Assim as quests seguintes mantêm IDs e progresso."""
+        self._id('q')
+        self.quests.append(dict(retired=True, ntasks=tasks, xp=xp))
+
     def image(self, path, x, y, w, h, hover=()):
         """Imagem no painel do capítulo; x, y (centro), w e h em unidades de grade, como em q().
         Com w ou h None, a medida sai da proporção do PNG em kubejs/assets."""
@@ -130,6 +140,13 @@ class Chapter:
 
 
 # ---------------------------------------------------------------- SNBT
+def book_item(book, ind):
+    """Livro do Patchouli como item SNBT: patchouli:guide_book com o NBT do livro (ex.: ad_astra:astrodux)."""
+    t = '\t' * ind
+    return ('{\n' + t + 'Count: 1\n' + t + 'id: "patchouli:guide_book"\n' + t + 'tag: {\n' + t + '\t"patchouli:book": %s\n' % esc(book)
+            + t + '}\n' + t[:-1] + '}')
+
+
 def task_snbt(ch, spec, reg, errors, where):
     title = None
     if '|' in spec:
@@ -167,6 +184,11 @@ def task_snbt(ch, spec, reg, errors, where):
         if e not in reg.ents:
             errors.append('%s: entidade inexistente %s' % (where, e))
         p = {'id': esc(tid), 'observe_type': '5', 'timer': '0L', 'to_observe': esc(e), 'type': '"observation"'}
+    elif kind == 'book':
+        b = spec[5:]
+        if b not in reg.books:
+            errors.append('%s: livro do Patchouli inexistente %s' % (where, b))
+        p = {'consume_items': 'false', 'id': esc(tid), 'item': book_item(b, 5), 'match_nbt': 'true', 'type': '"item"'}
     elif kind == 'check':
         p = {'id': esc(tid), 'type': '"checkmark"'}
     elif kind == 'tag':
@@ -189,7 +211,19 @@ def task_snbt(ch, spec, reg, errors, where):
     return '{\n' + '\n'.join(L) + '\n\t\t\t}'
 
 
+def coord(v):
+    """Coordenada no formato do FTB Quests: uma casa decimal, ou duas quando a posição pede."""
+    t = '%.2f' % v
+    return (t[:-1] if t.endswith('0') else t) + 'd'
+
+
 def quest_snbt(ch, q, reg, errors, resolve):
+    if q.get('retired'):
+        for _ in range(q['ntasks']):
+            ch._id('t')
+        if q['xp']:
+            ch._id('r')
+        return None
     where = '%s/%s' % (ch.code, q['key'])
     L = []
     deps = [resolve(ch, d, errors, where) for d in q['deps']]
@@ -200,7 +234,11 @@ def quest_snbt(ch, q, reg, errors, resolve):
     L.append(('description', '[\n' + '\n'.join('\t\t\t\t' + esc(d) for d in q['desc']) + '\n\t\t\t]'))
     L.append(('hide_details_until_startable', 'false'))
     L.append(('hide_text_until_complete', 'false'))
-    if q['icon']:
+    if q['icon'] and q['icon'].startswith('book:'):
+        if q['icon'][5:] not in reg.books:
+            errors.append('%s: livro do Patchouli inexistente %s' % (where, q['icon']))
+        L.append(('icon', book_item(q['icon'][5:], 4)))
+    elif q['icon']:
         if q['icon'] not in reg.items:
             errors.append('%s: ícone inexistente %s' % (where, q['icon']))
         L.append(('icon', esc(q['icon'])))
@@ -218,8 +256,8 @@ def quest_snbt(ch, q, reg, errors, resolve):
     L.append(('tasks', '[' + '\n\t\t\t'.join(tasks) + ']' if len(tasks) == 1 else '[\n\t\t\t' + '\n\t\t\t'.join(tasks) + '\n\t\t\t]'))
     if q['title']:
         L.append(('title', esc(q['title'])))
-    L.append(('x', '%.1fd' % q['x']))
-    L.append(('y', '%.1fd' % q['y']))
+    L.append(('x', coord(q['x'])))
+    L.append(('y', coord(q['y'])))
     return '\t\t{\n' + '\n'.join('\t\t\t%s: %s' % kv for kv in L) + '\n\t\t}'
 
 
@@ -238,7 +276,7 @@ def texture_path(rl):
 
 
 def chapter_snbt(ch, reg, errors, resolve, header=None):
-    blocks = list(ch.raw) + [quest_snbt(ch, q, reg, errors, resolve) for q in ch.quests]
+    blocks = list(ch.raw) + [b for b in (quest_snbt(ch, q, reg, errors, resolve) for q in ch.quests) if b is not None]
     if header is None:
         if ch.icon not in reg.items:
             errors.append('%s: ícone de capítulo inexistente %s' % (ch.code, ch.icon))
@@ -284,6 +322,16 @@ def set_field(block, key, value):
     if re.search(pat, block, re.M):
         return re.sub(pat, lambda m: line, block, count=1, flags=re.M)
     return block.replace('\t\t{\n', '\t\t{\n' + line + '\n', 1)
+
+
+def header_with_images(head, imgs):
+    """Troca (ou cria) o bloco `images` de um cabeçalho de capítulo lido do arquivo."""
+    head = re.sub(r'^\timages: \[\n.*?^\t\]\n', '', head, flags=re.S | re.M)
+    if not imgs:
+        return head
+    bloco = '\timages: [\n\t\t' + '\n\t\t'.join(image_snbt(i, n) for n, i in enumerate(imgs)) + '\n\t]\n'
+    i = re.search(r'^\torder_index:', head, re.M).start()
+    return head[:i] + bloco + head[i:]
 
 
 def apply_images(chapter_path, imgs):

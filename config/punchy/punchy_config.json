@@ -37,14 +37,22 @@
   "firstPersonModelHideEnabled": true,
   "firstPersonModelHidePitch": 60.0,
   "itemBlacklist": [
-    "camerapture:album",
-    "camerapture:picture",
-    "camerapture:camera"
+    "exposure:camera",
+    "exposure_polaroid:instant_camera",
+    "exposure:album",
+    "exposure:signed_album",
+    "exposure:photograph",
+    "exposure:aged_photograph",
+    "exposure:stacked_photographs"
   ],
   "blacklistApplyDualHanded": {
-    "camerapture:album": false,
-    "camerapture:picture": false,
-    "camerapture:camera": false
+    "exposure:camera": false,
+    "exposure_polaroid:instant_camera": false,
+    "exposure:album": false,
+    "exposure:signed_album": false,
+    "exposure:photograph": false,
+    "exposure:aged_photograph": false,
+    "exposure:stacked_photographs": false
   },
   "animationPackSelections": {},
   "animationPackTypeSelections": {},

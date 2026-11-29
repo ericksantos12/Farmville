@@ -11,7 +11,6 @@
 		{
 			description: [
 				"O Ad Astra constrói tudo em aço. Confira no EMI como ele é feito neste pack: a forja de Fogo, Martelo e Aço também trabalha com aço."
-				"A tarefa registra posse, sem consumir: troca e presente também valem."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -41,7 +40,6 @@
 			dependencies: ["7A0F100000000001"]
 			description: [
 				"O compressor transforma lingotes em placas, a pele de qualquer foguete. Ele precisa de energia."
-				"A tarefa registra posse, sem consumir: troca e presente também valem."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -70,7 +68,6 @@
 			dependencies: ["7A0F100000000002"]
 			description: [
 				"A bancada monta o foguete peça por peça: cone, tanques, aletas e motor. O EMI mostra o gabarito de cada nível."
-				"A tarefa registra posse, sem consumir: troca e presente também valem."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -98,7 +95,6 @@
 		{
 			description: [
 				"O gerador a carvão alimenta as primeiras máquinas. Cabos levam a energia; painéis solares vêm depois."
-				"A tarefa registra posse, sem consumir: troca e presente também valem."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -127,7 +123,6 @@
 			dependencies: ["7A0F100000000004"]
 			description: [
 				"O petróleo vem do fundo de oceanos e poços. A refinaria o transforma em combustível, e o foguete só decola de tanque cheio."
-				"A tarefa pede a refinaria e um balde de combustível."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -142,20 +137,20 @@
 			size: 1.0d
 			subtitle: "&bA — Aprendizado"
 			tasks: [
-				{
-					consume_items: false
-					id: "7A0F200000000005"
-					item: "ad_astra:fuel_refinery"
-					match_nbt: false
-					type: "item"
-				}
-				{
-					consume_items: false
-					id: "7A0F200000000006"
-					item: "ad_astra:fuel_bucket"
-					match_nbt: false
-					type: "item"
-				}
+			{
+				consume_items: false
+				id: "7A0F200000000005"
+				item: "ad_astra:fuel_refinery"
+				match_nbt: false
+				type: "item"
+			}
+			{
+				consume_items: false
+				id: "7A0F200000000006"
+				item: "ad_astra:fuel_bucket"
+				match_nbt: false
+				type: "item"
+			}
 			]
 			title: "&5Combustível"
 			x: 2.0d
@@ -164,7 +159,7 @@
 		{
 			description: [
 				"O carregador de oxigênio produz ar a partir de água e enche tanques e o próprio traje. Sem oxigênio no espaço, o passeio é curto."
-				"A tarefa detecta apenas os itens: ter o tanque não prova que ele está cheio. Confira o medidor antes de embarcar."
+				"Confira o medidor antes de embarcar."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -179,20 +174,20 @@
 			size: 1.0d
 			subtitle: "&bA — Aprendizado"
 			tasks: [
-				{
-					consume_items: false
-					id: "7A0F200000000007"
-					item: "ad_astra:oxygen_loader"
-					match_nbt: false
-					type: "item"
-				}
-				{
-					consume_items: false
-					id: "7A0F200000000008"
-					item: "ad_astra:gas_tank"
-					match_nbt: false
-					type: "item"
-				}
+			{
+				consume_items: false
+				id: "7A0F200000000007"
+				item: "ad_astra:oxygen_loader"
+				match_nbt: false
+				type: "item"
+			}
+			{
+				consume_items: false
+				id: "7A0F200000000008"
+				item: "ad_astra:gas_tank"
+				match_nbt: false
+				type: "item"
+			}
 			]
 			title: "&5Ar para a viagem"
 			x: 0.0d
@@ -206,13 +201,7 @@
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
-			icon: {
-				Count: 1
-				id: "ad_astra:space_helmet"
-				tag: {
-					Damage: 0
-				}
-			}
+			icon: "ad_astra:space_helmet"
 			id: "7A0F100000000007"
 			rewards: [{
 				id: "7A0F300000000007"
@@ -237,7 +226,7 @@
 			dependencies: ["7A0F100000000003"]
 			description: [
 				"Foguete montado e plataforma de lançamento pronta. Abasteça, vista o traje, confira o oxigênio e segure o pulo para a contagem regressiva."
-				"O marco registra o foguete e a plataforma no inventário. A decolagem é o próximo passo."
+				"A decolagem é o próximo passo."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -252,20 +241,20 @@
 			size: 1.25d
 			subtitle: "&6M — Marco"
 			tasks: [
-				{
-					advancement: "ad_astra:tier_1_rocket"
-					criterion: ""
-					id: "7A0F20000000000A"
-					title: "Obtenha um foguete de nível 1"
-					type: "advancement"
-				}
-				{
-					consume_items: false
-					id: "7A0F20000000000B"
-					item: "ad_astra:launch_pad"
-					match_nbt: false
-					type: "item"
-				}
+			{
+				advancement: "ad_astra:tier_1_rocket"
+				criterion: ""
+				id: "7A0F20000000000A"
+				title: "Obtenha um foguete de nível 1"
+				type: "advancement"
+			}
+			{
+				consume_items: false
+				id: "7A0F20000000000B"
+				item: "ad_astra:launch_pad"
+				match_nbt: false
+				type: "item"
+			}
 			]
 			title: "&6&lFoguete na rampa"
 			x: 6.0d
@@ -275,7 +264,7 @@
 			dependencies: ["7A0F100000000008"]
 			description: [
 				"Silêncio, poeira cinza e a Terra no horizonte. Você chegou à Lua."
-				"O marco detecta a chegada. Guarde o foguete por perto: ele é a passagem de volta."
+				"Guarde o foguete por perto: ele é a passagem de volta."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -303,7 +292,6 @@
 			dependencies: ["7A0F100000000009"]
 			description: [
 				"A velha história tinha um fundo de verdade. O queijo lunar combina com qualquer tábua de frios de Lilyvale."
-				"A tarefa registra posse, sem consumir: troca e presente também valem."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -332,7 +320,6 @@
 		{
 			description: [
 				"O distribuidor enche um ambiente fechado de ar respirável. É o coração de qualquer base fora da Terra."
-				"A tarefa pede o item; uma base selada e funcionando não é detectada automaticamente."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -361,7 +348,6 @@
 		{
 			description: [
 				"Painéis solares rendem mais onde não há atmosfera no caminho. Energia limpa para a base lunar."
-				"A tarefa registra posse, sem consumir: troca e presente também valem."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -390,7 +376,6 @@
 		{
 			description: [
 				"O normalizador devolve a gravidade de casa a um ambiente. Útil para quem cansou de quicar pela sala."
-				"A tarefa registra posse, sem consumir: troca e presente também valem."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -419,7 +404,6 @@
 		{
 			description: [
 				"O rover leva dois astronautas e carga pelas planícies lunares. Tem até rádio."
-				"A tarefa registra posse, sem consumir: troca e presente também valem."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -449,7 +433,6 @@
 			dependencies: ["7A0F100000000009"]
 			description: [
 				"O desh minerado na Lua constrói o foguete de nível 2, capaz de alcançar Marte."
-				"A tarefa registra posse, sem consumir: troca e presente também valem."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -478,7 +461,6 @@
 			dependencies: ["7A0F10000000000F"]
 			description: [
 				"Cânions, tempestades e ruínas de quem chegou antes. Marte guarda o ostrum para o próximo foguete."
-				"O marco detecta a chegada à dimensão."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -506,7 +488,6 @@
 			dependencies: ["7A0F100000000010"]
 			description: [
 				"O foguete de nível 3 alcança Vênus e Mercúrio. O calor de lá pede traje reforçado."
-				"A tarefa registra posse, sem consumir: troca e presente também valem."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -536,7 +517,6 @@
 			dependencies: ["7A0F100000000011"]
 			description: [
 				"Vênus é quente, corrosivo e rico em calorita. Uma visita curta costuma ser suficiente."
-				"A tarefa detecta a chegada à dimensão."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -565,7 +545,6 @@
 			dependencies: ["7A0F100000000011"]
 			description: [
 				"Mercúrio ferve de um lado e congela do outro. Bom lugar para testar a confiança no traje."
-				"A tarefa detecta a chegada à dimensão."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -594,7 +573,6 @@
 			dependencies: ["7A0F100000000012"]
 			description: [
 				"Com calorita de Vênus nasce o foguete de nível 4, capaz de deixar o sistema solar."
-				"A tarefa registra posse, sem consumir: troca e presente também valem."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -624,7 +602,6 @@
 			dependencies: ["7A0F100000000014"]
 			description: [
 				"Glacio orbita outra estrela: gelado, com árvores e ar respirável. Um novo começo, se você quiser um."
-				"A tarefa detecta a chegada à dimensão."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -648,6 +625,47 @@
 			title: "&dOutro sol"
 			x: 24.0d
 			y: 0.0d
+		}
+		{
+			description: [
+				"O Astrodux é o guia do Ad Astra: da primeira decolagem à vida em Marte e nos planetas quentes, com as máquinas de cada etapa."
+				"Sai de um livro, ferro e corante azul na bancada."
+			]
+			hide_details_until_startable: false
+			hide_text_until_complete: false
+			icon: {
+				Count: 1
+				id: "patchouli:guide_book"
+				tag: {
+					"patchouli:book": "ad_astra:astrodux"
+				}
+			}
+			id: "7A0F100000000016"
+			rewards: [{
+				id: "7A0F300000000016"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "&bA — Aprendizado"
+			tasks: [{
+				consume_items: false
+				id: "7A0F200000000019"
+				item: {
+					Count: 1
+					id: "patchouli:guide_book"
+					tag: {
+						"patchouli:book": "ad_astra:astrodux"
+					}
+				}
+				match_nbt: true
+				title: "Obtenha o Astrodux"
+				type: "item"
+			}]
+			title: "&5Manual de bordo"
+			x: 4.0d
+			y: 4.0d
 		}
 	]
 	title: "&5&lDiário de Bordo"

@@ -33,11 +33,12 @@ TEAL = ((0xB8, 0xF8, 0xF0), (0x2C, 0xA8, 0xB0))
 
 # (png, x, y, altura, hover) em unidades do FTB Quests; a largura sai da proporção do PNG
 INICIO = [
-    ('inicio_logo', 2.0, -2.3, 1.7, ['&a&lLilyvale', 'Um modpack aconchegante para jogar com amigos']),
-    ('inicio_subtitulo', 2.0, -1.0, 0.5, ['Comece por aqui']),
-    ('inicio_casa', 2.0, 2.0, 2.5, ['Um lar no vale']),
-    ('inicio_placa', 6.6, 0.4, 2.4, ['Fazenda, casa, companheiros, engenharia, exploração...', 'Todas as trilhas são opcionais']),
-    ('inicio_lago', 2.0, 6.3, 1.4, ['Lírios no lago de Lilyvale']),
+    # Três cartões numa fileira (x = 0, 2, 4) sob o logo; casa e placa formam um par centrado em x = 2; lago no rodapé.
+    ('inicio_logo', 2.0, -2.4, 1.6, ['&a&lLilyvale', 'Um modpack aconchegante para jogar com amigos']),
+    ('inicio_subtitulo', 2.0, -1.1, 0.5, ['Comece por aqui']),
+    ('inicio_casa', 0.35, 2.7, 2.3, ['Um lar no vale']),
+    ('inicio_placa', 3.5, 2.7, 2.0, ['Fazenda, casa, companheiros, engenharia, exploração...', 'Todas as trilhas são opcionais']),
+    ('inicio_lago', 2.0, 5.0, 1.3, ['Lírios no lago de Lilyvale']),
 ]
 MOCHILA = [
     ('mochila_titulo', 1.2, -2.1, 1.1, ['&b&lMochila e Organização', 'Cada coisa no seu lugar']),
@@ -253,22 +254,6 @@ def polaroide(font, sprite, legenda, angulo):
     return up(img, 5).rotate(angulo, resample=Image.NEAREST, expand=True)
 
 
-def camera_sprite():
-    """Câmera em 16 px desenhada à mão (a textura do Camerapture é o atlas do modelo 3D, não um ícone)."""
-    img = Image.new('RGBA', (16, 16), (0, 0, 0, 0))
-    d = ImageDraw.Draw(img)
-    d.rectangle((1, 5, 14, 13), fill=(0x3A, 0x3A, 0x44, 255))
-    d.rectangle((1, 5, 14, 6), fill=(0x5A, 0x5A, 0x66, 255))
-    d.rectangle((4, 3, 7, 4), fill=(0x3A, 0x3A, 0x44, 255))          # visor
-    d.rectangle((11, 3, 13, 4), fill=(0xD8, 0x3A, 0x32, 255))        # botão
-    d.rectangle((2, 7, 3, 8), fill=(0xF0, 0xF0, 0xE0, 255))          # flash
-    d.ellipse((5, 6, 12, 13), fill=(0x1A, 0x1A, 0x22, 255))          # lente
-    d.ellipse((6, 7, 11, 12), fill=(0x2E, 0x5C, 0x9C, 255))
-    d.point((7, 8), fill=(0xC8, 0xE8, 0xFF, 255))
-    d.line((1, 14, 14, 14), fill=(0x22, 0x22, 0x2A, 255))
-    return img
-
-
 def chipped_sprite():
     """Quatro variantes de tábua do Chipped num quadro 2x2, para a polaroide."""
     z = jar('chipped*.jar')
@@ -302,7 +287,7 @@ def gerar():
     s(barris(), 'mochila_barris')
     s(bilhete(font), 'mural_titulo')
     planador = textura('gliders-forge*.jar', 'assets/vc_gliders/textures/item/paraglider_wood.png')
-    camera = camera_sprite()
+    camera = textura('exposure_polaroid*.jar', 'assets/exposure_polaroid/textures/item/instant_camera_gui.png')
     bussola = textura('NaturesCompass*.jar', 'assets/naturescompass/textures/item/naturescompass_00.png')
     s(polaroide(font, planador, 'Voe', 4), 'polaroide_planador')
     s(polaroide(font, camera, 'Fotos', -3), 'polaroide_camera')

@@ -12,14 +12,14 @@
 			color: 16777215
 			corner: false
 			dev: false
-			height: 3.0d
+			height: 2.2d
 			hover: ["&6&lTips \\& Tricks", "Pequenos truques para o dia a dia"]
 			image: "lilyvale:textures/quests/primeiros_dias/mural_titulo.png"
 			order: 0
 			rotation: 0.0d
-			width: 10.5d
-			x: 5.0d
-			y: -3.2d
+			width: 7.7d
+			x: 0.0d
+			y: -3.1d
 		}
 		{
 			alpha: 255
@@ -27,14 +27,14 @@
 			color: 16777215
 			corner: false
 			dev: false
-			height: 3.0d
+			height: 2.2d
 			hover: ["Voe de morro em morro"]
 			image: "lilyvale:textures/quests/primeiros_dias/polaroide_planador.png"
 			order: 1
 			rotation: 0.0d
-			width: 3.0d
-			x: 0.8d
-			y: 7.6d
+			width: 2.2d
+			x: -3.3d
+			y: -1.0d
 		}
 		{
 			alpha: 255
@@ -42,29 +42,14 @@
 			color: 16777215
 			corner: false
 			dev: false
-			height: 3.0d
-			hover: ["Fotografe o vale e revele as fotos"]
-			image: "lilyvale:textures/quests/primeiros_dias/polaroide_camera.png"
-			order: 2
-			rotation: 0.0d
-			width: 3.0d
-			x: 3.7d
-			y: 7.7d
-		}
-		{
-			alpha: 255
-			click: ""
-			color: 16777215
-			corner: false
-			dev: false
-			height: 3.0d
+			height: 2.2d
 			hover: ["Ache o bioma certo"]
 			image: "lilyvale:textures/quests/primeiros_dias/polaroide_bussola.png"
-			order: 3
+			order: 2
 			rotation: 0.0d
-			width: 3.0d
-			x: 6.6d
-			y: 7.6d
+			width: 2.2d
+			x: -3.3d
+			y: 1.3d
 		}
 		{
 			alpha: 255
@@ -72,14 +57,29 @@
 			color: 16777215
 			corner: false
 			dev: false
-			height: 3.0d
+			height: 2.2d
+			hover: ["Foto na hora, sem laboratório"]
+			image: "lilyvale:textures/quests/primeiros_dias/polaroide_camera.png"
+			order: 3
+			rotation: 0.0d
+			width: 2.2d
+			x: 3.3d
+			y: -1.0d
+		}
+		{
+			alpha: 255
+			click: ""
+			color: 16777215
+			corner: false
+			dev: false
+			height: 2.2d
 			hover: ["Dê outra cara ao bloco"]
 			image: "lilyvale:textures/quests/primeiros_dias/polaroide_chipped.png"
 			order: 4
 			rotation: 0.0d
-			width: 3.0d
-			x: 9.5d
-			y: 7.7d
+			width: 2.2d
+			x: 3.3d
+			y: 1.3d
 		}
 	]
 	order_index: 3
@@ -88,7 +88,7 @@
 		{
 			description: [
 				"Um planador de madeira transforma qualquer morro em atalho. Equipe-o, salte e segure o pulo para abrir as asas."
-				"Ele plana, não sobe: escolha um ponto alto e poupe a durabilidade. A receita está no EMI. A tarefa registra posse, sem consumir: troca e presente também valem."
+				"Ele plana, não sobe: escolha um ponto alto e poupe a durabilidade. Há versões de ferro, cobre e do Nether para voos mais longos; as receitas estão no EMI."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -99,7 +99,7 @@
 				type: "xp"
 				xp: 50
 			}]
-			shape: "circle"
+			shape: "hexagon"
 			size: 1.0d
 			subtitle: "&bA — Aprendizado"
 			tasks: [{
@@ -110,110 +110,13 @@
 				type: "item"
 			}]
 			title: "&6Asas de pano"
-			x: 0.0d
-			y: 0.0d
-		}
-		{
-			dependencies: ["7A01100000000001"]
-			description: [
-				"O planador de ferro aguenta voos mais longos. Há melhorias de cobre e do Nether para quem quiser brincar com correntes de ar e calor."
-				"Sugestão de passeio: saltar do ponto mais alto da sua base e pousar na horta sem amassar nada. Só o planador é detectado."
-			]
-			hide_details_until_startable: false
-			hide_text_until_complete: false
-			icon: "vc_gliders:paraglider_iron"
-			id: "7A01100000000002"
-			optional: true
-			rewards: [{
-				id: "7A01300000000002"
-				type: "xp"
-				xp: 25
-			}]
-			shape: "square"
-			size: 1.0d
-			subtitle: "&dC — Opcional"
-			tasks: [{
-				consume_items: false
-				id: "7A01200000000002"
-				item: "vc_gliders:paraglider_iron"
-				match_nbt: false
-				type: "item"
-			}]
-			title: "&dVento mais firme"
-			x: 0.0d
-			y: 4.0d
-		}
-		{
-			description: [
-				"A câmera do Camerapture tira fotos de verdade do seu mundo. Leve papel no inventário: cada clique gasta uma folha."
-				"As fotos podem ir para molduras ou para um álbum. A tarefa registra posse, sem consumir: troca e presente também valem."
-			]
-			hide_details_until_startable: false
-			hide_text_until_complete: false
-			icon: "camerapture:camera"
-			id: "7A01100000000003"
-			rewards: [{
-				id: "7A01300000000003"
-				type: "xp"
-				xp: 50
-			}]
-			shape: "circle"
-			size: 1.0d
-			subtitle: "&bA — Aprendizado"
-			tasks: [{
-				consume_items: false
-				id: "7A01200000000003"
-				item: "camerapture:camera"
-				match_nbt: false
-				type: "item"
-			}]
-			title: "&6Diga xis"
-			x: 2.0d
-			y: 0.0d
-		}
-		{
-			dependencies: ["7A01100000000003"]
-			description: [
-				"Uma foto revelada e um álbum para guardá-la. Fotografe a casa, a colheita, o trem ou aquele pôr do sol que ninguém acreditou."
-				"Qualquer foto serve; o livro não avalia enquadramento. Ainda bem."
-			]
-			hide_details_until_startable: false
-			hide_text_until_complete: false
-			icon: "camerapture:picture"
-			id: "7A01100000000004"
-			optional: true
-			rewards: [{
-				id: "7A01300000000004"
-				type: "xp"
-				xp: 25
-			}]
-			shape: "square"
-			size: 1.0d
-			subtitle: "&dC — Opcional"
-			tasks: [
-			{
-				consume_items: false
-				id: "7A01200000000004"
-				item: "camerapture:picture"
-				match_nbt: false
-				type: "item"
-			}
-			{
-				consume_items: false
-				id: "7A01200000000005"
-				item: "camerapture:album"
-				match_nbt: false
-				type: "item"
-			}
-			]
-			title: "&dPrimeira revelação"
-			x: 2.0d
-			y: 4.0d
+			x: -0.5d
+			y: -0.87d
 		}
 		{
 			description: [
 				"O saco de dormir pula a noite sem mudar seu ponto de renascimento. Perfeito para expedições longas."
-				"Qualquer cor vale. Ele se desgasta com o uso; confira a receita no EMI."
+				"Do mesmo mod vem a rede, que faz o contrário: dorme de dia e acorda à noite, pendurada entre duas cordas com prego. Confira as receitas no EMI."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -224,7 +127,7 @@
 				type: "xp"
 				xp: 50
 			}]
-			shape: "circle"
+			shape: "hexagon"
 			size: 1.0d
 			subtitle: "&bA — Aprendizado"
 			tasks: [{
@@ -241,59 +144,13 @@
 				type: "item"
 			}]
 			title: "&6Dormir sem voltar pra casa"
-			x: 4.0d
+			x: -1.0d
 			y: 0.0d
-		}
-		{
-			dependencies: ["7A01100000000005"]
-			description: [
-				"A rede serve para dormir de dia e acordar à noite. Prenda duas cordas com prego em blocos frente a frente e pendure a rede entre elas."
-				"A tarefa pede a rede e as duas cordas; montar e cochilar ficam por sua conta."
-			]
-			hide_details_until_startable: false
-			hide_text_until_complete: false
-			icon: "comforts:hammock_white"
-			id: "7A01100000000006"
-			optional: true
-			rewards: [{
-				id: "7A01300000000006"
-				type: "xp"
-				xp: 25
-			}]
-			shape: "square"
-			size: 1.0d
-			subtitle: "&dC — Opcional"
-			tasks: [
-			{
-				consume_items: false
-				id: "7A01200000000007"
-				item: {
-					Count: 1
-					id: "itemfilters:tag"
-					tag: {
-						value: "comforts:hammocks"
-					}
-				}
-				title: "Obtenha uma rede de qualquer cor"
-				type: "item"
-			}
-			{
-				consume_items: false
-				count: 2L
-				id: "7A01200000000008"
-				item: "comforts:rope_and_nail"
-				match_nbt: false
-				type: "item"
-			}
-			]
-			title: "&dSoneca da tarde"
-			x: 4.0d
-			y: 4.0d
 		}
 		{
 			description: [
 				"A Bússola da Natureza procura biomas pelo nome. Clique com o botão direito, escolha o destino e siga a agulha."
-				"Combina bem com o Atlas de Descobertas, mas nenhum bioma é obrigatório. A tarefa registra posse, sem consumir: troca e presente também valem."
+				"Combina bem com o Atlas de Descobertas, mas nenhum bioma é obrigatório."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -304,7 +161,7 @@
 				type: "xp"
 				xp: 50
 			}]
-			shape: "circle"
+			shape: "hexagon"
 			size: 1.0d
 			subtitle: "&bA — Aprendizado"
 			tasks: [{
@@ -315,22 +172,20 @@
 				type: "item"
 			}]
 			title: "&6Para que lado fica?"
-			x: 6.0d
+			x: 0.0d
 			y: 0.0d
 		}
 		{
 			description: [
 				"Com as duas mãos vazias, agache e clique com o botão direito em um baú, barril ou animal pequeno para carregá-lo no colo, com todo o conteúdo."
 				"Você anda mais devagar enquanto carrega e alguns blocos e criaturas são bloqueados pela configuração do pack. Solte com o botão direito no chão."
-				"Este cartão é só leitura: não há item para detectar, então o check é uma confirmação manual, sem recompensa."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
 			icon: "minecraft:chest"
 			id: "7A01100000000008"
-			optional: true
 			rewards: [ ]
-			shape: "circle"
+			shape: "hexagon"
 			size: 1.0d
 			subtitle: "&7Dica de leitura"
 			tasks: [{
@@ -339,13 +194,13 @@
 				type: "checkmark"
 			}]
 			title: "&6Mãos à obra"
-			x: 8.0d
-			y: 0.0d
+			x: -0.5d
+			y: 0.87d
 		}
 		{
 			description: [
 				"O Chipped traz sete bancadas que trocam um bloco por variantes decorativas do mesmo material: tábuas entalhadas, pedras lavradas, vidros desenhados. Coloque os blocos na bancada, escolha o visual e retire; a troca é de um para um e dá para voltar ao original na mesma bancada."
-				"A Mesa de Carpinteiro (Carpenters Table) cuida da madeira: tábuas, troncos e afins. Comece por ela; as receitas de todas estão no EMI. A tarefa registra posse, sem consumir: troca e presente também valem."
+				"A Mesa de Carpinteiro (Carpenters Table) cuida da madeira. As outras seis cuidam de pedras, vidros, lãs, plantas, blocos especiais e redstone; as receitas de todas estão no EMI."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -356,7 +211,7 @@
 				type: "xp"
 				xp: 50
 			}]
-			shape: "circle"
+			shape: "hexagon"
 			size: 1.0d
 			subtitle: "&bA — Aprendizado"
 			tasks: [{
@@ -367,88 +222,64 @@
 				type: "item"
 			}]
 			title: "&6Mil caras para cada bloco"
-			x: 10.0d
+			x: 1.0d
 			y: 0.0d
 		}
 		{
-			dependencies: ["7A01100000000009"]
 			description: [
-				"Cada bancada cuida de uma família de blocos:"
-				"&6Mesa de Pedreiro&r (Mason Table): pedras, tijolos e rochas."
-				"&6Soprador de Vidro&r (Glassblower): vidros e painéis, de todas as cores."
-				"&6Mesa de Tear&r (Loom Table): lãs e tapetes."
-				"&6Bancada do Botânico&r (Botanist Workbench): terra, areia, gelo, folhas, cogumelos, abóboras e outros blocos naturais."
-				"&6Bancada de Alquimia&r (Alchemy Bench): blocos de minério, ametista, pedra luminosa, cobre encerado e outros especiais."
-				"&6Mesa de Funileiro&r (Tinkering Table): lanternas, grades de ferro e blocos de redstone."
-				"Uma oficina com as sete transforma qualquer obra. A tarefa registra posse, sem consumir: troca e presente também valem."
+				"A Câmera Instantânea do Exposure Polaroid dispensa revelação e Sala Clara: carregue-a com chapas instantâneas, clique e a foto sai pronta, com moldura branca."
+				"Clique com as chapas na mão sobre a câmera para carregá-la; há chapas coloridas e em preto e branco. Filme, revelação e impressão ficam no capítulo Álbum do Vale."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
-			icon: "chipped:mason_table"
-			id: "7A0110000000000A"
-			optional: true
+			icon: "exposure_polaroid:instant_camera"
+			id: "7A0110000000000B"
 			rewards: [{
-				id: "7A01300000000009"
+				id: "7A0130000000000A"
 				type: "xp"
-				xp: 25
+				xp: 50
 			}]
-			shape: "square"
+			shape: "hexagon"
 			size: 1.0d
-			subtitle: "&dC — Opcional"
-			tasks: [
-			{
+			subtitle: "&bA — Aprendizado"
+			tasks: [{
 				consume_items: false
-				id: "7A0120000000000C"
-				item: "chipped:carpenters_table"
+				id: "7A01200000000013"
+				item: "exposure_polaroid:instant_camera"
 				match_nbt: false
 				type: "item"
-			}
-			{
-				consume_items: false
-				id: "7A0120000000000D"
-				item: "chipped:mason_table"
-				match_nbt: false
-				type: "item"
-			}
-			{
-				consume_items: false
-				id: "7A0120000000000E"
-				item: "chipped:glassblower"
-				match_nbt: false
-				type: "item"
-			}
-			{
-				consume_items: false
-				id: "7A0120000000000F"
-				item: "chipped:loom_table"
-				match_nbt: false
-				type: "item"
-			}
-			{
-				consume_items: false
-				id: "7A01200000000010"
-				item: "chipped:botanist_workbench"
-				match_nbt: false
-				type: "item"
-			}
-			{
-				consume_items: false
-				id: "7A01200000000011"
-				item: "chipped:alchemy_bench"
-				match_nbt: false
-				type: "item"
-			}
-			{
-				consume_items: false
-				id: "7A01200000000012"
-				item: "chipped:tinkering_table"
-				match_nbt: false
-				type: "item"
-			}
+			}]
+			title: "&6Foto na hora"
+			x: 0.5d
+			y: -0.87d
+		}
+		{
+			description: [
+				"Com o Scholar, o livro e pena ganha uma tela nova: cores e negrito, desfazer e refazer, marcador de página, inserir e remover páginas e até exportar ou importar o texto de um arquivo. Livros também podem ser tingidos com corante na bancada."
+				"Bom para diário de viagem, lista de encomendas ou receitas da casa. No atril, o livro mostra o título ao passar o mouse."
 			]
-			title: "&dAteliê completo"
-			x: 10.0d
-			y: 4.0d
+			hide_details_until_startable: false
+			hide_text_until_complete: false
+			icon: "minecraft:writable_book"
+			id: "7A0110000000000C"
+			rewards: [{
+				id: "7A0130000000000B"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "hexagon"
+			size: 1.0d
+			subtitle: "&bA — Aprendizado"
+			tasks: [{
+				consume_items: false
+				id: "7A01200000000014"
+				item: "minecraft:writable_book"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "&6Caderno caprichado"
+			x: 0.5d
+			y: 0.87d
 		}
 	]
 	title: "&6&lTips \\& Tricks"

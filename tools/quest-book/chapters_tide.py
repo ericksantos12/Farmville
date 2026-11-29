@@ -82,7 +82,6 @@ EXTRA = {
     'blazing_swordfish': 'Com a vara flamejante (Blazing Fishing Rod), os peixes do Nether mordem em qualquer lava.',
 }
 
-POSSE = 'A tarefa registra a posse do peixe, sem consumir: pode soltá-lo ou cozinhá-lo depois.'
 
 
 def carregar():
@@ -175,7 +174,6 @@ def descrever(fid, d, secao):
         linhas.append(EXTRA[fid.split(':')[1]])
     if fluido == 'lava' and secao == 'lava':
         linhas.append('Precisa do anzol à prova de lava (Lavaproof Hook) ou de uma vara de netherita.')
-    linhas.append(POSSE)
     return linhas
 
 

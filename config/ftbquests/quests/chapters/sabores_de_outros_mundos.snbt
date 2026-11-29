@@ -11,7 +11,7 @@
 		{
 			description: [
 				"O My Nether's Delight leva a cozinha ao Nether. O fogão de tijolos do Nether (há uma versão de alma) cozinha como o do Farmer's Delight."
-				"Este capítulo é opcional e depende de viajar ao Nether e ao End; nada na fazenda precisa dele. A tarefa registra posse, sem consumir: troca e presente também valem."
+				"Este capítulo é opcional e depende de viajar ao Nether e ao End; nada na fazenda precisa dele."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -39,7 +39,6 @@
 		{
 			description: [
 				"A pimenta-bala cresce em solo do Nether. Dá ardência a curries, espetinhos e sopas."
-				"A tarefa registra posse, sem consumir: troca e presente também valem."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -67,7 +66,6 @@
 		{
 			description: [
 				"O composto de Letios vira solo ressurgente, que faz fungos e plantas do Nether crescerem melhor."
-				"A tarefa registra posse, sem consumir: troca e presente também valem."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -96,7 +94,6 @@
 			dependencies: ["7A1F100000000002"]
 			description: [
 				"Hoglin recheado e assado na panela, servido como banquete no centro da mesa. Não é para qualquer jantar."
-				"O marco registra o banquete no inventário."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -124,7 +121,6 @@
 		{
 			description: [
 				"O End's Delight transforma frutas de coro, carne de shulker e até restos da dragoa em comida."
-				"A tarefa registra posse, sem consumir: troca e presente também valem."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -152,17 +148,10 @@
 		{
 			description: [
 				"Facas de pedra do End, púrpura ou casca de ovo de dragão funcionam na tábua de corte como qualquer outra."
-				"Qualquer faca do End conta."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
-			icon: {
-				Count: 1
-				id: "ends_delight:purpur_knife"
-				tag: {
-					Damage: 0
-				}
-			}
+			icon: "ends_delight:purpur_knife"
 			id: "7A1F100000000006"
 			rewards: [{
 				id: "7A1F300000000006"
@@ -186,7 +175,6 @@
 		{
 			description: [
 				"Flores de coro secas viram um chá de cor estranha e sabor mais estranho ainda."
-				"A tarefa registra posse, sem consumir: troca e presente também valem."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -215,7 +203,6 @@
 			dependencies: ["7A1F100000000006"]
 			description: [
 				"Os dois grandes banquetes do End: ensopado de carne de dragão e ovo de dragão no vapor."
-				"Usa o avanço do próprio mod, que pede os dois."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -241,7 +228,9 @@
 			y: 2.0d
 		}
 		{
-			description: ["Um prato do Nether, apimentado e quente. Registrar exige apenas ter o item uma vez; nada é consumido. A receita e a estação de preparo estão no EMI."]
+			description: [
+				"Um prato do Nether, apimentado e quente. A receita e a estação de preparo estão no EMI."
+			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
 			icon: "mynethersdelight:spicy_hoglin_stew"
@@ -266,7 +255,9 @@
 			y: 6.0d
 		}
 		{
-			description: ["Um prato do Nether, apimentado e quente. Registrar exige apenas ter o item uma vez; nada é consumido. A receita e a estação de preparo estão no EMI."]
+			description: [
+				"Um prato do Nether, apimentado e quente. A receita e a estação de preparo estão no EMI."
+			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
 			icon: "mynethersdelight:spicy_curry"
@@ -291,7 +282,9 @@
 			y: 6.0d
 		}
 		{
-			description: ["Um prato do Nether, apimentado e quente. Registrar exige apenas ter o item uma vez; nada é consumido. A receita e a estação de preparo estão no EMI."]
+			description: [
+				"Um prato do Nether, apimentado e quente. A receita e a estação de preparo estão no EMI."
+			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
 			icon: "mynethersdelight:spicy_noodle_soup"
@@ -316,7 +309,9 @@
 			y: 6.0d
 		}
 		{
-			description: ["Um prato do Nether, apimentado e quente. Registrar exige apenas ter o item uma vez; nada é consumido. A receita e a estação de preparo estão no EMI."]
+			description: [
+				"Um prato do Nether, apimentado e quente. A receita e a estação de preparo estão no EMI."
+			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
 			icon: "mynethersdelight:strider_stew"
@@ -341,7 +336,9 @@
 			y: 6.0d
 		}
 		{
-			description: ["Um prato do Nether, apimentado e quente. Registrar exige apenas ter o item uma vez; nada é consumido. A receita e a estação de preparo estão no EMI."]
+			description: [
+				"Um prato do Nether, apimentado e quente. A receita e a estação de preparo estão no EMI."
+			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
 			icon: "mynethersdelight:crimson_stroganoff"
@@ -366,7 +363,9 @@
 			y: 6.0d
 		}
 		{
-			description: ["Um prato do Nether, apimentado e quente. Registrar exige apenas ter o item uma vez; nada é consumido. A receita e a estação de preparo estão no EMI."]
+			description: [
+				"Um prato do Nether, apimentado e quente. A receita e a estação de preparo estão no EMI."
+			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
 			icon: "mynethersdelight:hotdog"
@@ -391,7 +390,9 @@
 			y: 6.0d
 		}
 		{
-			description: ["Um prato do Nether, apimentado e quente. Registrar exige apenas ter o item uma vez; nada é consumido. A receita e a estação de preparo estão no EMI."]
+			description: [
+				"Um prato do Nether, apimentado e quente. A receita e a estação de preparo estão no EMI."
+			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
 			icon: "mynethersdelight:chilidog"
@@ -416,7 +417,9 @@
 			y: 8.0d
 		}
 		{
-			description: ["Um prato do Nether, apimentado e quente. Registrar exige apenas ter o item uma vez; nada é consumido. A receita e a estação de preparo estão no EMI."]
+			description: [
+				"Um prato do Nether, apimentado e quente. A receita e a estação de preparo estão no EMI."
+			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
 			icon: "mynethersdelight:nether_burger"
@@ -441,7 +444,9 @@
 			y: 8.0d
 		}
 		{
-			description: ["Um prato do Nether, apimentado e quente. Registrar exige apenas ter o item uma vez; nada é consumido. A receita e a estação de preparo estão no EMI."]
+			description: [
+				"Um prato do Nether, apimentado e quente. A receita e a estação de preparo estão no EMI."
+			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
 			icon: "mynethersdelight:hot_wings"
@@ -466,7 +471,9 @@
 			y: 8.0d
 		}
 		{
-			description: ["Um prato do Nether, apimentado e quente. Registrar exige apenas ter o item uma vez; nada é consumido. A receita e a estação de preparo estão no EMI."]
+			description: [
+				"Um prato do Nether, apimentado e quente. A receita e a estação de preparo estão no EMI."
+			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
 			icon: "mynethersdelight:scotch_eggs"
@@ -491,7 +498,9 @@
 			y: 8.0d
 		}
 		{
-			description: ["Um prato do Nether, apimentado e quente. Registrar exige apenas ter o item uma vez; nada é consumido. A receita e a estação de preparo estão no EMI."]
+			description: [
+				"Um prato do Nether, apimentado e quente. A receita e a estação de preparo estão no EMI."
+			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
 			icon: "mynethersdelight:deviled_egg"
@@ -516,7 +525,9 @@
 			y: 8.0d
 		}
 		{
-			description: ["Um prato do Nether, apimentado e quente. Registrar exige apenas ter o item uma vez; nada é consumido. A receita e a estação de preparo estão no EMI."]
+			description: [
+				"Um prato do Nether, apimentado e quente. A receita e a estação de preparo estão no EMI."
+			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
 			icon: "mynethersdelight:breakfast_sampler"
@@ -541,7 +552,9 @@
 			y: 8.0d
 		}
 		{
-			description: ["Um prato do Nether, apimentado e quente. Registrar exige apenas ter o item uma vez; nada é consumido. A receita e a estação de preparo estão no EMI."]
+			description: [
+				"Um prato do Nether, apimentado e quente. A receita e a estação de preparo estão no EMI."
+			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
 			icon: "mynethersdelight:giant_takoyaki"
@@ -566,7 +579,9 @@
 			y: 10.0d
 		}
 		{
-			description: ["Um prato do Nether, apimentado e quente. Registrar exige apenas ter o item uma vez; nada é consumido. A receita e a estação de preparo estão no EMI."]
+			description: [
+				"Um prato do Nether, apimentado e quente. A receita e a estação de preparo estão no EMI."
+			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
 			icon: "mynethersdelight:fries_ghasta"
@@ -591,7 +606,9 @@
 			y: 10.0d
 		}
 		{
-			description: ["Um prato do Nether, apimentado e quente. Registrar exige apenas ter o item uma vez; nada é consumido. A receita e a estação de preparo estão no EMI."]
+			description: [
+				"Um prato do Nether, apimentado e quente. A receita e a estação de preparo estão no EMI."
+			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
 			icon: "mynethersdelight:ghast_salad"
@@ -616,7 +633,9 @@
 			y: 10.0d
 		}
 		{
-			description: ["Um prato do Nether, apimentado e quente. Registrar exige apenas ter o item uma vez; nada é consumido. A receita e a estação de preparo estão no EMI."]
+			description: [
+				"Um prato do Nether, apimentado e quente. A receita e a estação de preparo estão no EMI."
+			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
 			icon: "mynethersdelight:hot_cream_cone"
@@ -641,7 +660,9 @@
 			y: 10.0d
 		}
 		{
-			description: ["Um prato do Nether, apimentado e quente. Registrar exige apenas ter o item uma vez; nada é consumido. A receita e a estação de preparo estão no EMI."]
+			description: [
+				"Um prato do Nether, apimentado e quente. A receita e a estação de preparo estão no EMI."
+			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
 			icon: "mynethersdelight:magma_cake_block"
@@ -666,7 +687,9 @@
 			y: 10.0d
 		}
 		{
-			description: ["Um prato do Nether, apimentado e quente. Registrar exige apenas ter o item uma vez; nada é consumido. A receita e a estação de preparo estão no EMI."]
+			description: [
+				"Um prato do Nether, apimentado e quente. A receita e a estação de preparo estão no EMI."
+			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
 			icon: "mynethersdelight:tear_popsicle"
@@ -691,7 +714,9 @@
 			y: 10.0d
 		}
 		{
-			description: ["Um prato do End, feito com o que sobra das ilhas e da dragoa. Registrar exige apenas ter o item uma vez; nada é consumido. A receita e a estação de preparo estão no EMI."]
+			description: [
+				"Um prato do End, feito com o que sobra das ilhas e da dragoa. A receita e a estação de preparo estão no EMI."
+			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
 			icon: "ends_delight:ender_noodle"
@@ -716,7 +741,9 @@
 			y: 6.0d
 		}
 		{
-			description: ["Um prato do End, feito com o que sobra das ilhas e da dragoa. Registrar exige apenas ter o item uma vez; nada é consumido. A receita e a estação de preparo estão no EMI."]
+			description: [
+				"Um prato do End, feito com o que sobra das ilhas e da dragoa. A receita e a estação de preparo estão no EMI."
+			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
 			icon: "ends_delight:ender_congee"
@@ -741,7 +768,9 @@
 			y: 6.0d
 		}
 		{
-			description: ["Um prato do End, feito com o que sobra das ilhas e da dragoa. Registrar exige apenas ter o item uma vez; nada é consumido. A receita e a estação de preparo estão no EMI."]
+			description: [
+				"Um prato do End, feito com o que sobra das ilhas e da dragoa. A receita e a estação de preparo estão no EMI."
+			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
 			icon: "ends_delight:ender_bamboo_rice"
@@ -766,7 +795,9 @@
 			y: 6.0d
 		}
 		{
-			description: ["Um prato do End, feito com o que sobra das ilhas e da dragoa. Registrar exige apenas ter o item uma vez; nada é consumido. A receita e a estação de preparo estão no EMI."]
+			description: [
+				"Um prato do End, feito com o que sobra das ilhas e da dragoa. A receita e a estação de preparo estão no EMI."
+			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
 			icon: "ends_delight:shulker_soup"
@@ -791,7 +822,9 @@
 			y: 6.0d
 		}
 		{
-			description: ["Um prato do End, feito com o que sobra das ilhas e da dragoa. Registrar exige apenas ter o item uma vez; nada é consumido. A receita e a estação de preparo estão no EMI."]
+			description: [
+				"Um prato do End, feito com o que sobra das ilhas e da dragoa. A receita e a estação de preparo estão no EMI."
+			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
 			icon: "ends_delight:stir_fried_shulker_meat"
@@ -816,7 +849,9 @@
 			y: 6.0d
 		}
 		{
-			description: ["Um prato do End, feito com o que sobra das ilhas e da dragoa. Registrar exige apenas ter o item uma vez; nada é consumido. A receita e a estação de preparo estão no EMI."]
+			description: [
+				"Um prato do End, feito com o que sobra das ilhas e da dragoa. A receita e a estação de preparo estão no EMI."
+			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
 			icon: "ends_delight:shulker_omelette"
@@ -841,7 +876,9 @@
 			y: 6.0d
 		}
 		{
-			description: ["Um prato do End, feito com o que sobra das ilhas e da dragoa. Registrar exige apenas ter o item uma vez; nada é consumido. A receita e a estação de preparo estão no EMI."]
+			description: [
+				"Um prato do End, feito com o que sobra das ilhas e da dragoa. A receita e a estação de preparo estão no EMI."
+			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
 			icon: "ends_delight:roasted_dragon_steak"
@@ -866,7 +903,9 @@
 			y: 8.0d
 		}
 		{
-			description: ["Um prato do End, feito com o que sobra das ilhas e da dragoa. Registrar exige apenas ter o item uma vez; nada é consumido. A receita e a estação de preparo estão no EMI."]
+			description: [
+				"Um prato do End, feito com o que sobra das ilhas e da dragoa. A receita e a estação de preparo estão no EMI."
+			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
 			icon: "ends_delight:dragon_leg_with_sauce"
@@ -891,7 +930,9 @@
 			y: 8.0d
 		}
 		{
-			description: ["Um prato do End, feito com o que sobra das ilhas e da dragoa. Registrar exige apenas ter o item uma vez; nada é consumido. A receita e a estação de preparo estão no EMI."]
+			description: [
+				"Um prato do End, feito com o que sobra das ilhas e da dragoa. A receita e a estação de preparo estão no EMI."
+			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
 			icon: "ends_delight:dragon_breath_and_chorus_soup"
@@ -916,7 +957,9 @@
 			y: 8.0d
 		}
 		{
-			description: ["Um prato do End, feito com o que sobra das ilhas e da dragoa. Registrar exige apenas ter o item uma vez; nada é consumido. A receita e a estação de preparo estão no EMI."]
+			description: [
+				"Um prato do End, feito com o que sobra das ilhas e da dragoa. A receita e a estação de preparo estão no EMI."
+			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
 			icon: "ends_delight:end_mixed_salad"
@@ -941,7 +984,9 @@
 			y: 8.0d
 		}
 		{
-			description: ["Um prato do End, feito com o que sobra das ilhas e da dragoa. Registrar exige apenas ter o item uma vez; nada é consumido. A receita e a estação de preparo estão no EMI."]
+			description: [
+				"Um prato do End, feito com o que sobra das ilhas e da dragoa. A receita e a estação de preparo estão no EMI."
+			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
 			icon: "ends_delight:assorted_salad"
@@ -966,7 +1011,9 @@
 			y: 8.0d
 		}
 		{
-			description: ["Um prato do End, feito com o que sobra das ilhas e da dragoa. Registrar exige apenas ter o item uma vez; nada é consumido. A receita e a estação de preparo estão no EMI."]
+			description: [
+				"Um prato do End, feito com o que sobra das ilhas e da dragoa. A receita e a estação de preparo estão no EMI."
+			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
 			icon: "ends_delight:stuffed_rice_cake"
@@ -991,7 +1038,9 @@
 			y: 8.0d
 		}
 		{
-			description: ["Um prato do End, feito com o que sobra das ilhas e da dragoa. Registrar exige apenas ter o item uma vez; nada é consumido. A receita e a estação de preparo estão no EMI."]
+			description: [
+				"Um prato do End, feito com o que sobra das ilhas e da dragoa. A receita e a estação de preparo estão no EMI."
+			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
 			icon: "ends_delight:chorus_fruit_pie"
@@ -1016,7 +1065,9 @@
 			y: 10.0d
 		}
 		{
-			description: ["Um prato do End, feito com o que sobra das ilhas e da dragoa. Registrar exige apenas ter o item uma vez; nada é consumido. A receita e a estação de preparo estão no EMI."]
+			description: [
+				"Um prato do End, feito com o que sobra das ilhas e da dragoa. A receita e a estação de preparo estão no EMI."
+			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
 			icon: "ends_delight:chorus_cookie"
@@ -1041,7 +1092,9 @@
 			y: 10.0d
 		}
 		{
-			description: ["Um prato do End, feito com o que sobra das ilhas e da dragoa. Registrar exige apenas ter o item uma vez; nada é consumido. A receita e a estação de preparo estão no EMI."]
+			description: [
+				"Um prato do End, feito com o que sobra das ilhas e da dragoa. A receita e a estação de preparo estão no EMI."
+			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
 			icon: "ends_delight:chorus_fruit_popsicle"
@@ -1066,7 +1119,9 @@
 			y: 10.0d
 		}
 		{
-			description: ["Um prato do End, feito com o que sobra das ilhas e da dragoa. Registrar exige apenas ter o item uma vez; nada é consumido. A receita e a estação de preparo estão no EMI."]
+			description: [
+				"Um prato do End, feito com o que sobra das ilhas e da dragoa. A receita e a estação de preparo estão no EMI."
+			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
 			icon: "ends_delight:bubble_tea"
@@ -1091,7 +1146,9 @@
 			y: 10.0d
 		}
 		{
-			description: ["Um prato do End, feito com o que sobra das ilhas e da dragoa. Registrar exige apenas ter o item uma vez; nada é consumido. A receita e a estação de preparo estão no EMI."]
+			description: [
+				"Um prato do End, feito com o que sobra das ilhas e da dragoa. A receita e a estação de preparo estão no EMI."
+			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
 			icon: "ends_delight:chorus_fruit_milk_tea"
@@ -1116,7 +1173,9 @@
 			y: 10.0d
 		}
 		{
-			description: ["Um prato do End, feito com o que sobra das ilhas e da dragoa. Registrar exige apenas ter o item uma vez; nada é consumido. A receita e a estação de preparo estão no EMI."]
+			description: [
+				"Um prato do End, feito com o que sobra das ilhas e da dragoa. A receita e a estação de preparo estão no EMI."
+			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
 			icon: "ends_delight:dragon_breath_soda"

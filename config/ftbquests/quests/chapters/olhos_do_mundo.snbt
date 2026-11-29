@@ -3,13 +3,7 @@
 	default_quest_shape: "circle"
 	filename: "olhos_do_mundo"
 	group: "6E00000000000003"
-	icon: {
-		Count: 1
-		id: "endrem:old_eye"
-		tag: {
-			Damage: 0
-		}
-	}
+	icon: "endrem:old_eye"
 	id: "7A17000000000001"
 	order_index: 0
 	quest_links: [ ]
@@ -17,17 +11,11 @@
 		{
 			description: [
 				"Em Lilyvale, olhos do End comuns não abrem o portal nem apontam fortalezas. O caminho passa pelos olhos espalhados pelo mundo: em estruturas, chefes, trocas e receitas."
-				"Cada olho encontrado é uma pista de viagem. Qualquer um deles conclui esta tarefa."
+				"Cada olho encontrado é uma pista de viagem."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
-			icon: {
-				Count: 1
-				id: "endrem:old_eye"
-				tag: {
-					Damage: 0
-				}
-			}
+			icon: "endrem:old_eye"
 			id: "7A17100000000001"
 			rewards: [{
 				id: "7A17300000000001"
@@ -58,7 +46,6 @@
 			dependencies: ["7A17100000000001"]
 			description: [
 				"O portal antigo pede olhos diferentes entre si, um por moldura. Você não precisa dos dezesseis: confira no próprio portal quantos faltam."
-				"O marco detecta a chegada ao End, não a coleção. Viajar com o grupo de quem abriu o portal também vale."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -83,16 +70,12 @@
 			y: 0.0d
 		}
 		{
-			description: ["Um olho para a coleção. O avanço do End Remastered com o nome deste olho dá a pista de onde procurar; alguns vêm de estruturas, outros de criaturas, trocas ou receitas. Registrar exige apenas tê-lo uma vez. Completar os dezesseis é opcional."]
+			description: [
+				"Um olho para a coleção. O avanço do End Remastered com o nome deste olho dá a pista de onde procurar; alguns vêm de estruturas, outros de criaturas, trocas ou receitas. Completar os dezesseis é opcional."
+			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
-			icon: {
-				Count: 1
-				id: "endrem:old_eye"
-				tag: {
-					Damage: 0
-				}
-			}
+			icon: "endrem:old_eye"
 			id: "7A17100000000003"
 			optional: true
 			rewards: [{
@@ -106,13 +89,7 @@
 			tasks: [{
 				consume_items: false
 				id: "7A17200000000003"
-				item: {
-					Count: 1
-					id: "endrem:old_eye"
-					tag: {
-						Damage: 0
-					}
-				}
+				item: "endrem:old_eye"
 				match_nbt: false
 				type: "item"
 			}]
@@ -120,16 +97,12 @@
 			y: 4.0d
 		}
 		{
-			description: ["Um olho para a coleção. O avanço do End Remastered com o nome deste olho dá a pista de onde procurar; alguns vêm de estruturas, outros de criaturas, trocas ou receitas. Registrar exige apenas tê-lo uma vez. Completar os dezesseis é opcional."]
+			description: [
+				"Um olho para a coleção. O avanço do End Remastered com o nome deste olho dá a pista de onde procurar; alguns vêm de estruturas, outros de criaturas, trocas ou receitas. Completar os dezesseis é opcional."
+			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
-			icon: {
-				Count: 1
-				id: "endrem:rogue_eye"
-				tag: {
-					Damage: 0
-				}
-			}
+			icon: "endrem:rogue_eye"
 			id: "7A17100000000004"
 			optional: true
 			rewards: [{
@@ -143,13 +116,7 @@
 			tasks: [{
 				consume_items: false
 				id: "7A17200000000004"
-				item: {
-					Count: 1
-					id: "endrem:rogue_eye"
-					tag: {
-						Damage: 0
-					}
-				}
+				item: "endrem:rogue_eye"
 				match_nbt: false
 				type: "item"
 			}]
@@ -157,16 +124,12 @@
 			y: 4.0d
 		}
 		{
-			description: ["Um olho para a coleção. O avanço do End Remastered com o nome deste olho dá a pista de onde procurar; alguns vêm de estruturas, outros de criaturas, trocas ou receitas. Registrar exige apenas tê-lo uma vez. Completar os dezesseis é opcional."]
+			description: [
+				"Um olho para a coleção. O avanço do End Remastered com o nome deste olho dá a pista de onde procurar; alguns vêm de estruturas, outros de criaturas, trocas ou receitas. Completar os dezesseis é opcional."
+			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
-			icon: {
-				Count: 1
-				id: "endrem:black_eye"
-				tag: {
-					Damage: 0
-				}
-			}
+			icon: "endrem:black_eye"
 			id: "7A17100000000005"
 			optional: true
 			rewards: [{
@@ -180,13 +143,7 @@
 			tasks: [{
 				consume_items: false
 				id: "7A17200000000005"
-				item: {
-					Count: 1
-					id: "endrem:black_eye"
-					tag: {
-						Damage: 0
-					}
-				}
+				item: "endrem:black_eye"
 				match_nbt: false
 				type: "item"
 			}]
@@ -194,16 +151,12 @@
 			y: 4.0d
 		}
 		{
-			description: ["Um olho para a coleção. O avanço do End Remastered com o nome deste olho dá a pista de onde procurar; alguns vêm de estruturas, outros de criaturas, trocas ou receitas. Registrar exige apenas tê-lo uma vez. Completar os dezesseis é opcional."]
+			description: [
+				"Um olho para a coleção. O avanço do End Remastered com o nome deste olho dá a pista de onde procurar; alguns vêm de estruturas, outros de criaturas, trocas ou receitas. Completar os dezesseis é opcional."
+			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
-			icon: {
-				Count: 1
-				id: "endrem:cold_eye"
-				tag: {
-					Damage: 0
-				}
-			}
+			icon: "endrem:cold_eye"
 			id: "7A17100000000006"
 			optional: true
 			rewards: [{
@@ -217,13 +170,7 @@
 			tasks: [{
 				consume_items: false
 				id: "7A17200000000006"
-				item: {
-					Count: 1
-					id: "endrem:cold_eye"
-					tag: {
-						Damage: 0
-					}
-				}
+				item: "endrem:cold_eye"
 				match_nbt: false
 				type: "item"
 			}]
@@ -231,16 +178,12 @@
 			y: 4.0d
 		}
 		{
-			description: ["Um olho para a coleção. O avanço do End Remastered com o nome deste olho dá a pista de onde procurar; alguns vêm de estruturas, outros de criaturas, trocas ou receitas. Registrar exige apenas tê-lo uma vez. Completar os dezesseis é opcional."]
+			description: [
+				"Um olho para a coleção. O avanço do End Remastered com o nome deste olho dá a pista de onde procurar; alguns vêm de estruturas, outros de criaturas, trocas ou receitas. Completar os dezesseis é opcional."
+			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
-			icon: {
-				Count: 1
-				id: "endrem:lost_eye"
-				tag: {
-					Damage: 0
-				}
-			}
+			icon: "endrem:lost_eye"
 			id: "7A17100000000007"
 			optional: true
 			rewards: [{
@@ -254,13 +197,7 @@
 			tasks: [{
 				consume_items: false
 				id: "7A17200000000007"
-				item: {
-					Count: 1
-					id: "endrem:lost_eye"
-					tag: {
-						Damage: 0
-					}
-				}
+				item: "endrem:lost_eye"
 				match_nbt: false
 				type: "item"
 			}]
@@ -268,16 +205,12 @@
 			y: 4.0d
 		}
 		{
-			description: ["Um olho para a coleção. O avanço do End Remastered com o nome deste olho dá a pista de onde procurar; alguns vêm de estruturas, outros de criaturas, trocas ou receitas. Registrar exige apenas tê-lo uma vez. Completar os dezesseis é opcional."]
+			description: [
+				"Um olho para a coleção. O avanço do End Remastered com o nome deste olho dá a pista de onde procurar; alguns vêm de estruturas, outros de criaturas, trocas ou receitas. Completar os dezesseis é opcional."
+			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
-			icon: {
-				Count: 1
-				id: "endrem:corrupted_eye"
-				tag: {
-					Damage: 0
-				}
-			}
+			icon: "endrem:corrupted_eye"
 			id: "7A17100000000008"
 			optional: true
 			rewards: [{
@@ -291,13 +224,7 @@
 			tasks: [{
 				consume_items: false
 				id: "7A17200000000008"
-				item: {
-					Count: 1
-					id: "endrem:corrupted_eye"
-					tag: {
-						Damage: 0
-					}
-				}
+				item: "endrem:corrupted_eye"
 				match_nbt: false
 				type: "item"
 			}]
@@ -305,16 +232,12 @@
 			y: 4.0d
 		}
 		{
-			description: ["Um olho para a coleção. O avanço do End Remastered com o nome deste olho dá a pista de onde procurar; alguns vêm de estruturas, outros de criaturas, trocas ou receitas. Registrar exige apenas tê-lo uma vez. Completar os dezesseis é opcional."]
+			description: [
+				"Um olho para a coleção. O avanço do End Remastered com o nome deste olho dá a pista de onde procurar; alguns vêm de estruturas, outros de criaturas, trocas ou receitas. Completar os dezesseis é opcional."
+			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
-			icon: {
-				Count: 1
-				id: "endrem:nether_eye"
-				tag: {
-					Damage: 0
-				}
-			}
+			icon: "endrem:nether_eye"
 			id: "7A17100000000009"
 			optional: true
 			rewards: [{
@@ -328,13 +251,7 @@
 			tasks: [{
 				consume_items: false
 				id: "7A17200000000009"
-				item: {
-					Count: 1
-					id: "endrem:nether_eye"
-					tag: {
-						Damage: 0
-					}
-				}
+				item: "endrem:nether_eye"
 				match_nbt: false
 				type: "item"
 			}]
@@ -342,16 +259,12 @@
 			y: 4.0d
 		}
 		{
-			description: ["Um olho para a coleção. O avanço do End Remastered com o nome deste olho dá a pista de onde procurar; alguns vêm de estruturas, outros de criaturas, trocas ou receitas. Registrar exige apenas tê-lo uma vez. Completar os dezesseis é opcional."]
+			description: [
+				"Um olho para a coleção. O avanço do End Remastered com o nome deste olho dá a pista de onde procurar; alguns vêm de estruturas, outros de criaturas, trocas ou receitas. Completar os dezesseis é opcional."
+			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
-			icon: {
-				Count: 1
-				id: "endrem:cursed_eye"
-				tag: {
-					Damage: 0
-				}
-			}
+			icon: "endrem:cursed_eye"
 			id: "7A1710000000000A"
 			optional: true
 			rewards: [{
@@ -365,13 +278,7 @@
 			tasks: [{
 				consume_items: false
 				id: "7A1720000000000A"
-				item: {
-					Count: 1
-					id: "endrem:cursed_eye"
-					tag: {
-						Damage: 0
-					}
-				}
+				item: "endrem:cursed_eye"
 				match_nbt: false
 				type: "item"
 			}]
@@ -379,16 +286,12 @@
 			y: 4.0d
 		}
 		{
-			description: ["Um olho para a coleção. O avanço do End Remastered com o nome deste olho dá a pista de onde procurar; alguns vêm de estruturas, outros de criaturas, trocas ou receitas. Registrar exige apenas tê-lo uma vez. Completar os dezesseis é opcional."]
+			description: [
+				"Um olho para a coleção. O avanço do End Remastered com o nome deste olho dá a pista de onde procurar; alguns vêm de estruturas, outros de criaturas, trocas ou receitas. Completar os dezesseis é opcional."
+			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
-			icon: {
-				Count: 1
-				id: "endrem:magical_eye"
-				tag: {
-					Damage: 0
-				}
-			}
+			icon: "endrem:magical_eye"
 			id: "7A1710000000000B"
 			optional: true
 			rewards: [{
@@ -402,13 +305,7 @@
 			tasks: [{
 				consume_items: false
 				id: "7A1720000000000B"
-				item: {
-					Count: 1
-					id: "endrem:magical_eye"
-					tag: {
-						Damage: 0
-					}
-				}
+				item: "endrem:magical_eye"
 				match_nbt: false
 				type: "item"
 			}]
@@ -416,16 +313,12 @@
 			y: 6.0d
 		}
 		{
-			description: ["Um olho para a coleção. O avanço do End Remastered com o nome deste olho dá a pista de onde procurar; alguns vêm de estruturas, outros de criaturas, trocas ou receitas. Registrar exige apenas tê-lo uma vez. Completar os dezesseis é opcional."]
+			description: [
+				"Um olho para a coleção. O avanço do End Remastered com o nome deste olho dá a pista de onde procurar; alguns vêm de estruturas, outros de criaturas, trocas ou receitas. Completar os dezesseis é opcional."
+			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
-			icon: {
-				Count: 1
-				id: "endrem:guardian_eye"
-				tag: {
-					Damage: 0
-				}
-			}
+			icon: "endrem:guardian_eye"
 			id: "7A1710000000000C"
 			optional: true
 			rewards: [{
@@ -439,13 +332,7 @@
 			tasks: [{
 				consume_items: false
 				id: "7A1720000000000C"
-				item: {
-					Count: 1
-					id: "endrem:guardian_eye"
-					tag: {
-						Damage: 0
-					}
-				}
+				item: "endrem:guardian_eye"
 				match_nbt: false
 				type: "item"
 			}]
@@ -453,16 +340,12 @@
 			y: 6.0d
 		}
 		{
-			description: ["Um olho para a coleção. O avanço do End Remastered com o nome deste olho dá a pista de onde procurar; alguns vêm de estruturas, outros de criaturas, trocas ou receitas. Registrar exige apenas tê-lo uma vez. Completar os dezesseis é opcional."]
+			description: [
+				"Um olho para a coleção. O avanço do End Remastered com o nome deste olho dá a pista de onde procurar; alguns vêm de estruturas, outros de criaturas, trocas ou receitas. Completar os dezesseis é opcional."
+			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
-			icon: {
-				Count: 1
-				id: "endrem:wither_eye"
-				tag: {
-					Damage: 0
-				}
-			}
+			icon: "endrem:wither_eye"
 			id: "7A1710000000000D"
 			optional: true
 			rewards: [{
@@ -476,13 +359,7 @@
 			tasks: [{
 				consume_items: false
 				id: "7A1720000000000D"
-				item: {
-					Count: 1
-					id: "endrem:wither_eye"
-					tag: {
-						Damage: 0
-					}
-				}
+				item: "endrem:wither_eye"
 				match_nbt: false
 				type: "item"
 			}]
@@ -490,16 +367,12 @@
 			y: 6.0d
 		}
 		{
-			description: ["Um olho para a coleção. O avanço do End Remastered com o nome deste olho dá a pista de onde procurar; alguns vêm de estruturas, outros de criaturas, trocas ou receitas. Registrar exige apenas tê-lo uma vez. Completar os dezesseis é opcional."]
+			description: [
+				"Um olho para a coleção. O avanço do End Remastered com o nome deste olho dá a pista de onde procurar; alguns vêm de estruturas, outros de criaturas, trocas ou receitas. Completar os dezesseis é opcional."
+			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
-			icon: {
-				Count: 1
-				id: "endrem:evil_eye"
-				tag: {
-					Damage: 0
-				}
-			}
+			icon: "endrem:evil_eye"
 			id: "7A1710000000000E"
 			optional: true
 			rewards: [{
@@ -513,13 +386,7 @@
 			tasks: [{
 				consume_items: false
 				id: "7A1720000000000E"
-				item: {
-					Count: 1
-					id: "endrem:evil_eye"
-					tag: {
-						Damage: 0
-					}
-				}
+				item: "endrem:evil_eye"
 				match_nbt: false
 				type: "item"
 			}]
@@ -527,16 +394,12 @@
 			y: 6.0d
 		}
 		{
-			description: ["Um olho para a coleção. O avanço do End Remastered com o nome deste olho dá a pista de onde procurar; alguns vêm de estruturas, outros de criaturas, trocas ou receitas. Registrar exige apenas tê-lo uma vez. Completar os dezesseis é opcional."]
+			description: [
+				"Um olho para a coleção. O avanço do End Remastered com o nome deste olho dá a pista de onde procurar; alguns vêm de estruturas, outros de criaturas, trocas ou receitas. Completar os dezesseis é opcional."
+			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
-			icon: {
-				Count: 1
-				id: "endrem:cryptic_eye"
-				tag: {
-					Damage: 0
-				}
-			}
+			icon: "endrem:cryptic_eye"
 			id: "7A1710000000000F"
 			optional: true
 			rewards: [{
@@ -550,13 +413,7 @@
 			tasks: [{
 				consume_items: false
 				id: "7A1720000000000F"
-				item: {
-					Count: 1
-					id: "endrem:cryptic_eye"
-					tag: {
-						Damage: 0
-					}
-				}
+				item: "endrem:cryptic_eye"
 				match_nbt: false
 				type: "item"
 			}]
@@ -564,16 +421,12 @@
 			y: 6.0d
 		}
 		{
-			description: ["Um olho para a coleção. O avanço do End Remastered com o nome deste olho dá a pista de onde procurar; alguns vêm de estruturas, outros de criaturas, trocas ou receitas. Registrar exige apenas tê-lo uma vez. Completar os dezesseis é opcional."]
+			description: [
+				"Um olho para a coleção. O avanço do End Remastered com o nome deste olho dá a pista de onde procurar; alguns vêm de estruturas, outros de criaturas, trocas ou receitas. Completar os dezesseis é opcional."
+			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
-			icon: {
-				Count: 1
-				id: "endrem:witch_eye"
-				tag: {
-					Damage: 0
-				}
-			}
+			icon: "endrem:witch_eye"
 			id: "7A17100000000010"
 			optional: true
 			rewards: [{
@@ -587,13 +440,7 @@
 			tasks: [{
 				consume_items: false
 				id: "7A17200000000010"
-				item: {
-					Count: 1
-					id: "endrem:witch_eye"
-					tag: {
-						Damage: 0
-					}
-				}
+				item: "endrem:witch_eye"
 				match_nbt: false
 				type: "item"
 			}]
@@ -601,16 +448,12 @@
 			y: 6.0d
 		}
 		{
-			description: ["Um olho para a coleção. O avanço do End Remastered com o nome deste olho dá a pista de onde procurar; alguns vêm de estruturas, outros de criaturas, trocas ou receitas. Registrar exige apenas tê-lo uma vez. Completar os dezesseis é opcional."]
+			description: [
+				"Um olho para a coleção. O avanço do End Remastered com o nome deste olho dá a pista de onde procurar; alguns vêm de estruturas, outros de criaturas, trocas ou receitas. Completar os dezesseis é opcional."
+			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
-			icon: {
-				Count: 1
-				id: "endrem:undead_eye"
-				tag: {
-					Damage: 0
-				}
-			}
+			icon: "endrem:undead_eye"
 			id: "7A17100000000011"
 			optional: true
 			rewards: [{
@@ -624,13 +467,7 @@
 			tasks: [{
 				consume_items: false
 				id: "7A17200000000011"
-				item: {
-					Count: 1
-					id: "endrem:undead_eye"
-					tag: {
-						Damage: 0
-					}
-				}
+				item: "endrem:undead_eye"
 				match_nbt: false
 				type: "item"
 			}]
@@ -638,16 +475,12 @@
 			y: 6.0d
 		}
 		{
-			description: ["Um olho para a coleção. O avanço do End Remastered com o nome deste olho dá a pista de onde procurar; alguns vêm de estruturas, outros de criaturas, trocas ou receitas. Registrar exige apenas tê-lo uma vez. Completar os dezesseis é opcional."]
+			description: [
+				"Um olho para a coleção. O avanço do End Remastered com o nome deste olho dá a pista de onde procurar; alguns vêm de estruturas, outros de criaturas, trocas ou receitas. Completar os dezesseis é opcional."
+			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
-			icon: {
-				Count: 1
-				id: "endrem:exotic_eye"
-				tag: {
-					Damage: 0
-				}
-			}
+			icon: "endrem:exotic_eye"
 			id: "7A17100000000012"
 			optional: true
 			rewards: [{
@@ -661,13 +494,7 @@
 			tasks: [{
 				consume_items: false
 				id: "7A17200000000012"
-				item: {
-					Count: 1
-					id: "endrem:exotic_eye"
-					tag: {
-						Damage: 0
-					}
-				}
+				item: "endrem:exotic_eye"
 				match_nbt: false
 				type: "item"
 			}]

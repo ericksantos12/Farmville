@@ -11,17 +11,10 @@
 		{
 			description: [
 				"A faca do Farmer's Delight colhe palha do capim, corta bolos e é a ferramenta da tábua de corte. A de pederneira já resolve."
-				"Qualquer faca conta. O livro registra a posse, não quem a afiou."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
-			icon: {
-				Count: 1
-				id: "farmersdelight:flint_knife"
-				tag: {
-					Damage: 0
-				}
-			}
+			icon: "farmersdelight:flint_knife"
 			id: "7A02100000000001"
 			rewards: [{
 				id: "7A02300000000001"
@@ -46,7 +39,7 @@
 			dependencies: ["7A02100000000001"]
 			description: [
 				"Coloque um ingrediente na tábua e clique com a faca. Carnes viram cortes, repolhos viram folhas e troncos podem ser descascados com machado."
-				"Aqui a tarefa detecta o corte de verdade. O EMI mostra o que cada ferramenta faz na tábua."
+				"O EMI mostra o que cada ferramenta faz na tábua."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -74,7 +67,7 @@
 		{
 			description: [
 				"A panela precisa de calor por baixo: fogão, fogueira ou magma. Junte os ingredientes, o recipiente pedido pela receita (tigela, garrafa...) e espere."
-				"A tarefa detecta a panela colocada no mundo. O fogão do Farmer's Delight também assa direto na chapa."
+				"O fogão do Farmer's Delight também assa direto na chapa."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -102,17 +95,10 @@
 		{
 			description: [
 				"A frigideira frita no chão sobre uma fonte de calor ou na mão, perto do fogo. Também é uma arma surpreendentemente convincente."
-				"A tarefa registra posse, sem consumir: troca e presente também valem."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
-			icon: {
-				Count: 1
-				id: "farmersdelight:skillet"
-				tag: {
-					Damage: 0
-				}
-			}
+			icon: "farmersdelight:skillet"
 			id: "7A02100000000004"
 			rewards: [{
 				id: "7A02300000000004"
@@ -125,13 +111,7 @@
 			tasks: [{
 				consume_items: false
 				id: "7A02200000000004"
-				item: {
-					Count: 1
-					id: "farmersdelight:skillet"
-					tag: {
-						Damage: 0
-					}
-				}
+				item: "farmersdelight:skillet"
 				match_nbt: false
 				type: "item"
 			}]
@@ -143,7 +123,7 @@
 			dependencies: ["7A02100000000003"]
 			description: [
 				"Refeições completas dão Nutrição: a fome para de cair por um tempo. É o jeito do campo de dizer que você comeu direito."
-				"O marco detecta o efeito, então alguém precisa mesmo sentar e comer. Quem cozinhou é assunto da mesa."
+				"Ensopados, tortas e pratos de forno costumam render mais que um lanche rápido."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -172,7 +152,7 @@
 			dependencies: ["7A02100000000005"]
 			description: [
 				"Banquetes são pratos grandes colocados como bloco e servidos em porções: frango assado, presunto glaceado, abóbora recheada, torta do pastor..."
-				"A tarefa detecta qualquer banquete colocado. Convidar os vizinhos é opcional, mas recomendado."
+				"Convidar os vizinhos é opcional, mas recomendado."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -201,7 +181,6 @@
 		{
 			description: [
 				"O composto orgânico amadurece sozinho até virar solo rico, mais rápido com água e cogumelos por perto. Plantas crescem melhor nele."
-				"São duas tarefas: colocar o composto e ter um bloco de solo rico."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -217,20 +196,20 @@
 			size: 1.0d
 			subtitle: "&dC — Opcional"
 			tasks: [
-				{
-					advancement: "farmersdelight:main/place_organic_compost"
-					criterion: ""
-					id: "7A02200000000007"
-					title: "Coloque composto orgânico"
-					type: "advancement"
-				}
-				{
-					consume_items: false
-					id: "7A02200000000008"
-					item: "farmersdelight:rich_soil"
-					match_nbt: false
-					type: "item"
-				}
+			{
+				advancement: "farmersdelight:main/place_organic_compost"
+				criterion: ""
+				id: "7A02200000000007"
+				title: "Coloque composto orgânico"
+				type: "advancement"
+			}
+			{
+				consume_items: false
+				id: "7A02200000000008"
+				item: "farmersdelight:rich_soil"
+				match_nbt: false
+				type: "item"
+			}
 			]
 			title: "&dTerra que devolve"
 			x: 0.0d
@@ -239,7 +218,6 @@
 		{
 			description: [
 				"Pimentão, brócolis, couve-flor, alho, batata-doce, nabo, abobrinha e companhia nascem selvagens pelo mundo. Colha, replante e varie o cardápio."
-				"Este desafio usa o avanço do próprio mod, que pede um exemplar de cada vegetal no inventário ao longo do tempo."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -268,7 +246,6 @@
 		{
 			description: [
 				"A chaleira do Farmer's Respite prepara chás e café. Como a panela, precisa de calor por baixo e de água dentro."
-				"A tarefa registra posse, sem consumir: troca e presente também valem."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -297,7 +274,7 @@
 			dependencies: ["7A02100000000009"]
 			description: [
 				"Arbustos de chá e de café crescem selvagens. As folhas verdes podem secar e escurecer; os grãos de café pedem torra."
-				"A tarefa registra folhas de chá verde e grãos de café. As infusões em si ficam no álbum abaixo."
+				"As infusões em si ficam no álbum abaixo."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -312,20 +289,20 @@
 			size: 1.0d
 			subtitle: "&bA — Aprendizado"
 			tasks: [
-				{
-					consume_items: false
-					id: "7A0220000000000B"
-					item: "farmersrespite:green_tea_leaves"
-					match_nbt: false
-					type: "item"
-				}
-				{
-					consume_items: false
-					id: "7A0220000000000C"
-					item: "farmersrespite:coffee_beans"
-					match_nbt: false
-					type: "item"
-				}
+			{
+				consume_items: false
+				id: "7A0220000000000B"
+				item: "farmersrespite:green_tea_leaves"
+				match_nbt: false
+				type: "item"
+			}
+			{
+				consume_items: false
+				id: "7A0220000000000C"
+				item: "farmersrespite:coffee_beans"
+				match_nbt: false
+				type: "item"
+			}
 			]
 			title: "&aFolhas no ponto"
 			x: 10.0d
@@ -334,7 +311,7 @@
 		{
 			description: [
 				"O Vintage Delight guarda a colheita em conserva. O pote de fermentação transforma ingredientes com tempo e paciência, sem fogo."
-				"A tarefa detecta o pote colocado. As receitas e os tempos estão no EMI."
+				"As receitas e os tempos estão no EMI."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -363,7 +340,6 @@
 			dependencies: ["7A0210000000000B"]
 			description: [
 				"Uma despensa com conservas atravessa qualquer inverno. Beterraba, cebola, ovo, pimenta: escolha a sua."
-				"Qualquer conserva em picles conta; o avanço do mod aceita alternativas."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -391,7 +367,6 @@
 		{
 			description: [
 				"O evaporador tira sal da água; o minério de sal também aparece em cavernas. Sal é a base de queijos curados e conservas."
-				"São duas tarefas: o evaporador colocado e um punhado de sal."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -406,27 +381,29 @@
 			size: 1.0d
 			subtitle: "&bA — Aprendizado"
 			tasks: [
-				{
-					advancement: "vintagedelight:main/evaporator"
-					criterion: ""
-					id: "7A0220000000000F"
-					title: "Coloque um evaporador"
-					type: "advancement"
-				}
-				{
-					consume_items: false
-					id: "7A02200000000010"
-					item: "vintagedelight:salt_dust"
-					match_nbt: false
-					type: "item"
-				}
+			{
+				advancement: "vintagedelight:main/evaporator"
+				criterion: ""
+				id: "7A0220000000000F"
+				title: "Coloque um evaporador"
+				type: "advancement"
+			}
+			{
+				consume_items: false
+				id: "7A02200000000010"
+				item: "vintagedelight:salt_dust"
+				match_nbt: false
+				type: "item"
+			}
 			]
 			title: "&aSal da casa"
 			x: 16.0d
 			y: 0.0d
 		}
 		{
-			description: ["Uma página do caderno. Registrar exige apenas ter o prato uma vez; nada é consumido, e receber de alguém também vale. A receita está no EMI."]
+			description: [
+				"Uma página do caderno. A receita está no EMI."
+			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
 			icon: "farmersdelight:bacon_and_eggs"
@@ -451,7 +428,9 @@
 			y: 8.0d
 		}
 		{
-			description: ["Uma página do caderno. Registrar exige apenas ter o prato uma vez; nada é consumido, e receber de alguém também vale. A receita está no EMI."]
+			description: [
+				"Uma página do caderno. A receita está no EMI."
+			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
 			icon: "farmersdelight:bacon_sandwich"
@@ -476,7 +455,9 @@
 			y: 8.0d
 		}
 		{
-			description: ["Uma página do caderno. Registrar exige apenas ter o prato uma vez; nada é consumido, e receber de alguém também vale. A receita está no EMI."]
+			description: [
+				"Uma página do caderno. A receita está no EMI."
+			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
 			icon: "farmersdelight:baked_cod_stew"
@@ -501,7 +482,9 @@
 			y: 8.0d
 		}
 		{
-			description: ["Uma página do caderno. Registrar exige apenas ter o prato uma vez; nada é consumido, e receber de alguém também vale. A receita está no EMI."]
+			description: [
+				"Uma página do caderno. A receita está no EMI."
+			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
 			icon: "farmersdelight:barbecue_stick"
@@ -526,7 +509,9 @@
 			y: 8.0d
 		}
 		{
-			description: ["Uma página do caderno. Registrar exige apenas ter o prato uma vez; nada é consumido, e receber de alguém também vale. A receita está no EMI."]
+			description: [
+				"Uma página do caderno. A receita está no EMI."
+			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
 			icon: "farmersdelight:beef_stew"
@@ -551,7 +536,9 @@
 			y: 8.0d
 		}
 		{
-			description: ["Uma página do caderno. Registrar exige apenas ter o prato uma vez; nada é consumido, e receber de alguém também vale. A receita está no EMI."]
+			description: [
+				"Uma página do caderno. A receita está no EMI."
+			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
 			icon: "farmersdelight:bone_broth"
@@ -576,7 +563,9 @@
 			y: 8.0d
 		}
 		{
-			description: ["Uma página do caderno. Registrar exige apenas ter o prato uma vez; nada é consumido, e receber de alguém também vale. A receita está no EMI."]
+			description: [
+				"Uma página do caderno. A receita está no EMI."
+			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
 			icon: "farmersdelight:cabbage_rolls"
@@ -601,7 +590,9 @@
 			y: 10.0d
 		}
 		{
-			description: ["Uma página do caderno. Registrar exige apenas ter o prato uma vez; nada é consumido, e receber de alguém também vale. A receita está no EMI."]
+			description: [
+				"Uma página do caderno. A receita está no EMI."
+			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
 			icon: "farmersdelight:chicken_sandwich"
@@ -626,7 +617,9 @@
 			y: 10.0d
 		}
 		{
-			description: ["Uma página do caderno. Registrar exige apenas ter o prato uma vez; nada é consumido, e receber de alguém também vale. A receita está no EMI."]
+			description: [
+				"Uma página do caderno. A receita está no EMI."
+			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
 			icon: "farmersdelight:chicken_soup"
@@ -651,7 +644,9 @@
 			y: 10.0d
 		}
 		{
-			description: ["Uma página do caderno. Registrar exige apenas ter o prato uma vez; nada é consumido, e receber de alguém também vale. A receita está no EMI."]
+			description: [
+				"Uma página do caderno. A receita está no EMI."
+			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
 			icon: "farmersdelight:cod_roll"
@@ -676,7 +671,9 @@
 			y: 10.0d
 		}
 		{
-			description: ["Uma página do caderno. Registrar exige apenas ter o prato uma vez; nada é consumido, e receber de alguém também vale. A receita está no EMI."]
+			description: [
+				"Uma página do caderno. A receita está no EMI."
+			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
 			icon: "farmersdelight:dumplings"
@@ -701,7 +698,9 @@
 			y: 10.0d
 		}
 		{
-			description: ["Uma página do caderno. Registrar exige apenas ter o prato uma vez; nada é consumido, e receber de alguém também vale. A receita está no EMI."]
+			description: [
+				"Uma página do caderno. A receita está no EMI."
+			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
 			icon: "farmersdelight:egg_sandwich"
@@ -726,7 +725,9 @@
 			y: 10.0d
 		}
 		{
-			description: ["Uma página do caderno. Registrar exige apenas ter o prato uma vez; nada é consumido, e receber de alguém também vale. A receita está no EMI."]
+			description: [
+				"Uma página do caderno. A receita está no EMI."
+			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
 			icon: "farmersdelight:fish_stew"
@@ -751,7 +752,9 @@
 			y: 12.0d
 		}
 		{
-			description: ["Uma página do caderno. Registrar exige apenas ter o prato uma vez; nada é consumido, e receber de alguém também vale. A receita está no EMI."]
+			description: [
+				"Uma página do caderno. A receita está no EMI."
+			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
 			icon: "farmersdelight:fried_rice"
@@ -776,7 +779,9 @@
 			y: 12.0d
 		}
 		{
-			description: ["Uma página do caderno. Registrar exige apenas ter o prato uma vez; nada é consumido, e receber de alguém também vale. A receita está no EMI."]
+			description: [
+				"Uma página do caderno. A receita está no EMI."
+			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
 			icon: "farmersdelight:fruit_salad"
@@ -801,7 +806,9 @@
 			y: 12.0d
 		}
 		{
-			description: ["Uma página do caderno. Registrar exige apenas ter o prato uma vez; nada é consumido, e receber de alguém também vale. A receita está no EMI."]
+			description: [
+				"Uma página do caderno. A receita está no EMI."
+			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
 			icon: "farmersdelight:grilled_salmon"
@@ -826,7 +833,9 @@
 			y: 12.0d
 		}
 		{
-			description: ["Uma página do caderno. Registrar exige apenas ter o prato uma vez; nada é consumido, e receber de alguém também vale. A receita está no EMI."]
+			description: [
+				"Uma página do caderno. A receita está no EMI."
+			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
 			icon: "farmersdelight:hamburger"
@@ -851,7 +860,9 @@
 			y: 12.0d
 		}
 		{
-			description: ["Uma página do caderno. Registrar exige apenas ter o prato uma vez; nada é consumido, e receber de alguém também vale. A receita está no EMI."]
+			description: [
+				"Uma página do caderno. A receita está no EMI."
+			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
 			icon: "farmersdelight:honey_glazed_ham"
@@ -876,7 +887,9 @@
 			y: 12.0d
 		}
 		{
-			description: ["Uma página do caderno. Registrar exige apenas ter o prato uma vez; nada é consumido, e receber de alguém também vale. A receita está no EMI."]
+			description: [
+				"Uma página do caderno. A receita está no EMI."
+			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
 			icon: "farmersdelight:kelp_roll"
@@ -901,7 +914,9 @@
 			y: 14.0d
 		}
 		{
-			description: ["Uma página do caderno. Registrar exige apenas ter o prato uma vez; nada é consumido, e receber de alguém também vale. A receita está no EMI."]
+			description: [
+				"Uma página do caderno. A receita está no EMI."
+			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
 			icon: "farmersdelight:mixed_salad"
@@ -926,7 +941,9 @@
 			y: 14.0d
 		}
 		{
-			description: ["Uma página do caderno. Registrar exige apenas ter o prato uma vez; nada é consumido, e receber de alguém também vale. A receita está no EMI."]
+			description: [
+				"Uma página do caderno. A receita está no EMI."
+			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
 			icon: "farmersdelight:mushroom_rice"
@@ -951,7 +968,9 @@
 			y: 14.0d
 		}
 		{
-			description: ["Uma página do caderno. Registrar exige apenas ter o prato uma vez; nada é consumido, e receber de alguém também vale. A receita está no EMI."]
+			description: [
+				"Uma página do caderno. A receita está no EMI."
+			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
 			icon: "farmersdelight:mutton_wrap"
@@ -976,7 +995,9 @@
 			y: 14.0d
 		}
 		{
-			description: ["Uma página do caderno. Registrar exige apenas ter o prato uma vez; nada é consumido, e receber de alguém também vale. A receita está no EMI."]
+			description: [
+				"Uma página do caderno. A receita está no EMI."
+			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
 			icon: "farmersdelight:nether_salad"
@@ -1001,7 +1022,9 @@
 			y: 14.0d
 		}
 		{
-			description: ["Uma página do caderno. Registrar exige apenas ter o prato uma vez; nada é consumido, e receber de alguém também vale. A receita está no EMI."]
+			description: [
+				"Uma página do caderno. A receita está no EMI."
+			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
 			icon: "farmersdelight:noodle_soup"
@@ -1026,7 +1049,9 @@
 			y: 14.0d
 		}
 		{
-			description: ["Uma página do caderno. Registrar exige apenas ter o prato uma vez; nada é consumido, e receber de alguém também vale. A receita está no EMI."]
+			description: [
+				"Uma página do caderno. A receita está no EMI."
+			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
 			icon: "farmersdelight:onion_soup"
@@ -1051,7 +1076,9 @@
 			y: 16.0d
 		}
 		{
-			description: ["Uma página do caderno. Registrar exige apenas ter o prato uma vez; nada é consumido, e receber de alguém também vale. A receita está no EMI."]
+			description: [
+				"Uma página do caderno. A receita está no EMI."
+			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
 			icon: "farmersdelight:pasta_with_meatballs"
@@ -1076,7 +1103,9 @@
 			y: 16.0d
 		}
 		{
-			description: ["Uma página do caderno. Registrar exige apenas ter o prato uma vez; nada é consumido, e receber de alguém também vale. A receita está no EMI."]
+			description: [
+				"Uma página do caderno. A receita está no EMI."
+			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
 			icon: "farmersdelight:pasta_with_mutton_chop"
@@ -1101,7 +1130,9 @@
 			y: 16.0d
 		}
 		{
-			description: ["Uma página do caderno. Registrar exige apenas ter o prato uma vez; nada é consumido, e receber de alguém também vale. A receita está no EMI."]
+			description: [
+				"Uma página do caderno. A receita está no EMI."
+			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
 			icon: "farmersdelight:pumpkin_soup"
@@ -1126,7 +1157,9 @@
 			y: 16.0d
 		}
 		{
-			description: ["Uma página do caderno. Registrar exige apenas ter o prato uma vez; nada é consumido, e receber de alguém também vale. A receita está no EMI."]
+			description: [
+				"Uma página do caderno. A receita está no EMI."
+			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
 			icon: "farmersdelight:ratatouille"
@@ -1151,7 +1184,9 @@
 			y: 16.0d
 		}
 		{
-			description: ["Uma página do caderno. Registrar exige apenas ter o prato uma vez; nada é consumido, e receber de alguém também vale. A receita está no EMI."]
+			description: [
+				"Uma página do caderno. A receita está no EMI."
+			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
 			icon: "farmersdelight:roast_chicken"
@@ -1176,7 +1211,9 @@
 			y: 16.0d
 		}
 		{
-			description: ["Uma página do caderno. Registrar exige apenas ter o prato uma vez; nada é consumido, e receber de alguém também vale. A receita está no EMI."]
+			description: [
+				"Uma página do caderno. A receita está no EMI."
+			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
 			icon: "farmersdelight:roasted_mutton_chops"
@@ -1201,7 +1238,9 @@
 			y: 18.0d
 		}
 		{
-			description: ["Uma página do caderno. Registrar exige apenas ter o prato uma vez; nada é consumido, e receber de alguém também vale. A receita está no EMI."]
+			description: [
+				"Uma página do caderno. A receita está no EMI."
+			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
 			icon: "farmersdelight:salmon_roll"
@@ -1226,7 +1265,9 @@
 			y: 18.0d
 		}
 		{
-			description: ["Uma página do caderno. Registrar exige apenas ter o prato uma vez; nada é consumido, e receber de alguém também vale. A receita está no EMI."]
+			description: [
+				"Uma página do caderno. A receita está no EMI."
+			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
 			icon: "farmersdelight:shepherds_pie"
@@ -1251,7 +1292,9 @@
 			y: 18.0d
 		}
 		{
-			description: ["Uma página do caderno. Registrar exige apenas ter o prato uma vez; nada é consumido, e receber de alguém também vale. A receita está no EMI."]
+			description: [
+				"Uma página do caderno. A receita está no EMI."
+			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
 			icon: "farmersdelight:squid_ink_pasta"
@@ -1276,7 +1319,9 @@
 			y: 18.0d
 		}
 		{
-			description: ["Uma página do caderno. Registrar exige apenas ter o prato uma vez; nada é consumido, e receber de alguém também vale. A receita está no EMI."]
+			description: [
+				"Uma página do caderno. A receita está no EMI."
+			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
 			icon: "farmersdelight:steak_and_potatoes"
@@ -1301,7 +1346,9 @@
 			y: 18.0d
 		}
 		{
-			description: ["Uma página do caderno. Registrar exige apenas ter o prato uma vez; nada é consumido, e receber de alguém também vale. A receita está no EMI."]
+			description: [
+				"Uma página do caderno. A receita está no EMI."
+			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
 			icon: "farmersdelight:stuffed_potato"
@@ -1326,7 +1373,9 @@
 			y: 18.0d
 		}
 		{
-			description: ["Doces, infusões, pratos do mar, da horta e da despensa. Registrar exige apenas ter o item uma vez; nada é consumido. Consulte a receita e a estação de preparo no EMI."]
+			description: [
+				"Doces, infusões, pratos do mar, da horta e da despensa. Consulte a receita e a estação de preparo no EMI."
+			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
 			icon: "farmersdelight:apple_pie"
@@ -1351,7 +1400,9 @@
 			y: 8.0d
 		}
 		{
-			description: ["Doces, infusões, pratos do mar, da horta e da despensa. Registrar exige apenas ter o item uma vez; nada é consumido. Consulte a receita e a estação de preparo no EMI."]
+			description: [
+				"Doces, infusões, pratos do mar, da horta e da despensa. Consulte a receita e a estação de preparo no EMI."
+			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
 			icon: "farmersdelight:chocolate_pie"
@@ -1376,7 +1427,9 @@
 			y: 8.0d
 		}
 		{
-			description: ["Doces, infusões, pratos do mar, da horta e da despensa. Registrar exige apenas ter o item uma vez; nada é consumido. Consulte a receita e a estação de preparo no EMI."]
+			description: [
+				"Doces, infusões, pratos do mar, da horta e da despensa. Consulte a receita e a estação de preparo no EMI."
+			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
 			icon: "farmersdelight:sweet_berry_cheesecake"
@@ -1401,7 +1454,9 @@
 			y: 8.0d
 		}
 		{
-			description: ["Doces, infusões, pratos do mar, da horta e da despensa. Registrar exige apenas ter o item uma vez; nada é consumido. Consulte a receita e a estação de preparo no EMI."]
+			description: [
+				"Doces, infusões, pratos do mar, da horta e da despensa. Consulte a receita e a estação de preparo no EMI."
+			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
 			icon: "farmersdelight:glow_berry_custard"
@@ -1426,7 +1481,9 @@
 			y: 8.0d
 		}
 		{
-			description: ["Doces, infusões, pratos do mar, da horta e da despensa. Registrar exige apenas ter o item uma vez; nada é consumido. Consulte a receita e a estação de preparo no EMI."]
+			description: [
+				"Doces, infusões, pratos do mar, da horta e da despensa. Consulte a receita e a estação de preparo no EMI."
+			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
 			icon: "farmersdelight:hot_cocoa"
@@ -1451,7 +1508,9 @@
 			y: 8.0d
 		}
 		{
-			description: ["Doces, infusões, pratos do mar, da horta e da despensa. Registrar exige apenas ter o item uma vez; nada é consumido. Consulte a receita e a estação de preparo no EMI."]
+			description: [
+				"Doces, infusões, pratos do mar, da horta e da despensa. Consulte a receita e a estação de preparo no EMI."
+			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
 			icon: "farmersdelight:apple_cider"
@@ -1476,7 +1535,9 @@
 			y: 8.0d
 		}
 		{
-			description: ["Doces, infusões, pratos do mar, da horta e da despensa. Registrar exige apenas ter o item uma vez; nada é consumido. Consulte a receita e a estação de preparo no EMI."]
+			description: [
+				"Doces, infusões, pratos do mar, da horta e da despensa. Consulte a receita e a estação de preparo no EMI."
+			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
 			icon: "farmersrespite:green_tea"
@@ -1501,7 +1562,9 @@
 			y: 10.0d
 		}
 		{
-			description: ["Doces, infusões, pratos do mar, da horta e da despensa. Registrar exige apenas ter o item uma vez; nada é consumido. Consulte a receita e a estação de preparo no EMI."]
+			description: [
+				"Doces, infusões, pratos do mar, da horta e da despensa. Consulte a receita e a estação de preparo no EMI."
+			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
 			icon: "farmersrespite:black_tea"
@@ -1526,7 +1589,9 @@
 			y: 10.0d
 		}
 		{
-			description: ["Doces, infusões, pratos do mar, da horta e da despensa. Registrar exige apenas ter o item uma vez; nada é consumido. Consulte a receita e a estação de preparo no EMI."]
+			description: [
+				"Doces, infusões, pratos do mar, da horta e da despensa. Consulte a receita e a estação de preparo no EMI."
+			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
 			icon: "farmersrespite:coffee"
@@ -1551,7 +1616,9 @@
 			y: 10.0d
 		}
 		{
-			description: ["Doces, infusões, pratos do mar, da horta e da despensa. Registrar exige apenas ter o item uma vez; nada é consumido. Consulte a receita e a estação de preparo no EMI."]
+			description: [
+				"Doces, infusões, pratos do mar, da horta e da despensa. Consulte a receita e a estação de preparo no EMI."
+			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
 			icon: "farmersrespite:rose_hip_tea"
@@ -1576,7 +1643,9 @@
 			y: 10.0d
 		}
 		{
-			description: ["Doces, infusões, pratos do mar, da horta e da despensa. Registrar exige apenas ter o item uma vez; nada é consumido. Consulte a receita e a estação de preparo no EMI."]
+			description: [
+				"Doces, infusões, pratos do mar, da horta e da despensa. Consulte a receita e a estação de preparo no EMI."
+			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
 			icon: "farmersrespite:coffee_cake"
@@ -1601,7 +1670,9 @@
 			y: 10.0d
 		}
 		{
-			description: ["Doces, infusões, pratos do mar, da horta e da despensa. Registrar exige apenas ter o item uma vez; nada é consumido. Consulte a receita e a estação de preparo no EMI."]
+			description: [
+				"Doces, infusões, pratos do mar, da horta e da despensa. Consulte a receita e a estação de preparo no EMI."
+			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
 			icon: "farmersrespite:rose_hip_pie"
@@ -1626,7 +1697,9 @@
 			y: 10.0d
 		}
 		{
-			description: ["Doces, infusões, pratos do mar, da horta e da despensa. Registrar exige apenas ter o item uma vez; nada é consumido. Consulte a receita e a estação de preparo no EMI."]
+			description: [
+				"Doces, infusões, pratos do mar, da horta e da despensa. Consulte a receita e a estação de preparo no EMI."
+			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
 			icon: "farmersrespite:tea_curry"
@@ -1651,7 +1724,9 @@
 			y: 12.0d
 		}
 		{
-			description: ["Doces, infusões, pratos do mar, da horta e da despensa. Registrar exige apenas ter o item uma vez; nada é consumido. Consulte a receita e a estação de preparo no EMI."]
+			description: [
+				"Doces, infusões, pratos do mar, da horta e da despensa. Consulte a receita e a estação de preparo no EMI."
+			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
 			icon: "farmersrespite:blazing_chili"
@@ -1676,7 +1751,9 @@
 			y: 12.0d
 		}
 		{
-			description: ["Doces, infusões, pratos do mar, da horta e da despensa. Registrar exige apenas ter o item uma vez; nada é consumido. Consulte a receita e a estação de preparo no EMI."]
+			description: [
+				"Doces, infusões, pratos do mar, da horta e da despensa. Consulte a receita e a estação de preparo no EMI."
+			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
 			icon: "oceansdelight:seagrass_salad"
@@ -1701,7 +1778,9 @@
 			y: 12.0d
 		}
 		{
-			description: ["Doces, infusões, pratos do mar, da horta e da despensa. Registrar exige apenas ter o item uma vez; nada é consumido. Consulte a receita e a estação de preparo no EMI."]
+			description: [
+				"Doces, infusões, pratos do mar, da horta e da despensa. Consulte a receita e a estação de preparo no EMI."
+			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
 			icon: "oceansdelight:squid_rings"
@@ -1726,7 +1805,9 @@
 			y: 12.0d
 		}
 		{
-			description: ["Doces, infusões, pratos do mar, da horta e da despensa. Registrar exige apenas ter o item uma vez; nada é consumido. Consulte a receita e a estação de preparo no EMI."]
+			description: [
+				"Doces, infusões, pratos do mar, da horta e da despensa. Consulte a receita e a estação de preparo no EMI."
+			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
 			icon: "oceansdelight:honey_fried_kelp"
@@ -1751,7 +1832,9 @@
 			y: 12.0d
 		}
 		{
-			description: ["Doces, infusões, pratos do mar, da horta e da despensa. Registrar exige apenas ter o item uma vez; nada é consumido. Consulte a receita e a estação de preparo no EMI."]
+			description: [
+				"Doces, infusões, pratos do mar, da horta e da despensa. Consulte a receita e a estação de preparo no EMI."
+			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
 			icon: "oceansdelight:braised_sea_pickle"
@@ -1776,7 +1859,9 @@
 			y: 12.0d
 		}
 		{
-			description: ["Doces, infusões, pratos do mar, da horta e da despensa. Registrar exige apenas ter o item uma vez; nada é consumido. Consulte a receita e a estação de preparo no EMI."]
+			description: [
+				"Doces, infusões, pratos do mar, da horta e da despensa. Consulte a receita e a estação de preparo no EMI."
+			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
 			icon: "oceansdelight:fugu_roll"
@@ -1801,7 +1886,9 @@
 			y: 14.0d
 		}
 		{
-			description: ["Doces, infusões, pratos do mar, da horta e da despensa. Registrar exige apenas ter o item uma vez; nada é consumido. Consulte a receita e a estação de preparo no EMI."]
+			description: [
+				"Doces, infusões, pratos do mar, da horta e da despensa. Consulte a receita e a estação de preparo no EMI."
+			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
 			icon: "oceansdelight:bowl_of_guardian_soup"
@@ -1826,7 +1913,9 @@
 			y: 14.0d
 		}
 		{
-			description: ["Doces, infusões, pratos do mar, da horta e da despensa. Registrar exige apenas ter o item uma vez; nada é consumido. Consulte a receita e a estação de preparo no EMI."]
+			description: [
+				"Doces, infusões, pratos do mar, da horta e da despensa. Consulte a receita e a estação de preparo no EMI."
+			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
 			icon: "veggiesdelight:cacciatore"
@@ -1851,7 +1940,9 @@
 			y: 14.0d
 		}
 		{
-			description: ["Doces, infusões, pratos do mar, da horta e da despensa. Registrar exige apenas ter o item uma vez; nada é consumido. Consulte a receita e a estação de preparo no EMI."]
+			description: [
+				"Doces, infusões, pratos do mar, da horta e da despensa. Consulte a receita e a estação de preparo no EMI."
+			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
 			icon: "veggiesdelight:broccoli_soup"
@@ -1876,7 +1967,9 @@
 			y: 14.0d
 		}
 		{
-			description: ["Doces, infusões, pratos do mar, da horta e da despensa. Registrar exige apenas ter o item uma vez; nada é consumido. Consulte a receita e a estação de preparo no EMI."]
+			description: [
+				"Doces, infusões, pratos do mar, da horta e da despensa. Consulte a receita e a estação de preparo no EMI."
+			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
 			icon: "veggiesdelight:cauliflower_kuku"
@@ -1901,7 +1994,9 @@
 			y: 14.0d
 		}
 		{
-			description: ["Doces, infusões, pratos do mar, da horta e da despensa. Registrar exige apenas ter o item uma vez; nada é consumido. Consulte a receita e a estação de preparo no EMI."]
+			description: [
+				"Doces, infusões, pratos do mar, da horta e da despensa. Consulte a receita e a estação de preparo no EMI."
+			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
 			icon: "veggiesdelight:garlic_bread"
@@ -1926,7 +2021,9 @@
 			y: 14.0d
 		}
 		{
-			description: ["Doces, infusões, pratos do mar, da horta e da despensa. Registrar exige apenas ter o item uma vez; nada é consumido. Consulte a receita e a estação de preparo no EMI."]
+			description: [
+				"Doces, infusões, pratos do mar, da horta e da despensa. Consulte a receita e a estação de preparo no EMI."
+			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
 			icon: "veggiesdelight:sweet_potato_pancakes"
@@ -1951,7 +2048,9 @@
 			y: 16.0d
 		}
 		{
-			description: ["Doces, infusões, pratos do mar, da horta e da despensa. Registrar exige apenas ter o item uma vez; nada é consumido. Consulte a receita e a estação de preparo no EMI."]
+			description: [
+				"Doces, infusões, pratos do mar, da horta e da despensa. Consulte a receita e a estação de preparo no EMI."
+			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
 			icon: "veggiesdelight:turnip_beef_stew"
@@ -1976,7 +2075,9 @@
 			y: 16.0d
 		}
 		{
-			description: ["Doces, infusões, pratos do mar, da horta e da despensa. Registrar exige apenas ter o item uma vez; nada é consumido. Consulte a receita e a estação de preparo no EMI."]
+			description: [
+				"Doces, infusões, pratos do mar, da horta e da despensa. Consulte a receita e a estação de preparo no EMI."
+			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
 			icon: "veggiesdelight:stuffed_zucchini_boat"
@@ -2001,7 +2102,9 @@
 			y: 16.0d
 		}
 		{
-			description: ["Doces, infusões, pratos do mar, da horta e da despensa. Registrar exige apenas ter o item uma vez; nada é consumido. Consulte a receita e a estação de preparo no EMI."]
+			description: [
+				"Doces, infusões, pratos do mar, da horta e da despensa. Consulte a receita e a estação de preparo no EMI."
+			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
 			icon: "veggiesdelight:vegetarian_burger"
@@ -2026,7 +2129,9 @@
 			y: 16.0d
 		}
 		{
-			description: ["Doces, infusões, pratos do mar, da horta e da despensa. Registrar exige apenas ter o item uma vez; nada é consumido. Consulte a receita e a estação de preparo no EMI."]
+			description: [
+				"Doces, infusões, pratos do mar, da horta e da despensa. Consulte a receita e a estação de preparo no EMI."
+			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
 			icon: "vintagedelight:kimchi"
@@ -2051,7 +2156,9 @@
 			y: 16.0d
 		}
 		{
-			description: ["Doces, infusões, pratos do mar, da horta e da despensa. Registrar exige apenas ter o item uma vez; nada é consumido. Consulte a receita e a estação de preparo no EMI."]
+			description: [
+				"Doces, infusões, pratos do mar, da horta e da despensa. Consulte a receita e a estação de preparo no EMI."
+			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
 			icon: "vintagedelight:pickle"
@@ -2076,7 +2183,9 @@
 			y: 16.0d
 		}
 		{
-			description: ["Doces, infusões, pratos do mar, da horta e da despensa. Registrar exige apenas ter o item uma vez; nada é consumido. Consulte a receita e a estação de preparo no EMI."]
+			description: [
+				"Doces, infusões, pratos do mar, da horta e da despensa. Consulte a receita e a estação de preparo no EMI."
+			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
 			icon: "vintagedelight:century_egg"
@@ -2101,7 +2210,9 @@
 			y: 18.0d
 		}
 		{
-			description: ["Doces, infusões, pratos do mar, da horta e da despensa. Registrar exige apenas ter o item uma vez; nada é consumido. Consulte a receita e a estação de preparo no EMI."]
+			description: [
+				"Doces, infusões, pratos do mar, da horta e da despensa. Consulte a receita e a estação de preparo no EMI."
+			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
 			icon: "vintagedelight:pad_thai"
@@ -2126,7 +2237,9 @@
 			y: 18.0d
 		}
 		{
-			description: ["Doces, infusões, pratos do mar, da horta e da despensa. Registrar exige apenas ter o item uma vez; nada é consumido. Consulte a receita e a estação de preparo no EMI."]
+			description: [
+				"Doces, infusões, pratos do mar, da horta e da despensa. Consulte a receita e a estação de preparo no EMI."
+			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
 			icon: "vintagedelight:stuffed_burrito"
@@ -2151,7 +2264,9 @@
 			y: 18.0d
 		}
 		{
-			description: ["Doces, infusões, pratos do mar, da horta e da despensa. Registrar exige apenas ter o item uma vez; nada é consumido. Consulte a receita e a estação de preparo no EMI."]
+			description: [
+				"Doces, infusões, pratos do mar, da horta e da despensa. Consulte a receita e a estação de preparo no EMI."
+			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
 			icon: "vintagedelight:overnight_oats"
@@ -2176,7 +2291,9 @@
 			y: 18.0d
 		}
 		{
-			description: ["Doces, infusões, pratos do mar, da horta e da despensa. Registrar exige apenas ter o item uma vez; nada é consumido. Consulte a receita e a estação de preparo no EMI."]
+			description: [
+				"Doces, infusões, pratos do mar, da horta e da despensa. Consulte a receita e a estação de preparo no EMI."
+			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
 			icon: "vintagedelight:cheese_pasta"
@@ -2201,7 +2318,9 @@
 			y: 18.0d
 		}
 		{
-			description: ["Doces, infusões, pratos do mar, da horta e da despensa. Registrar exige apenas ter o item uma vez; nada é consumido. Consulte a receita e a estação de preparo no EMI."]
+			description: [
+				"Doces, infusões, pratos do mar, da horta e da despensa. Consulte a receita e a estação de preparo no EMI."
+			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
 			icon: "vintagedelight:surstromming"

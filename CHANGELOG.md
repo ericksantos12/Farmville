@@ -1,5 +1,35 @@
 # Changelog
 
+## [1.7.0]
+
+### Mods novos
+
+- **Exposure**: câmeras de verdade, com rolos de filme preto e branco ou colorido, revelação com poções e impressão na Sala Clara. As fotos viram itens para emoldurar, guardar em álbuns e dar de presente.
+- **Exposure: Polaroid**: a câmera instantânea, que imprime a foto na hora, com moldura branca, sem passar pelo laboratório.
+- **Scholar**: uma tela nova para o livro e pena, com cores, negrito, desfazer, marcador de página, inserir e remover páginas e importar ou exportar o texto. Livros também podem ser tingidos.
+- **Chalk**: gizes de todas as cores para riscar marcas e símbolos em qualquer bloco, com um estojo para levar vários.
+- **Sooty Chimneys**: chaminés de tijolo, pedra, barro, ferro, cobre e terracota que soltam fumaça levada pelo vento e escurecem com a fuligem.
+
+### Mods removidos
+
+- **Camerapture**, substituído pelo **Exposure**.
+
+### Livro de quests
+
+- Capítulo novo **Álbum do Vale**, em O Mundo Lá Fora, para o **Exposure**: câmera, filme, Sala Clara, revelação e impressão, álbum, molduras e desafios fotográficos, decorado com um varal de fotos e um negativo.
+- **Tips & Tricks** foi refeito em favo de mel, com uma quest para cada mod: planador, câmera instantânea, saco de dormir, Bússola da Natureza, Carry On, Chipped e Scholar. As quests extras de planador de ferro, rede, ateliê do Chipped e da câmera antiga saíram.
+- **Da Planta à Fachada** ganhou quests do giz e das chaminés.
+- **Diário de Bordo** ganhou a quest do **Astrodux**, o guia do Ad Astra.
+- **Oficina de Engenhos** foi reorganizada em faixas de andesita, cinética, latão e cobre, com dependências que seguem a progressão do Create e linhas sem cruzar outras quests.
+- Os capítulos **Oficina de Engenhos**, **Logística em Movimento** e **Estações e Ferrovias** foram decorados com títulos, plaquinhas por fileira e ilustrações: roda d'água, engrenagens, esteira com pacotes e locomotiva.
+- O capítulo **Início** foi reorganizado, e o cartão que explicava como as tarefas são registradas saiu.
+- As descrições de todo o livro agora falam só do mod e do item, sem explicar como a tarefa é conferida.
+
+### Correções
+
+- A quest do manual do estábulo pedia um item que não existe; agora pede o livro do Patchouli de verdade.
+- A quest do bolo de magma, em Sabores de Outros Mundos, pedia um item que não existe; agora pede o bloco do bolo.
+
 ## [1.6.2]
 
 ### Correções

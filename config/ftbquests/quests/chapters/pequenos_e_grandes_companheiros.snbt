@@ -11,17 +11,11 @@
 		{
 			description: [
 				"A rede do Naturalist recolhe criaturas pequenas, como borboletas, vaga-lumes e caracóis, sem machucar. Solte-as no jardim de casa."
-				"A fauna de Lilyvale é para conviver: nenhuma página deste capítulo pede caça. A tarefa registra posse, sem consumir: troca e presente também valem."
+				"A fauna de Lilyvale é para conviver: nenhuma página deste capítulo pede caça."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
-			icon: {
-				Count: 1
-				id: "naturalist:capture_net"
-				tag: {
-					Damage: 0
-				}
-			}
+			icon: "naturalist:capture_net"
 			id: "7A11100000000001"
 			rewards: [{
 				id: "7A11300000000001"
@@ -34,13 +28,7 @@
 			tasks: [{
 				consume_items: false
 				id: "7A11200000000001"
-				item: {
-					Count: 1
-					id: "naturalist:capture_net"
-					tag: {
-						Damage: 0
-					}
-				}
+				item: "naturalist:capture_net"
 				match_nbt: false
 				type: "item"
 			}]
@@ -51,7 +39,6 @@
 		{
 			description: [
 				"Hamsters aparecem em campos e florestas. Sementes de trigo, beterraba ou abóbora conquistam a confiança deles."
-				"Chegue perto e mire no animal até a tarefa registrar. Observar basta: nada de capturar, domar ou machucar."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -81,7 +68,6 @@
 			dependencies: ["7A11100000000002"]
 			description: [
 				"Uma roda de exercícios e um cercadinho seguro fazem um lar de hamster. Eles sobem em escadas e túneis."
-				"A tarefa pede a roda; o resto do habitat é projeto seu."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -109,7 +95,6 @@
 		{
 			description: [
 				"Ursos adoram favo de mel. Jogue um favo perto e espere o urso pegar. De longe: urso com fome não é bom vizinho."
-				"A tarefa detecta o urso pegando o favo."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -138,7 +123,6 @@
 		{
 			description: [
 				"Hipopótamos comem melancias inteiras de uma bocada só. Ofereça uma e veja com os próprios olhos."
-				"A tarefa detecta a interação."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -167,7 +151,6 @@
 		{
 			description: [
 				"Lá de cima da girafa se enxerga longe. Leve um mapa na mão, como todo bom explorador."
-				"A tarefa detecta a montaria com o mapa."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -196,7 +179,6 @@
 		{
 			description: [
 				"Um encontro com os pequenos do Critters and Companions. Cada um vive em seu canto: rios, florestas, recifes, jardins."
-				"Chegue perto e mire no animal até a tarefa registrar. Observar basta: nada de capturar, domar ou machucar."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -225,7 +207,6 @@
 		{
 			description: [
 				"Um encontro com os pequenos do Critters and Companions. Cada um vive em seu canto: rios, florestas, recifes, jardins."
-				"Chegue perto e mire no animal até a tarefa registrar. Observar basta: nada de capturar, domar ou machucar."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -254,7 +235,6 @@
 		{
 			description: [
 				"Um encontro com os pequenos do Critters and Companions. Cada um vive em seu canto: rios, florestas, recifes, jardins."
-				"Chegue perto e mire no animal até a tarefa registrar. Observar basta: nada de capturar, domar ou machucar."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -283,7 +263,6 @@
 		{
 			description: [
 				"Um encontro com os pequenos do Critters and Companions. Cada um vive em seu canto: rios, florestas, recifes, jardins."
-				"Chegue perto e mire no animal até a tarefa registrar. Observar basta: nada de capturar, domar ou machucar."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -312,7 +291,6 @@
 		{
 			description: [
 				"Um encontro com os pequenos do Critters and Companions. Cada um vive em seu canto: rios, florestas, recifes, jardins."
-				"Chegue perto e mire no animal até a tarefa registrar. Observar basta: nada de capturar, domar ou machucar."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -341,7 +319,6 @@
 		{
 			description: [
 				"Um encontro com os pequenos do Critters and Companions. Cada um vive em seu canto: rios, florestas, recifes, jardins."
-				"Chegue perto e mire no animal até a tarefa registrar. Observar basta: nada de capturar, domar ou machucar."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -370,7 +347,6 @@
 		{
 			description: [
 				"Um encontro com os pequenos do Critters and Companions. Cada um vive em seu canto: rios, florestas, recifes, jardins."
-				"Chegue perto e mire no animal até a tarefa registrar. Observar basta: nada de capturar, domar ou machucar."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -399,7 +375,6 @@
 		{
 			description: [
 				"Um encontro com os pequenos do Critters and Companions. Cada um vive em seu canto: rios, florestas, recifes, jardins."
-				"Chegue perto e mire no animal até a tarefa registrar. Observar basta: nada de capturar, domar ou machucar."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -428,7 +403,6 @@
 		{
 			description: [
 				"Um encontro com os pequenos do Critters and Companions. Cada um vive em seu canto: rios, florestas, recifes, jardins."
-				"Chegue perto e mire no animal até a tarefa registrar. Observar basta: nada de capturar, domar ou machucar."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -457,7 +431,6 @@
 		{
 			description: [
 				"Um encontro com os pequenos do Critters and Companions. Cada um vive em seu canto: rios, florestas, recifes, jardins."
-				"Chegue perto e mire no animal até a tarefa registrar. Observar basta: nada de capturar, domar ou machucar."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -486,7 +459,6 @@
 		{
 			description: [
 				"Um encontro com os pequenos do Critters and Companions. Cada um vive em seu canto: rios, florestas, recifes, jardins."
-				"Chegue perto e mire no animal até a tarefa registrar. Observar basta: nada de capturar, domar ou machucar."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -515,7 +487,6 @@
 		{
 			description: [
 				"Um encontro com os pequenos do Critters and Companions. Cada um vive em seu canto: rios, florestas, recifes, jardins."
-				"Chegue perto e mire no animal até a tarefa registrar. Observar basta: nada de capturar, domar ou machucar."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -544,7 +515,6 @@
 		{
 			description: [
 				"Vida selvagem do Naturalist. Savanas, florestas e pântanos têm moradores próprios; alguns são mansos, outros pedem distância."
-				"Chegue perto e mire no animal até a tarefa registrar. Observar basta: nada de capturar, domar ou machucar."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -573,7 +543,6 @@
 		{
 			description: [
 				"Vida selvagem do Naturalist. Savanas, florestas e pântanos têm moradores próprios; alguns são mansos, outros pedem distância."
-				"Chegue perto e mire no animal até a tarefa registrar. Observar basta: nada de capturar, domar ou machucar."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -602,7 +571,6 @@
 		{
 			description: [
 				"Vida selvagem do Naturalist. Savanas, florestas e pântanos têm moradores próprios; alguns são mansos, outros pedem distância."
-				"Chegue perto e mire no animal até a tarefa registrar. Observar basta: nada de capturar, domar ou machucar."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -631,7 +599,6 @@
 		{
 			description: [
 				"Vida selvagem do Naturalist. Savanas, florestas e pântanos têm moradores próprios; alguns são mansos, outros pedem distância."
-				"Chegue perto e mire no animal até a tarefa registrar. Observar basta: nada de capturar, domar ou machucar."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -660,7 +627,6 @@
 		{
 			description: [
 				"Vida selvagem do Naturalist. Savanas, florestas e pântanos têm moradores próprios; alguns são mansos, outros pedem distância."
-				"Chegue perto e mire no animal até a tarefa registrar. Observar basta: nada de capturar, domar ou machucar."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -689,7 +655,6 @@
 		{
 			description: [
 				"Vida selvagem do Naturalist. Savanas, florestas e pântanos têm moradores próprios; alguns são mansos, outros pedem distância."
-				"Chegue perto e mire no animal até a tarefa registrar. Observar basta: nada de capturar, domar ou machucar."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -718,7 +683,6 @@
 		{
 			description: [
 				"Vida selvagem do Naturalist. Savanas, florestas e pântanos têm moradores próprios; alguns são mansos, outros pedem distância."
-				"Chegue perto e mire no animal até a tarefa registrar. Observar basta: nada de capturar, domar ou machucar."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -747,7 +711,6 @@
 		{
 			description: [
 				"Vida selvagem do Naturalist. Savanas, florestas e pântanos têm moradores próprios; alguns são mansos, outros pedem distância."
-				"Chegue perto e mire no animal até a tarefa registrar. Observar basta: nada de capturar, domar ou machucar."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -776,7 +739,6 @@
 		{
 			description: [
 				"Vida selvagem do Naturalist. Savanas, florestas e pântanos têm moradores próprios; alguns são mansos, outros pedem distância."
-				"Chegue perto e mire no animal até a tarefa registrar. Observar basta: nada de capturar, domar ou machucar."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -805,7 +767,6 @@
 		{
 			description: [
 				"Vida selvagem do Naturalist. Savanas, florestas e pântanos têm moradores próprios; alguns são mansos, outros pedem distância."
-				"Chegue perto e mire no animal até a tarefa registrar. Observar basta: nada de capturar, domar ou machucar."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -834,7 +795,6 @@
 		{
 			description: [
 				"Vida selvagem do Naturalist. Savanas, florestas e pântanos têm moradores próprios; alguns são mansos, outros pedem distância."
-				"Chegue perto e mire no animal até a tarefa registrar. Observar basta: nada de capturar, domar ou machucar."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -863,7 +823,6 @@
 		{
 			description: [
 				"Vida selvagem do Naturalist. Savanas, florestas e pântanos têm moradores próprios; alguns são mansos, outros pedem distância."
-				"Chegue perto e mire no animal até a tarefa registrar. Observar basta: nada de capturar, domar ou machucar."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -892,7 +851,6 @@
 		{
 			description: [
 				"Vida selvagem do Naturalist. Savanas, florestas e pântanos têm moradores próprios; alguns são mansos, outros pedem distância."
-				"Chegue perto e mire no animal até a tarefa registrar. Observar basta: nada de capturar, domar ou machucar."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -921,7 +879,6 @@
 		{
 			description: [
 				"Vida selvagem do Naturalist. Savanas, florestas e pântanos têm moradores próprios; alguns são mansos, outros pedem distância."
-				"Chegue perto e mire no animal até a tarefa registrar. Observar basta: nada de capturar, domar ou machucar."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -950,7 +907,6 @@
 		{
 			description: [
 				"Vida selvagem do Naturalist. Savanas, florestas e pântanos têm moradores próprios; alguns são mansos, outros pedem distância."
-				"Chegue perto e mire no animal até a tarefa registrar. Observar basta: nada de capturar, domar ou machucar."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -979,7 +935,6 @@
 		{
 			description: [
 				"Vida selvagem do Naturalist. Savanas, florestas e pântanos têm moradores próprios; alguns são mansos, outros pedem distância."
-				"Chegue perto e mire no animal até a tarefa registrar. Observar basta: nada de capturar, domar ou machucar."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -1008,7 +963,6 @@
 		{
 			description: [
 				"Vida selvagem do Naturalist. Savanas, florestas e pântanos têm moradores próprios; alguns são mansos, outros pedem distância."
-				"Chegue perto e mire no animal até a tarefa registrar. Observar basta: nada de capturar, domar ou machucar."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -1037,7 +991,6 @@
 		{
 			description: [
 				"Vida selvagem do Naturalist. Savanas, florestas e pântanos têm moradores próprios; alguns são mansos, outros pedem distância."
-				"Chegue perto e mire no animal até a tarefa registrar. Observar basta: nada de capturar, domar ou machucar."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false

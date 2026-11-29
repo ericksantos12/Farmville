@@ -125,8 +125,8 @@
 			dependencies: ["3D531CC1B4F13F97"]
 			description: [
 				"Sua picareta de cobre abriu o caminho; agora reúna oito lingotes de ferro. Minere o ferro bruto e funda-o na fornalha."
-				"O ferro vai virar ferramentas, estações e peças de forja. A tarefa pede os oito lingotes juntos no inventário, sem consumi-los."
-				"As tarefas de item deste capítulo registram posse, inclusive peças recebidas de outra pessoa; o texto ensina a produção, mas o detector não prova autoria. Observação pede olhar para a bigorna indicada. Consulte as receitas no EMI."
+				"O ferro vai virar ferramentas, estações e peças de forja."
+				"Consulte as receitas no EMI."
 				"&bA — Aprendizado: círculo.&r &6M — Marco local: hexágono.&r &dC — Opcional: quadrado.&r Projetos, moldes e especializações têm ramais próprios; não é preciso completar a oficina inteira para seguir outra trilha."
 			]
 			hide_details_until_startable: false
@@ -427,9 +427,8 @@
 			]
 			description: [
 				"Desafio opcional: pratique a forja de uma cabeça de picareta de ferro com o blueprint de picareta até obter a qualidade Perfect. Resfrie e faça o polimento na grindstone."
-				"O resultado pedido é uma cabeça polida com o selo Perfect. Os materiais seguintes não dependem desta medalha; deixe a prática para quando sua oficina estiver abastecida."
-				"Masterwork pode surgir como bônus aleatório de uma forja perfeita, com chance de 5% neste pack. Nenhuma quest deste capítulo exige esse resultado."
-				"A tarefa confere o estado da cabeça: polida e com qualidade Perfect. Não verifica quem a forjou; uma peça recebida também conta."
+				"Deixe a prática para quando sua oficina estiver abastecida."
+				"Masterwork pode surgir como bônus aleatório de uma forja perfeita, com chance de 5% neste pack."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -468,7 +467,7 @@
 			dependencies: ["6F11000000000001"]
 			description: [
 				"Use uma cabeça de martelo como modelo para preparar um molde cru de argila. A cabeça de pedra pode ser feita por lascagem; consulte o EMI para o desenho e a disposição da argila."
-				"Aqueça o molde cru para obter o molde de argila cozido. As duas tarefas pedem moldes do tipo martelo; mantenha cada etapa no inventário antes de continuar."
+				"Aqueça o molde cru para obter o molde de argila cozido. Os dois moldes são do tipo martelo."
 				"Depois da queima, o molde pode receber metal e produzir outra cabeça por fundição. O EMI mostra as quantidades e os fornos compatíveis; a rota avançada de fundição fica em outra ramificação."
 			]
 			hide_details_until_startable: false
@@ -586,7 +585,7 @@
 			dependencies: ["6F1100000000000C"]
 			description: [
 				"Na alloy furnace, a receita local combina três lingotes de ferro e um carvão para entregar quatro aços brutos. Abasteça a estação e confira a receita no EMI."
-				"Aço bruto ainda precisa de refino. Separe os quatro itens antes de aquecê-los: esta tarefa pede o lote no inventário."
+				"Aço bruto ainda precisa de refino. Separe os quatro itens antes de aquecê-los."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -657,8 +656,8 @@
 			dependencies: ["6F1100000000000E"]
 			description: [
 				"Aqueça três lingotes de aço e forje a cabeça da picareta na bigorna de ferreiro. O desenho da receita está no EMI."
-				"Resfrie a cabeça, faça o polimento na grindstone e pegue a peça pronta antes de juntar o graveto. As tarefas pedem a cabeça polida e a picareta montada."
-				"Qualquer qualidade de forja serve para esta etapa. A picareta de aço será a base da melhoria de diamante."
+				"Resfrie a cabeça, faça o polimento na grindstone e pegue a peça pronta antes de juntar o graveto."
+				"A picareta de aço será a base da melhoria de diamante."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -867,7 +866,7 @@
 			description: [
 				"Obtenha uma mesa de ferraria (smithing table) e procure o molde de melhoria de diamante do Overgeared em baús de estruturas. Tesouros enterrados, pirâmides e postos de saqueadores estão entre as fontes deste pack."
 				"A receita mostrada no EMI duplica um molde existente: ela usa o próprio molde, diamantes e um lingote de aço. Encontre o primeiro exemplar e guarde uma cópia antes de fazer as melhorias."
-				"A melhoria de diamante usa uma ferramenta de aço como base. Esta tarefa pede a estação e o molde; a picareta melhorada vem a seguir."
+				"A melhoria de diamante usa uma ferramenta de aço como base. A picareta melhorada vem a seguir."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -954,7 +953,7 @@
 			description: [
 				"A casting furnace usa um alto-forno, tijolos vermelhos do Nether e um diamante. A montagem está no EMI; esta estação aprofunda a rota de fundição com moldes."
 				"Prepare também um molde de martelo do Nether (nether tool cast). Use uma cabeça de martelo como modelo e confira no EMI os materiais da versão do Nether."
-				"Os moldes guardam o tipo da peça e a quantidade de metal. Confira no EMI como preencher o molde na bancada e processá-lo no forno de fundição. Esta tarefa pede a estação e o molde; obter uma cabeça por forja continua sendo outra rota disponível."
+				"Os moldes guardam o tipo da peça e a quantidade de metal. Confira no EMI como preencher o molde na bancada e processá-lo no forno de fundição. Forjar a cabeça na bigorna continua sendo outra rota."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -1033,7 +1032,7 @@
 				"Na nether alloy furnace, combine quatro fragmentos de netherita e quatro lingotes de ouro para obter liga de netherita aquecida. Confira a receita no EMI e pegue o resultado antes da forja."
 				"Leve a liga aquecida à bigorna de ferreiro. A receita instalada exige dez marteladas e o minigame de dificuldade Master para produzir o lingote de netherita."
 				"Uma tentativa que falha nessa receita devolve quatro fragmentos de netherita. Prepare uma área segura e pratique o ritmo antes de comprometer outra liga."
-				"Esta tarefa pede o material aquecido e o lingote pronto. A receita do lingote não atribui qualidade à peça; o desafio opcional de qualidade Perfect continua em sua própria ramificação."
+				"A receita do lingote não atribui qualidade à peça; o desafio opcional de qualidade Perfect continua em sua própria ramificação."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -1173,7 +1172,7 @@
 		{
 			description: [
 				"Use um diamante na grindstone para obter uma lasca de diamante (diamond shard). Segure o material na mão principal, agache e clique com o botão direito mirando o bloco."
-				"Use a lasca como ponta de flecha, com graveto e pena. Há receita na bancada e na mesa de flechas; o EMI mostra ambas. Cada montagem entrega quatro flechas; reúna oito para concluir a tarefa. Não é preciso obter flechas de ferro ou aço antes destas."
+				"Use a lasca como ponta de flecha, com graveto e pena. Há receita na bancada e na mesa de flechas; o EMI mostra ambas. Cada montagem entrega quatro flechas."
 				"As penas da recompensa ajudam a repor a munição. Marque seus alvos com cuidado: agora cada disparo tem acabamento de joalheria."
 			]
 			hide_details_until_startable: false

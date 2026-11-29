@@ -371,7 +371,7 @@
 		{
 			dependencies: ["04719CFB10027CB6"]
 			description: [
-				"Coloque um bloco de pedra, agache e clique nele com o botão direito usando o martelo para transformá-lo em bigorna. Depois, olhe diretamente para a bigorna para concluir a tarefa de observação."
+				"Coloque um bloco de pedra, agache e clique nele com o botão direito usando o martelo para transformá-lo em bigorna. Depois, olhe de perto para a bigorna pronta."
 				"Faça pinças de madeira antes de tocar no cobre quente. O EMI mostra a receita; metal incandescente não aceita aperto de mão."
 			]
 			hide_details_until_startable: false

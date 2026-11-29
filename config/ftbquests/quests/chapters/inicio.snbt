@@ -12,14 +12,14 @@
 			color: 16777215
 			corner: false
 			dev: false
-			height: 1.7d
+			height: 1.6d
 			hover: ["&a&lLilyvale", "Um modpack aconchegante para jogar com amigos"]
 			image: "lilyvale:textures/quests/primeiros_dias/inicio_logo.png"
 			order: 0
 			rotation: 0.0d
-			width: 7.77d
+			width: 7.31d
 			x: 2.0d
-			y: -2.3d
+			y: -2.4d
 		}
 		{
 			alpha: 255
@@ -34,7 +34,7 @@
 			rotation: 0.0d
 			width: 4.83d
 			x: 2.0d
-			y: -1.0d
+			y: -1.1d
 		}
 		{
 			alpha: 255
@@ -42,14 +42,14 @@
 			color: 16777215
 			corner: false
 			dev: false
-			height: 2.5d
+			height: 2.3d
 			hover: ["Um lar no vale"]
 			image: "lilyvale:textures/quests/primeiros_dias/inicio_casa.png"
 			order: 2
 			rotation: 0.0d
-			width: 2.73d
-			x: 2.0d
-			y: 2.0d
+			width: 2.51d
+			x: 0.3d
+			y: 2.7d
 		}
 		{
 			alpha: 255
@@ -57,14 +57,14 @@
 			color: 16777215
 			corner: false
 			dev: false
-			height: 2.4d
+			height: 2.0d
 			hover: ["Fazenda, casa, companheiros, engenharia, exploração...", "Todas as trilhas são opcionais"]
 			image: "lilyvale:textures/quests/primeiros_dias/inicio_placa.png"
 			order: 3
 			rotation: 0.0d
-			width: 3.37d
-			x: 6.6d
-			y: 0.4d
+			width: 2.81d
+			x: 3.5d
+			y: 2.7d
 		}
 		{
 			alpha: 255
@@ -72,14 +72,14 @@
 			color: 16777215
 			corner: false
 			dev: false
-			height: 1.4d
+			height: 1.3d
 			hover: ["Lírios no lago de Lilyvale"]
 			image: "lilyvale:textures/quests/primeiros_dias/inicio_lago.png"
 			order: 4
 			rotation: 0.0d
-			width: 6.68d
+			width: 6.2d
 			x: 2.0d
-			y: 6.3d
+			y: 5.0d
 		}
 	]
 	order_index: 0
@@ -89,7 +89,6 @@
 			can_repeat: false
 			description: [
 				"Bem-vindo a Lilyvale! Este capítulo reúne algumas dicas para aproveitar o livro de quests."
-				"Os checks daqui são apenas uma confirmação de leitura. Não dão recompensas e não são necessários para abrir os outros capítulos."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -103,7 +102,7 @@
 			}]
 			title: "&6Bem-vindo a Lilyvale"
 			x: 0.0d
-			y: 0.0d
+			y: 0.3d
 		}
 		{
 			can_repeat: false
@@ -123,28 +122,8 @@
 				type: "checkmark"
 			}]
 			title: "&6Escolha seu caminho"
-			x: 4.0d
-			y: 0.0d
-		}
-		{
-			can_repeat: false
-			description: [
-				"Tarefas de item verificam posse, sem consumir os itens nem provar quem os fabricou. Trocas e presentes também contam. Consulte as receitas no EMI."
-				"Tarefas de observação pedem que você olhe de perto para o bloco ou animal indicado. Outras acompanham avanços dos próprios mods, visitas a biomas e dimensões. Checks manuais, como estes, registram apenas sua própria confirmação."
-			]
-			hide_details_until_startable: false
-			hide_text_until_complete: false
-			icon: "minecraft:spyglass"
-			id: "6B11000000000003"
-			optional: true
-			tasks: [{
-				id: "6B12000000000003"
-				title: "Li como as tarefas funcionam"
-				type: "checkmark"
-			}]
-			title: "&6Como registrar seu progresso"
-			x: 0.0d
-			y: 4.0d
+			x: 2.0d
+			y: 0.3d
 		}
 		{
 			can_repeat: false
@@ -152,7 +131,7 @@
 				"&bA — Aprendizado: círculo.&r Uma orientação para aprender um sistema ou processo."
 				"&6M — Marco: hexágono.&r Uma conquista importante dentro da trilha escolhida."
 				"&dC — Opcional: quadrado.&r Desafios, coleções e especializações para quem quiser ir além."
-				"As letras e formas acompanham a cor. Álbuns de pratos, vinhos, pelúcias e encontros são sempre opcionais e não bloqueiam nada. Os cartões de Início são apenas informações."
+				"As letras e formas acompanham a cor. Álbuns de pratos, vinhos, pelúcias e encontros são sempre opcionais e não bloqueiam nada."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -166,7 +145,7 @@
 			}]
 			title: "&6Entenda as atividades"
 			x: 4.0d
-			y: 4.0d
+			y: 0.3d
 		}
 	]
 	title: "&6&lInício"

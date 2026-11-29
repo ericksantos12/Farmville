@@ -5,6 +5,113 @@
 	group: "6F00000000000001"
 	icon: "create:wrench"
 	id: "6C10000000000001"
+	images: [
+		{
+			alpha: 255
+			click: ""
+			color: 16777215
+			corner: false
+			dev: false
+			height: 1.8d
+			hover: ["&b&lOficina de Engenhos", "Da andesita ao latão"]
+			image: "lilyvale:textures/quests/engenhos/titulo_oficina.png"
+			order: 0
+			rotation: 0.0d
+			width: 6.11d
+			x: 6.0d
+			y: -4.2d
+		}
+		{
+			alpha: 255
+			click: ""
+			color: 16777215
+			corner: false
+			dev: false
+			height: 2.4d
+			hover: ["Toda oficina começa com algo girando"]
+			image: "lilyvale:textures/quests/engenhos/roda_dagua.png"
+			order: 1
+			rotation: 0.0d
+			width: 3.38d
+			x: -1.4d
+			y: -3.0d
+		}
+		{
+			alpha: 255
+			click: ""
+			color: 16777215
+			corner: false
+			dev: false
+			height: 2.4d
+			hover: ["Andesita, latão e cobre trabalhando juntos"]
+			image: "lilyvale:textures/quests/engenhos/maquinario.png"
+			order: 2
+			rotation: 0.0d
+			width: 3.27d
+			x: 12.0d
+			y: 6.4d
+		}
+		{
+			alpha: 255
+			click: ""
+			color: 16777215
+			corner: false
+			dev: false
+			height: 0.55d
+			hover: ["Liga de andesita, revestimento e a primeira prensa"]
+			image: "lilyvale:textures/quests/engenhos/placa_andesita.png"
+			order: 3
+			rotation: 0.0d
+			width: 1.68d
+			x: -3.5d
+			y: 0.0d
+		}
+		{
+			alpha: 255
+			click: ""
+			color: 16777215
+			corner: false
+			dev: false
+			height: 0.55d
+			hover: ["Ferramentas, serras, brocas e construções móveis"]
+			image: "lilyvale:textures/quests/engenhos/placa_cinetica.png"
+			order: 4
+			rotation: 0.0d
+			width: 1.57d
+			x: 8.3d
+			y: -1.0d
+		}
+		{
+			alpha: 255
+			click: ""
+			color: 16777215
+			corner: false
+			dev: false
+			height: 0.55d
+			hover: ["Do misturador ao mecanismo de precisão"]
+			image: "lilyvale:textures/quests/engenhos/placa_latao.png"
+			order: 5
+			rotation: 0.0d
+			width: 1.32d
+			x: 7.0d
+			y: 1.0d
+		}
+		{
+			alpha: 255
+			click: ""
+			color: 16777215
+			corner: false
+			dev: false
+			height: 0.55d
+			hover: ["Tubos, tanques, bicas e vapor"]
+			image: "lilyvale:textures/quests/engenhos/placa_cobre.png"
+			order: 6
+			rotation: 0.0d
+			width: 2.58d
+			x: 2.0d
+			y: 4.0d
+		}
+	]
 	order_index: 0
 	quest_links: [ ]
 	quests: [
@@ -64,7 +171,7 @@
 		}
 		{
 			dependencies: ["6C11000000000001"]
-			description: ["Fabrique uma roda d'água para começar a gerar rotação. Depois, instale-a na corrente e segure W para ver o Ponder; a quest só pede a roda no inventário."]
+			description: ["Fabrique uma roda d'água para começar a gerar rotação. Depois, instale-a na corrente e segure W para ver o Ponder."]
 			icon: "create:water_wheel"
 			id: "6C11000000000003"
 			rewards: [
@@ -95,7 +202,7 @@
 			y: 0.0d
 		}
 		{
-			dependencies: ["6C11000000000001"]
+			dependencies: ["6C11000000000002"]
 			description: ["Fabrique o windmill bearing. O Ponder mostra como montar as velas e aproveitar o vento quando quiser aumentar a produção."]
 			icon: "create:windmill_bearing"
 			id: "6C11000000000004"
@@ -121,8 +228,8 @@
 				type: "item"
 			}]
 			title: "&bVento a favor"
-			x: 0.0d
-			y: -2.0d
+			x: 2.0d
+			y: 2.0d
 		}
 		{
 			dependencies: ["6C11000000000002"]
@@ -233,7 +340,7 @@
 			y: -2.0d
 		}
 		{
-			dependencies: ["6C11000000000005"]
+			dependencies: ["6C11000000000005", "6C11000000000008"]
 			description: ["Fabrique um encased fan. Na lavagem, cascalho pode render pepitas de ferro ou pederneira; areia vermelha, pepitas de ouro ou arbusto seco. As saídas são aleatórias."]
 			icon: "create:encased_fan"
 			id: "6C11000000000009"
@@ -260,10 +367,10 @@
 			}]
 			title: "&bVento que processa"
 			x: 4.0d
-			y: -4.0d
+			y: -2.0d
 		}
 		{
-			dependencies: ["6C11000000000005"]
+			dependencies: ["6C11000000000006"]
 			description: ["Fabrique uma serra mecânica e uma broca. O Ponder mostra como processar itens com a serra apontada para cima e como prender ambas a contraptions."]
 			icon: "create:mechanical_saw"
 			id: "6C1100000000000A"
@@ -298,8 +405,8 @@
 				}
 			]
 			title: "&7Serra e broca"
-			x: 4.0d
-			y: -6.0d
+			x: 8.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["6C11000000000005"]
@@ -382,7 +489,7 @@
 			y: 2.0d
 		}
 		{
-			dependencies: ["6C11000000000005"]
+			dependencies: ["6C1100000000000B"]
 			description: ["A receita local usa 1 chapa de cobre + qualquer tronco e entrega 2 revestimentos de cobre. A prensa faz a chapa; o EMI confirma a montagem."]
 			icon: "create:copper_casing"
 			id: "6C1100000000000D"
@@ -413,7 +520,7 @@
 			y: 4.0d
 		}
 		{
-			dependencies: ["6C11000000000005"]
+			dependencies: ["6C1100000000000D"]
 			description: ["Fabrique um tubo e uma bomba mecânica. Ligue-os para mover fluidos; o Ponder ajuda a acertar a direção da água teimosa."]
 			icon: "create:mechanical_pump"
 			id: "6C1100000000000E"
@@ -449,10 +556,10 @@
 			]
 			title: "&6Tubos sob pressão"
 			x: 4.0d
-			y: 10.0d
+			y: 6.0d
 		}
 		{
-			dependencies: ["6C1100000000000D"]
+			dependencies: ["6C1100000000000E"]
 			description: ["Fabrique um tanque e uma hose pulley. O Ponder mostra como guardar fluidos e baixar a mangueira no reservatório."]
 			icon: "create:fluid_tank"
 			id: "6C1100000000000F"
@@ -487,11 +594,11 @@
 				}
 			]
 			title: "&6Reservatório"
-			x: 6.0d
-			y: 4.0d
+			x: 4.0d
+			y: 8.0d
 		}
 		{
-			dependencies: ["6C1100000000000D"]
+			dependencies: ["6C1100000000000F"]
 			description: ["Fabrique um spout e um item drain. Um enche itens, o outro os esvazia; o EMI mostra quais receitas aproveitam cada operação."]
 			icon: "create:spout"
 			id: "6C11000000000010"
@@ -526,11 +633,11 @@
 				}
 			]
 			title: "&6Encher e esvaziar"
-			x: 4.0d
+			x: 6.0d
 			y: 8.0d
 		}
 		{
-			dependencies: ["6C11000000000005"]
+			dependencies: ["6C1100000000000F"]
 			description: ["Fabrique um motor a vapor. Para gerar rotação depois, aqueça uma caldeira abastecida de água; o Ponder mostra a estrutura."]
 			icon: "create:steam_engine"
 			id: "6C11000000000011"
@@ -559,7 +666,7 @@
 			}]
 			title: "&6&lVapor"
 			x: 4.0d
-			y: 12.0d
+			y: 10.0d
 		}
 		{
 			dependencies: ["6C1100000000000C"]
@@ -696,7 +803,7 @@
 				}
 			]
 			title: "&6Controle fino"
-			x: 16.0d
+			x: 14.0d
 			y: 2.0d
 		}
 		{
@@ -732,13 +839,10 @@
 			]
 			title: "&7&lMontagem pesada"
 			x: 8.0d
-			y: 6.0d
+			y: 4.0d
 		}
 		{
-			dependencies: [
-				"6C11000000000016"
-				"6C11000000000010"
-			]
+			dependencies: ["6C11000000000016", "6C11000000000010"]
 			description: ["Esmague obsidiana: a receita local dá powdered obsidian, sem devolver o bloco. Depois, siga no EMI as etapas de lava e prensa para fazer uma sturdy sheet."]
 			icon: "create:sturdy_sheet"
 			id: "6C11000000000017"
@@ -777,7 +881,7 @@
 			y: 8.0d
 		}
 		{
-			dependencies: ["6C11000000000005"]
+			dependencies: ["6C1100000000000A"]
 			description: ["Fabrique super glue e um mechanical bearing. O Ponder mostra como colar blocos e girar a estrutura sem perder peças pelo caminho."]
 			icon: "create:mechanical_bearing"
 			id: "6C11000000000019"
@@ -818,10 +922,11 @@
 				}
 			]
 			title: "&aConstrução móvel"
-			x: 4.0d
-			y: -8.0d
+			x: 10.0d
+			y: 0.0d
 		}
 		{
+			dependencies: ["6C11000000000006"]
 			description: ["Registre uma estrutura na schematic table e alimente o schematicannon com materiais e pólvora. A planta cuida das medidas; o canhão cuida da bagunça."]
 			icon: "create:schematicannon"
 			id: "6C1100000000001B"
@@ -858,7 +963,7 @@
 				}
 			]
 			title: "&a&lPlanta e canhão"
-			x: 8.0d
+			x: 6.0d
 			y: -2.0d
 		}
 	]

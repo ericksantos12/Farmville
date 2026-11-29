@@ -3,13 +3,7 @@
 	default_quest_shape: "circle"
 	filename: "memorias_sob_a_terra"
 	group: "2E622CDAB0B6B1F2"
-	icon: {
-		Count: 1
-		id: "minecraft:brush"
-		tag: {
-			Damage: 0
-		}
-	}
+	icon: "minecraft:brush"
 	id: "7A0B000000000001"
 	order_index: 1
 	quest_links: [ ]
@@ -17,17 +11,11 @@
 		{
 			description: [
 				"Areia, cascalho e terra suspeitos escondem achados. Escove sem quebrar o bloco: quem tem pressa perde a relíquia."
-				"O Better Archeology espalha acampamentos, ruínas, tumbas e fósseis pelo mundo. A tarefa registra posse, sem consumir: troca e presente também valem."
+				"O Better Archeology espalha acampamentos, ruínas, tumbas e fósseis pelo mundo."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
-			icon: {
-				Count: 1
-				id: "minecraft:brush"
-				tag: {
-					Damage: 0
-				}
-			}
+			icon: "minecraft:brush"
 			id: "7A0B100000000001"
 			rewards: [{
 				id: "7A0B300000000001"
@@ -40,13 +28,7 @@
 			tasks: [{
 				consume_items: false
 				id: "7A0B200000000001"
-				item: {
-					Count: 1
-					id: "minecraft:brush"
-					tag: {
-						Damage: 0
-					}
-				}
+				item: "minecraft:brush"
 				match_nbt: false
 				type: "item"
 			}]
@@ -58,7 +40,6 @@
 			dependencies: ["7A0B100000000001"]
 			description: [
 				"Fragmentos de artefato saem das escavações e são material para pincéis melhores e para a mesa de arqueologia."
-				"A tarefa registra posse, sem consumir: troca e presente também valem."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -87,17 +68,10 @@
 			dependencies: ["7A0B100000000002"]
 			description: [
 				"Pincéis melhores escovam mais rápido e duram mais. Há versões de ferro, diamante e netherita."
-				"A tarefa registra posse, sem consumir: troca e presente também valem."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
-			icon: {
-				Count: 1
-				id: "betterarcheology:iron_brush"
-				tag: {
-					Damage: 0
-				}
-			}
+			icon: "betterarcheology:iron_brush"
 			id: "7A0B100000000003"
 			optional: true
 			rewards: [{
@@ -111,13 +85,7 @@
 			tasks: [{
 				consume_items: false
 				id: "7A0B200000000003"
-				item: {
-					Count: 1
-					id: "betterarcheology:iron_brush"
-					tag: {
-						Damage: 0
-					}
-				}
+				item: "betterarcheology:iron_brush"
 				match_nbt: false
 				type: "item"
 			}]
@@ -129,7 +97,6 @@
 			dependencies: ["7A0B100000000001"]
 			description: [
 				"Fragmentos reunidos formam um artefato que ninguém sabe o que é. Guarde: a mesa de arqueologia revela o segredo."
-				"A tarefa registra posse, sem consumir: troca e presente também valem."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -158,7 +125,7 @@
 			dependencies: ["7A0B100000000004"]
 			description: [
 				"Na mesa, o artefato é limpo e estudado até revelar um encantamento antigo que não existe em mesa de encantar nenhuma."
-				"O marco registra a mesa e um artefato esperando por ela. A identificação em si não tem detector: qual segredo sair é sorte de arqueólogo."
+				"Qual segredo vai sair é sorte de arqueólogo."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -173,20 +140,20 @@
 			size: 1.25d
 			subtitle: "&6M — Marco"
 			tasks: [
-				{
-					consume_items: false
-					id: "7A0B200000000005"
-					item: "betterarcheology:archeology_table"
-					match_nbt: false
-					type: "item"
-				}
-				{
-					consume_items: false
-					id: "7A0B200000000006"
-					item: "betterarcheology:unidentified_artifact"
-					match_nbt: false
-					type: "item"
-				}
+			{
+				consume_items: false
+				id: "7A0B200000000005"
+				item: "betterarcheology:archeology_table"
+				match_nbt: false
+				type: "item"
+			}
+			{
+				consume_items: false
+				id: "7A0B200000000006"
+				item: "betterarcheology:unidentified_artifact"
+				match_nbt: false
+				type: "item"
+			}
 			]
 			title: "&6&lGabinete de arqueologia"
 			x: 4.0d
@@ -195,7 +162,6 @@
 		{
 			description: [
 				"Vasos antigos em ruínas guardam moedas, cacos e surpresas. Estes pode quebrar sem culpa."
-				"A tarefa detecta o vaso quebrado."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -224,7 +190,6 @@
 		{
 			description: [
 				"Totens são relíquias de templos e tumbas. O do crescimento acelera as plantas ao redor: um presente e tanto para a horta."
-				"A tarefa registra posse, sem consumir: troca e presente também valem."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -253,7 +218,6 @@
 		{
 			description: [
 				"Terra fossilífera escovada revela cabeças e corpos de fósseis. Junte as duas partes para montar o esqueleto completo."
-				"Qualquer parte de fóssil conta."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -279,7 +243,9 @@
 			y: 0.0d
 		}
 		{
-			description: ["Um esqueleto montado para o museu. Cabeça e corpo se combinam no fóssil completo; cada espécie aparece em um tipo de sítio. Registrar exige ter o fóssil completo uma vez, sem consumo."]
+			description: [
+				"Um esqueleto montado para o museu. Cabeça e corpo se combinam no fóssil completo; cada espécie aparece em um tipo de sítio."
+			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
 			icon: "betterarcheology:chicken_fossil"
@@ -304,7 +270,9 @@
 			y: 8.0d
 		}
 		{
-			description: ["Um esqueleto montado para o museu. Cabeça e corpo se combinam no fóssil completo; cada espécie aparece em um tipo de sítio. Registrar exige ter o fóssil completo uma vez, sem consumo."]
+			description: [
+				"Um esqueleto montado para o museu. Cabeça e corpo se combinam no fóssil completo; cada espécie aparece em um tipo de sítio."
+			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
 			icon: "betterarcheology:sheep_fossil"
@@ -329,7 +297,9 @@
 			y: 8.0d
 		}
 		{
-			description: ["Um esqueleto montado para o museu. Cabeça e corpo se combinam no fóssil completo; cada espécie aparece em um tipo de sítio. Registrar exige ter o fóssil completo uma vez, sem consumo."]
+			description: [
+				"Um esqueleto montado para o museu. Cabeça e corpo se combinam no fóssil completo; cada espécie aparece em um tipo de sítio."
+			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
 			icon: "betterarcheology:wolf_fossil"
@@ -354,7 +324,9 @@
 			y: 8.0d
 		}
 		{
-			description: ["Um esqueleto montado para o museu. Cabeça e corpo se combinam no fóssil completo; cada espécie aparece em um tipo de sítio. Registrar exige ter o fóssil completo uma vez, sem consumo."]
+			description: [
+				"Um esqueleto montado para o museu. Cabeça e corpo se combinam no fóssil completo; cada espécie aparece em um tipo de sítio."
+			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
 			icon: "betterarcheology:ocelot_fossil"
@@ -379,7 +351,9 @@
 			y: 8.0d
 		}
 		{
-			description: ["Um esqueleto montado para o museu. Cabeça e corpo se combinam no fóssil completo; cada espécie aparece em um tipo de sítio. Registrar exige ter o fóssil completo uma vez, sem consumo."]
+			description: [
+				"Um esqueleto montado para o museu. Cabeça e corpo se combinam no fóssil completo; cada espécie aparece em um tipo de sítio."
+			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
 			icon: "betterarcheology:villager_fossil"
@@ -404,7 +378,9 @@
 			y: 8.0d
 		}
 		{
-			description: ["Um esqueleto montado para o museu. Cabeça e corpo se combinam no fóssil completo; cada espécie aparece em um tipo de sítio. Registrar exige ter o fóssil completo uma vez, sem consumo."]
+			description: [
+				"Um esqueleto montado para o museu. Cabeça e corpo se combinam no fóssil completo; cada espécie aparece em um tipo de sítio."
+			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
 			icon: "betterarcheology:creeper_fossil"
@@ -429,7 +405,9 @@
 			y: 8.0d
 		}
 		{
-			description: ["Um esqueleto montado para o museu. Cabeça e corpo se combinam no fóssil completo; cada espécie aparece em um tipo de sítio. Registrar exige ter o fóssil completo uma vez, sem consumo."]
+			description: [
+				"Um esqueleto montado para o museu. Cabeça e corpo se combinam no fóssil completo; cada espécie aparece em um tipo de sítio."
+			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
 			icon: "betterarcheology:guardian_fossil"

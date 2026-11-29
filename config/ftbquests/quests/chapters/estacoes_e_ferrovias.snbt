@@ -5,6 +5,128 @@
 	group: "6F00000000000001"
 	icon: "create:track_station"
 	id: "7A09000000000001"
+	images: [
+		{
+			alpha: 255
+			click: ""
+			color: 16777215
+			corner: false
+			dev: false
+			height: 1.8d
+			hover: ["&b&lEstações e Ferrovias", "Trilhos que ligam o vale"]
+			image: "lilyvale:textures/quests/engenhos/titulo_estacoes.png"
+			order: 0
+			rotation: 0.0d
+			width: 6.61d
+			x: 3.0d
+			y: -3.1d
+		}
+		{
+			alpha: 255
+			click: ""
+			color: 16777215
+			corner: false
+			dev: false
+			height: 0.55d
+			hover: ["Do revestimento ao primeiro trem"]
+			image: "lilyvale:textures/quests/engenhos/placa_trilhos.png"
+			order: 1
+			rotation: 0.0d
+			width: 1.5d
+			x: 0.3d
+			y: -1.1d
+		}
+		{
+			alpha: 255
+			click: ""
+			color: 16777215
+			corner: false
+			dev: false
+			height: 0.55d
+			hover: ["Peças do Steam 'n' Rails para a linha"]
+			image: "lilyvale:textures/quests/engenhos/placa_rails.png"
+			order: 2
+			rotation: 0.0d
+			width: 2.35d
+			x: 0.7d
+			y: 1.6d
+		}
+		{
+			alpha: 255
+			click: ""
+			color: 16777215
+			corner: false
+			dev: false
+			height: 0.55d
+			hover: ["Detalhes opcionais para trens e estações"]
+			image: "lilyvale:textures/quests/engenhos/placa_acabamentos.png"
+			order: 3
+			rotation: 0.0d
+			width: 2.23d
+			x: 0.6d
+			y: 4.2d
+		}
+		{
+			alpha: 255
+			click: ""
+			color: 16777215
+			corner: false
+			dev: false
+			height: 0.55d
+			hover: ["Rotas, painéis e relógios"]
+			image: "lilyvale:textures/quests/engenhos/placa_navegacao.png"
+			order: 4
+			rotation: 0.0d
+			width: 1.98d
+			x: 0.5d
+			y: 6.8d
+		}
+		{
+			alpha: 255
+			click: ""
+			color: 16777215
+			corner: false
+			dev: false
+			height: 2.6d
+			hover: ["Todos a bordo!"]
+			image: "lilyvale:textures/quests/engenhos/locomotiva.png"
+			order: 5
+			rotation: 0.0d
+			width: 5.72d
+			x: 10.4d
+			y: 2.6d
+		}
+		{
+			alpha: 255
+			click: ""
+			color: 16777215
+			corner: false
+			dev: false
+			height: 1.6d
+			hover: ["A estação abre na hora certa"]
+			image: "lilyvale:textures/quests/engenhos/relogio.png"
+			order: 6
+			rotation: 0.0d
+			width: 1.41d
+			x: 6.6d
+			y: 7.8d
+		}
+		{
+			alpha: 255
+			click: ""
+			color: 16777215
+			corner: false
+			dev: false
+			height: 0.96d
+			hover: ["Fim da linha, por enquanto"]
+			image: "lilyvale:textures/quests/engenhos/trilho.png"
+			order: 7
+			rotation: 0.0d
+			width: 12.0d
+			x: 6.0d
+			y: 9.4d
+		}
+	]
 	order_index: 2
 	quest_links: [ ]
 	quests: [
@@ -151,7 +273,6 @@
 		{
 			description: [
 				"O Steam 'n' Rails acrescenta o quepe de maquinista. Vista você mesmo ou coloque em um Blaze Burner para ele conduzir o trem."
-				"Qualquer cor conta. A tarefa registra posse, sem consumir: troca e presente também valem."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -180,13 +301,13 @@
 			}]
 			title: "&eQuepe de maquinista"
 			x: 0.0d
-			y: 2.0d
+			y: 2.6d
 		}
 		{
 			dependencies: ["6C1100000000001D"]
 			description: [
 				"A agulha escolhe para qual ramo o trem segue em uma bifurcação, à mão ou por redstone. Pátios e desvios ficam muito mais simples."
-				"A tarefa registra posse, sem consumir: troca e presente também valem. O Ponder mostra o posicionamento."
+				"O Ponder mostra o posicionamento."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -209,13 +330,12 @@
 			}]
 			title: "&eAgulha de desvio"
 			x: 2.0d
-			y: 2.0d
+			y: 2.6d
 		}
 		{
 			dependencies: ["6C1100000000001E"]
 			description: [
 				"O acoplador de trilho engata e solta vagões na estação. Dá para deixar vagões carregando enquanto a locomotiva segue viagem."
-				"A tarefa registra posse, sem consumir: troca e presente também valem."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -238,13 +358,12 @@
 			}]
 			title: "&eEngate e desengate"
 			x: 4.0d
-			y: 2.0d
+			y: 2.6d
 		}
 		{
 			dependencies: ["6C1100000000001F"]
 			description: [
 				"O semáforo de braço mostra o estado do sinal ferroviário mais próximo de um jeito que se vê de longe. Monte-o em um poste ao lado do sinal."
-				"A tarefa registra posse, sem consumir: troca e presente também valem."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -267,12 +386,11 @@
 			}]
 			title: "&eBraço levantado"
 			x: 6.0d
-			y: 2.0d
+			y: 2.6d
 		}
 		{
 			description: [
 				"A draisina anda no braço, sem combustível nem horário. Ótima para inspecionar a linha ou para uma ferrovia bem pequena."
-				"A tarefa registra posse, sem consumir: troca e presente também valem."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -296,12 +414,11 @@
 			}]
 			title: "&dNo muque"
 			x: 0.0d
-			y: 4.0d
+			y: 5.2d
 		}
 		{
 			description: [
 				"Chaminés dão cara de locomotiva à locomotiva. Há vários modelos e acabamentos; esta página pede a de carvão como exemplo."
-				"A tarefa registra posse, sem consumir: troca e presente também valem."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -325,12 +442,11 @@
 			}]
 			title: "&dFumaça com estilo"
 			x: 2.0d
-			y: 4.0d
+			y: 5.2d
 		}
 		{
 			description: [
 				"O tanque de combustível alimenta os queimadores do trem com líquidos, e a interface portátil reabastece na estação sem desmontar nada."
-				"A tarefa registra posse, sem consumir: troca e presente também valem."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -346,29 +462,28 @@
 			size: 1.0d
 			subtitle: "&dC — Opcional"
 			tasks: [
-				{
-					consume_items: false
-					id: "7A09200000000007"
-					item: "railways:fuel_tank"
-					match_nbt: false
-					type: "item"
-				}
-				{
-					consume_items: false
-					id: "7A09200000000008"
-					item: "railways:portable_fuel_interface"
-					match_nbt: false
-					type: "item"
-				}
+			{
+				consume_items: false
+				id: "7A09200000000007"
+				item: "railways:fuel_tank"
+				match_nbt: false
+				type: "item"
+			}
+			{
+				consume_items: false
+				id: "7A09200000000008"
+				item: "railways:portable_fuel_interface"
+				match_nbt: false
+				type: "item"
+			}
 			]
 			title: "&dTanque cheio"
 			x: 4.0d
-			y: 4.0d
+			y: 5.2d
 		}
 		{
 			description: [
 				"O apito chama o trem conduzido por um maquinista até você, e a lente remota mostra o que ele vê."
-				"A tarefa registra posse, sem consumir: troca e presente também valem."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -384,29 +499,29 @@
 			size: 1.0d
 			subtitle: "&dC — Opcional"
 			tasks: [
-				{
-					consume_items: false
-					id: "7A09200000000009"
-					item: "railways:conductor_whistle"
-					match_nbt: false
-					type: "item"
-				}
-				{
-					consume_items: false
-					id: "7A0920000000000A"
-					item: "railways:remote_lens"
-					match_nbt: false
-					type: "item"
-				}
+			{
+				consume_items: false
+				id: "7A09200000000009"
+				item: "railways:conductor_whistle"
+				match_nbt: false
+				type: "item"
+			}
+			{
+				consume_items: false
+				id: "7A0920000000000A"
+				item: "railways:remote_lens"
+				match_nbt: false
+				type: "item"
+			}
 			]
 			title: "&dApito na curva"
 			x: 6.0d
-			y: 4.0d
+			y: 5.2d
 		}
 		{
 			description: [
 				"O navegador do Create Railways Navigator calcula rotas pela rede: de qual estação sair, onde baldear e quanto falta."
-				"Ele precisa de trens com horários configurados para ter o que consultar. A tarefa registra posse, sem consumir: troca e presente também valem."
+				"Ele precisa de trens com horários configurados para ter o que consultar."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -429,13 +544,12 @@
 			}]
 			title: "&eItinerário na mão"
 			x: 0.0d
-			y: 6.0d
+			y: 7.8d
 		}
 		{
 			dependencies: ["7A09100000000009"]
 			description: [
 				"Painéis avançados mostram partidas, destinos e avisos nas plataformas e dentro dos vagões."
-				"Qualquer formato de painel conta."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -459,12 +573,11 @@
 			}]
 			title: "&dPainel de plataforma"
 			x: 2.0d
-			y: 6.0d
+			y: 7.8d
 		}
 		{
 			description: [
 				"Nenhuma estação está pronta sem um relógio. Atrasos continuam sendo responsabilidade do maquinista."
-				"A tarefa registra posse, sem consumir: troca e presente também valem."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -488,7 +601,7 @@
 			}]
 			title: "&dHora certa"
 			x: 4.0d
-			y: 6.0d
+			y: 7.8d
 		}
 	]
 	title: "&b&lEstações e Ferrovias"

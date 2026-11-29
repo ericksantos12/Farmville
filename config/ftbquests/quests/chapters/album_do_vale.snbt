@@ -1,0 +1,584 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "circle"
+	filename: "album_do_vale"
+	group: "2E622CDAB0B6B1F2"
+	icon: "exposure:camera"
+	id: "7A21000000000001"
+	images: [
+		{
+			alpha: 255
+			click: ""
+			color: 16777215
+			corner: false
+			dev: false
+			height: 4.0d
+			hover: ["&3&lÁlbum do Vale", "Cada clique, uma lembrança"]
+			image: "lilyvale:textures/quests/album/titulo.png"
+			order: 0
+			rotation: 0.0d
+			width: 9.13d
+			x: 2.0d
+			y: -4.6d
+		}
+		{
+			alpha: 255
+			click: ""
+			color: 16777215
+			corner: false
+			dev: false
+			height: 0.9d
+			hover: ["Câmera, filme e o primeiro clique"]
+			image: "lilyvale:textures/quests/album/etiqueta_camera.png"
+			order: 1
+			rotation: 0.0d
+			width: 4.55d
+			x: 2.0d
+			y: -1.2d
+		}
+		{
+			alpha: 255
+			click: ""
+			color: 16777215
+			corner: false
+			dev: false
+			height: 0.9d
+			hover: ["Do filme à fotografia"]
+			image: "lilyvale:textures/quests/album/etiqueta_laboratorio.png"
+			order: 2
+			rotation: 0.0d
+			width: 3.95d
+			x: 2.0d
+			y: 2.8d
+		}
+		{
+			alpha: 255
+			click: ""
+			color: 16777215
+			corner: false
+			dev: false
+			height: 0.9d
+			hover: ["Álbum e desafios opcionais para quem já fotografa"]
+			image: "lilyvale:textures/quests/album/etiqueta_album.png"
+			order: 3
+			rotation: 0.0d
+			width: 5.15d
+			x: 2.0d
+			y: 6.8d
+		}
+		{
+			alpha: 255
+			click: ""
+			color: 16777215
+			corner: false
+			dev: false
+			height: 4.4d
+			hover: ["A câmera do Exposure", "Filme, flash, lente e filtro"]
+			image: "lilyvale:textures/quests/album/camera.png"
+			order: 4
+			rotation: 0.0d
+			width: 4.8d
+			x: -4.1d
+			y: 2.0d
+		}
+		{
+			alpha: 255
+			click: ""
+			color: 16777215
+			corner: false
+			dev: false
+			height: 4.8d
+			hover: ["Fotos secando no varal"]
+			image: "lilyvale:textures/quests/album/varal.png"
+			order: 5
+			rotation: 0.0d
+			width: 10.08d
+			x: 10.7d
+			y: 2.0d
+		}
+		{
+			alpha: 255
+			click: ""
+			color: 16777215
+			corner: false
+			dev: false
+			height: 1.6d
+			hover: ["Negativos do vale"]
+			image: "lilyvale:textures/quests/album/negativo.png"
+			order: 6
+			rotation: 0.0d
+			width: 15.2d
+			x: 2.0d
+			y: 14.6d
+		}
+	]
+	order_index: 4
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"A câmera do Exposure tira fotos de verdade do seu mundo, que depois viram itens: dá para emoldurar, guardar num álbum e dar de presente."
+				"Ela sai de ferro, um vidro, uma alavanca e um botão. Agachado, use a câmera para abrir os encaixes: filme, flash (lâmpada de redstone), lente (luneta) e filtro (painel de vidro). Também dá para clicar com a peça na mão sobre a câmera."
+			]
+			hide_details_until_startable: false
+			hide_text_until_complete: false
+			icon: "exposure:camera"
+			id: "7A21100000000001"
+			rewards: [{
+				id: "7A21300000000001"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "&bA — Aprendizado"
+			tasks: [{
+				consume_items: false
+				id: "7A21200000000001"
+				item: "exposure:camera"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "&3Diga xis"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7A21100000000001"]
+			description: [
+				"O filme preto e branco leva ferro, farinha de osso, pólvora e alga seca. O colorido troca o ferro por ouro e a farinha por lápis-lazúli. As versões de alta sensibilidade enxergam melhor no escuro."
+				"Encaixe o rolo na câmera. Cada foto ocupa um quadro; o rolo mostra quantos ainda restam."
+			]
+			hide_details_until_startable: false
+			hide_text_until_complete: false
+			icon: "exposure:black_and_white_film"
+			id: "7A21100000000002"
+			rewards: [{
+				id: "7A21300000000002"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "&bA — Aprendizado"
+			tasks: [{
+				consume_items: false
+				id: "7A21200000000002"
+				item: {
+					Count: 1
+					id: "itemfilters:tag"
+					tag: {
+						value: "exposure:film_rolls"
+					}
+				}
+				title: "Um rolo de filme de qualquer tipo"
+				type: "item"
+			}]
+			title: "&3Rolo de filme"
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7A21100000000002"]
+			description: [
+				"Use a câmera para olhar pelo visor, enquadre e clique. Com uma lente encaixada, a roda do mouse aproxima a imagem."
+				"A foto ainda não existe: ela fica gravada no filme até ser revelada e impressa."
+			]
+			hide_details_until_startable: false
+			hide_text_until_complete: false
+			icon: "exposure:camera"
+			id: "7A21100000000003"
+			rewards: [{
+				id: "7A21300000000003"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "&bA — Aprendizado"
+			tasks: [{
+				advancement: "exposure:adventure/exposure"
+				criterion: ""
+				id: "7A21200000000003"
+				title: "Exponha um quadro do filme"
+				type: "advancement"
+			}]
+			title: "&3Primeiro clique"
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			description: [
+				"A Sala Clara (Lightroom) é o laboratório onde o filme vira fotografia. A receita leva tábuas, um alçapão de ferro e uma tocha de redstone."
+				"Ela precisa de luz para imprimir: deixe-a num lugar bem iluminado."
+			]
+			hide_details_until_startable: false
+			hide_text_until_complete: false
+			icon: "exposure:lightroom"
+			id: "7A21100000000004"
+			rewards: [{
+				id: "7A21300000000004"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "&bA — Aprendizado"
+			tasks: [{
+				consume_items: false
+				id: "7A21200000000004"
+				item: "exposure:lightroom"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "&3Sala Clara"
+			x: 0.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["7A21100000000004"]
+			description: [
+				"Filme exposto precisa ser revelado na bancada, junto com poções. O preto e branco pede um frasco de água. O colorido passa por três banhos: poção estranha, espessa e mundana."
+				"O próprio rolo mostra no tooltip a etapa da revelação e a poção que falta."
+			]
+			hide_details_until_startable: false
+			hide_text_until_complete: false
+			icon: "exposure:developed_black_and_white_film"
+			id: "7A21100000000005"
+			rewards: [{
+				id: "7A21300000000005"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "&bA — Aprendizado"
+			tasks: [{
+				consume_items: false
+				id: "7A21200000000005"
+				item: {
+					Count: 1
+					id: "itemfilters:tag"
+					tag: {
+						value: "exposure:developed_film_rolls"
+					}
+				}
+				title: "Revele um rolo de filme"
+				type: "item"
+			}]
+			title: "&3Revelação"
+			x: 2.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["7A21100000000005"]
+			description: [
+				"Coloque na Sala Clara o filme revelado, papel e os corantes: preto basta para o preto e branco; o colorido pede também ciano, magenta e amarelo. Escolha o quadro e clique em imprimir."
+				"A fotografia sai como item. Clique com ela na mão para vê-la grande."
+			]
+			hide_details_until_startable: false
+			hide_text_until_complete: false
+			icon: "exposure:photograph"
+			id: "7A21100000000006"
+			rewards: [{
+				id: "7A21300000000006"
+				type: "xp"
+				xp: 150
+			}]
+			shape: "hexagon"
+			size: 1.25d
+			subtitle: "&6M — Marco"
+			tasks: [{
+				advancement: "exposure:adventure/moment_in_time"
+				criterion: ""
+				id: "7A21200000000006"
+				title: "Imprima uma fotografia"
+				type: "advancement"
+			}]
+			title: "&6&lMomento guardado"
+			x: 4.0d
+			y: 4.0d
+		}
+		{
+			description: [
+				"O álbum guarda as fotos página por página, cada uma com uma anotação. Pronto, pode ser assinado com título e autor. Sai de um livro e pena com uma membrana de phantom."
+			]
+			hide_details_until_startable: false
+			hide_text_until_complete: false
+			icon: "exposure:album"
+			id: "7A21100000000007"
+			optional: true
+			rewards: [{
+				id: "7A21300000000007"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "square"
+			size: 1.0d
+			subtitle: "&dC — Opcional"
+			tasks: [{
+				consume_items: false
+				id: "7A21200000000007"
+				item: "exposure:album"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "&dÁlbum de fotos"
+			x: 0.0d
+			y: 8.0d
+		}
+		{
+			description: [
+				"O Frame de Fotografia pendura a foto na parede, como um quadro. Há também a versão de vidro, mais discreta."
+			]
+			hide_details_until_startable: false
+			hide_text_until_complete: false
+			icon: "exposure:photograph_frame"
+			id: "7A21100000000008"
+			optional: true
+			rewards: [{
+				id: "7A21300000000008"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "square"
+			size: 1.0d
+			subtitle: "&dC — Opcional"
+			tasks: [{
+				consume_items: false
+				id: "7A21200000000008"
+				item: "exposure:photograph_frame"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "&dNa parede da sala"
+			x: 2.0d
+			y: 8.0d
+		}
+		{
+			description: [
+				"Uma fotografia, corante marrom e um pincel na bancada envelhecem a foto, com tom de sépia. A original não volta, então faça uma cópia antes: na bancada, a foto com papel e os corantes preto, ciano, magenta e amarelo sai em dobro."
+			]
+			hide_details_until_startable: false
+			hide_text_until_complete: false
+			icon: "exposure:aged_photograph"
+			id: "7A21100000000009"
+			optional: true
+			rewards: [{
+				id: "7A21300000000009"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "square"
+			size: 1.0d
+			subtitle: "&dC — Opcional"
+			tasks: [{
+				consume_items: false
+				id: "7A21200000000009"
+				item: "exposure:aged_photograph"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "&dFoto antiga"
+			x: 4.0d
+			y: 8.0d
+		}
+		{
+			description: [
+				"Olhando pelo visor, a tecla do modo selfie vira a câmera para você, em terceira pessoa. A tecla aparece no tooltip da câmera."
+			]
+			hide_details_until_startable: false
+			hide_text_until_complete: false
+			icon: "exposure:camera"
+			id: "7A2110000000000A"
+			optional: true
+			rewards: [{
+				id: "7A2130000000000A"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "square"
+			size: 1.0d
+			subtitle: "&dC — Opcional"
+			tasks: [{
+				advancement: "exposure:adventure/spotlight"
+				criterion: ""
+				id: "7A2120000000000A"
+				title: "Tire uma selfie"
+				type: "advancement"
+			}]
+			title: "&dSorria para você"
+			x: -1.0d
+			y: 10.0d
+		}
+		{
+			description: [
+				"Encaixe uma lâmpada de redstone como flash e fotografe num lugar bem escuro."
+			]
+			hide_details_until_startable: false
+			hide_text_until_complete: false
+			icon: "minecraft:redstone_lamp"
+			id: "7A2110000000000B"
+			optional: true
+			rewards: [{
+				id: "7A2130000000000B"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "square"
+			size: 1.0d
+			subtitle: "&dC — Opcional"
+			tasks: [{
+				advancement: "exposure:adventure/lights_up"
+				criterion: ""
+				id: "7A2120000000000B"
+				title: "Use o flash no escuro"
+				type: "advancement"
+			}]
+			title: "&dLuz no escuro"
+			x: 1.0d
+			y: 10.0d
+		}
+		{
+			description: [
+				"Com filme preto e branco, encaixe um painel de vidro vermelho, verde ou azul como filtro e fotografe."
+			]
+			hide_details_until_startable: false
+			hide_text_until_complete: false
+			icon: "minecraft:red_stained_glass_pane"
+			id: "7A2110000000000C"
+			optional: true
+			rewards: [{
+				id: "7A2130000000000C"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "square"
+			size: 1.0d
+			subtitle: "&dC — Opcional"
+			tasks: [{
+				advancement: "exposure:adventure/splitting_the_photon"
+				criterion: ""
+				id: "7A2120000000000C"
+				title: "Fotografe com filtro de cor em filme preto e branco"
+				type: "advancement"
+			}]
+			title: "&dSeparando a luz"
+			x: 3.0d
+			y: 10.0d
+		}
+		{
+			description: [
+				"Ponha vidro fumê em cima da Sala Clara para imprimir pelo processo cromático: cada canal de cor sai numa folha, e as três juntas viram uma fotografia."
+			]
+			hide_details_until_startable: false
+			hide_text_until_complete: false
+			icon: "minecraft:tinted_glass"
+			id: "7A2110000000000D"
+			optional: true
+			rewards: [{
+				id: "7A2130000000000D"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "square"
+			size: 1.0d
+			subtitle: "&dC — Opcional"
+			tasks: [{
+				advancement: "exposure:adventure/complex_composite_compound"
+				criterion: ""
+				id: "7A2120000000000D"
+				title: "Imprima uma foto pelo processo cromático"
+				type: "advancement"
+			}]
+			title: "&dCor em três camadas"
+			x: 5.0d
+			y: 10.0d
+		}
+		{
+			description: [
+				"Monte a câmera num tripé (Camera Stand), ligue o temporizador e entre na foto com um gato e um lobo domados."
+			]
+			hide_details_until_startable: false
+			hide_text_until_complete: false
+			icon: "exposure:camera_stand"
+			id: "7A2110000000000E"
+			optional: true
+			rewards: [{
+				id: "7A2130000000000E"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "square"
+			size: 1.0d
+			subtitle: "&dC — Opcional"
+			tasks: [{
+				advancement: "exposure:adventure/family_portrait"
+				criterion: ""
+				id: "7A2120000000000E"
+				title: "Fotografe a família inteira"
+				type: "advancement"
+			}]
+			title: "&dRetrato de família"
+			x: 0.0d
+			y: 12.0d
+		}
+		{
+			description: [
+				"Leve a câmera ao End e registre a paisagem mais estranha do jogo."
+			]
+			hide_details_until_startable: false
+			hide_text_until_complete: false
+			icon: "minecraft:end_stone"
+			id: "7A2110000000000F"
+			optional: true
+			rewards: [{
+				id: "7A2130000000000F"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "square"
+			size: 1.0d
+			subtitle: "&dC — Opcional"
+			tasks: [{
+				advancement: "exposure:adventure/void"
+				criterion: ""
+				id: "7A2120000000000F"
+				title: "Tire uma foto no End"
+				type: "advancement"
+			}]
+			title: "&dPostal do fim"
+			x: 2.0d
+			y: 12.0d
+		}
+		{
+			description: [
+				"Um retrato de cada animal selvagem do jogo. É uma coleção para a vida inteira."
+			]
+			hide_details_until_startable: false
+			hide_text_until_complete: false
+			icon: "minecraft:spyglass"
+			id: "7A21100000000010"
+			optional: true
+			rewards: [{
+				id: "7A21300000000010"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "square"
+			size: 1.0d
+			subtitle: "&dC — Opcional"
+			tasks: [{
+				advancement: "exposure:adventure/wildlife_archivist"
+				criterion: ""
+				id: "7A21200000000010"
+				title: "Fotografe todos os animais selvagens"
+				type: "advancement"
+			}]
+			title: "&dArquivo da vida selvagem"
+			x: 4.0d
+			y: 12.0d
+		}
+	]
+	title: "&3&lÁlbum do Vale"
+}

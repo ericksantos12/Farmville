@@ -62,7 +62,6 @@ def build():
         'Por fim, coloque uma forqueta em cima de cada armação do meio, uma de cada lado, de fora do barco e olhando para o casco. '
         'Tábuas e forquetas podem vir em qualquer ordem: quando o casco estiver completo e as duas forquetas no lugar, o barco aparece.',
         'Se aparecer "No Valid Hull Structure Found", confira a direção das setas e se todas as armações levaram as quatro tábuas.',
-        'O marco usa o avanço do próprio mod.',
         PAGINA,
         '&3&lControles padrão',
         '&eW&r / &eS&r: remar para a frente e para trás.',
@@ -112,7 +111,6 @@ def build():
         '10. Âncora: 1',
         '11. Cordame: 8 laços',
         'Na conta final: 34 toras descascadas, 116 tábuas, 24 lãs brancas, 16 cercas, 8 laços, uma âncora e quatro cunhos.',
-        'O marco usa o avanço do próprio mod.',
         PAGINA,
         '&3&lControles padrão',
         'Sente-se no lugar do leme, na popa: é ele que pilota.',
@@ -128,28 +126,23 @@ def build():
         ['adv:alekiships:cannon|Fabrique um canhão'], [
         'O sloop tem lugares próprios para canhões: clique num lugar vazio com o canhão (Cannon) e, se ele não encaixar, tente outro. '
         'A munição (Cannonball) sai de ferro, papel e pólvora. Ninguém precisa de guerra para gostar de um estrondo bonito.',
-        'Usa o avanço do próprio mod.',
     ])
     c.q('broadside', 'C', '&dSalva completa', 'alekiships:cannonball', 1, 4,
         ['adv:alekiships:full_broadside|Dispare uma salva completa'], [
         'Com três canhões do mesmo lado do sloop, dispare todos juntos.',
-        'Usa o avanço do próprio mod.',
     ], deps=['cannon'])
     c.q('wilson', 'C', '&dTripulante de madeira', 'minecraft:armor_stand', 2, 4,
         ['adv:alekiships:armor_stand_on_boat|Leve um suporte de armadura a bordo'], [
         'Todo marinheiro solitário merece companhia. Coloque um suporte de armadura num dos lugares do barco.',
-        'Usa o avanço do próprio mod.',
     ])
     c.q('barrel', 'C', '&dPerdido no mar', 'minecraft:barrel', 0, 5,
         ['adv:alekiships:ride_barrel|Viaje dentro de um barril'], [
         'Os lugares do barco aceitam blocos: clique num assento vazio com um baú, barril, fornalha ou bancada e ele vira um '
         'compartimento. Agora experimente viajar dentro de um barril.',
-        'Usa o avanço do próprio mod.',
     ])
     c.q('pearl', 'C', '&dPérola Negra', 'minecraft:black_dye', 1, 5,
         ['adv:alekiships:dye_ship_black|Batize um navio preto de The Black Pearl'], [
         'Tinja o barco de preto e batize-o com uma etiqueta de nome: "The Black Pearl". O resto da lenda é com você.',
-        'Usa o avanço do próprio mod.',
     ])
 
     c.image(ROWBOAT_IMG, 4.3, 0.0, 1.6, 2.0, ['Planta do barco a remo', 'A seta aponta para onde olhar ao colocar cada andaime'])

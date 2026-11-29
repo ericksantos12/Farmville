@@ -5,6 +5,83 @@
 	group: "6F00000000000001"
 	icon: "create:packager"
 	id: "7A08000000000001"
+	images: [
+		{
+			alpha: 255
+			click: ""
+			color: 16777215
+			corner: false
+			dev: false
+			height: 1.8d
+			hover: ["&b&lLogística em Movimento", "Esteiras, caixas e pedidos"]
+			image: "lilyvale:textures/quests/engenhos/titulo_logistica.png"
+			order: 0
+			rotation: 0.0d
+			width: 6.78d
+			x: 2.0d
+			y: -2.7d
+		}
+		{
+			alpha: 255
+			click: ""
+			color: 16777215
+			corner: false
+			dev: false
+			height: 0.55d
+			hover: ["Esteiras e contraptions com inventário"]
+			image: "lilyvale:textures/quests/engenhos/placa_esteiras.png"
+			order: 1
+			rotation: 0.0d
+			width: 1.68d
+			x: 0.3d
+			y: -1.1d
+		}
+		{
+			alpha: 255
+			click: ""
+			color: 16777215
+			corner: false
+			dev: false
+			height: 0.55d
+			hover: ["Embalar, enviar e pedir sem sair da fábrica"]
+			image: "lilyvale:textures/quests/engenhos/placa_pacotes.png"
+			order: 2
+			rotation: 0.0d
+			width: 1.63d
+			x: 0.3d
+			y: 1.6d
+		}
+		{
+			alpha: 255
+			click: ""
+			color: 16777215
+			corner: false
+			dev: false
+			height: 0.55d
+			hover: ["Display links e placas de informação"]
+			image: "lilyvale:textures/quests/engenhos/placa_paineis.png"
+			order: 3
+			rotation: 0.0d
+			width: 1.48d
+			x: 0.2d
+			y: 6.2d
+		}
+		{
+			alpha: 255
+			click: ""
+			color: 16777215
+			corner: false
+			dev: false
+			height: 2.0d
+			hover: ["Pacotes a caminho"]
+			image: "lilyvale:textures/quests/engenhos/esteira.png"
+			order: 4
+			rotation: 0.0d
+			width: 5.65d
+			x: 6.7d
+			y: 3.6d
+		}
+	]
 	order_index: 1
 	quest_links: [ ]
 	quests: [
@@ -143,7 +220,7 @@
 			]
 			title: "&6Papelão que viaja"
 			x: 0.0d
-			y: 2.0d
+			y: 2.6d
 		}
 		{
 			dependencies: ["6C11000000000020"]
@@ -182,7 +259,7 @@
 			]
 			title: "&6Entrega suspensa"
 			x: 2.0d
-			y: 2.0d
+			y: 2.6d
 		}
 		{
 			dependencies: ["6C11000000000020"]
@@ -221,7 +298,7 @@
 			]
 			title: "&6Pedidos da fábrica"
 			x: 0.0d
-			y: 4.0d
+			y: 4.6d
 		}
 		{
 			dependencies: [
@@ -265,7 +342,7 @@
 			]
 			title: "&6&lEstoque automático"
 			x: 2.0d
-			y: 4.0d
+			y: 4.6d
 		}
 		{
 			dependencies: ["6C11000000000012"]
@@ -305,13 +382,13 @@
 			]
 			title: "&cSinais e informação"
 			x: 0.0d
-			y: 6.0d
+			y: 7.2d
 		}
 		{
 			dependencies: ["6C1100000000001A"]
 			description: [
 				"Com o Create Contraption Terminals, o terminal do Tom's enxerga cofres do Create e continua funcionando depois que a estrutura vira uma contraption: trem, elevador ou perfuratriz com depósito pesquisável."
-				"Encoste o terminal no cofre antes de montar. A tarefa pede apenas ter um terminal e um cofre de itens; a montagem não é detectada. O Ponder do terminal mostra o encaixe."
+				"Encoste o terminal no cofre antes de montar. O Ponder do terminal mostra o encaixe."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -326,20 +403,20 @@
 			size: 1.0d
 			subtitle: "&bA — Aprendizado"
 			tasks: [
-				{
-					consume_items: false
-					id: "7A08200000000001"
-					item: "toms_storage:ts.storage_terminal"
-					match_nbt: false
-					type: "item"
-				}
-				{
-					consume_items: false
-					id: "7A08200000000002"
-					item: "create:item_vault"
-					match_nbt: false
-					type: "item"
-				}
+			{
+				consume_items: false
+				id: "7A08200000000001"
+				item: "toms_storage:ts.storage_terminal"
+				match_nbt: false
+				type: "item"
+			}
+			{
+				consume_items: false
+				id: "7A08200000000002"
+				item: "create:item_vault"
+				match_nbt: false
+				type: "item"
+			}
 			]
 			title: "&bTerminal a bordo"
 			x: 4.0d

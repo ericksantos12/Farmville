@@ -11,7 +11,7 @@
 		{
 			description: [
 				"Quatro paredes, um teto e uma cama. Tudo o que vem depois é capricho, e capricho é o assunto deste capítulo."
-				"O marco detecta uma noite dormida. Os cômodos abaixo são independentes: monte só os que quiser."
+				"Os cômodos abaixo são independentes: monte só os que quiser."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -39,17 +39,10 @@
 		{
 			description: [
 				"O martelo do Another Furniture muda o formato dos móveis: encostos, braços de sofá, pernas de mesa. Clique no móvel colocado para alternar."
-				"A tarefa registra posse, sem consumir: troca e presente também valem."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
-			icon: {
-				Count: 1
-				id: "another_furniture:furniture_hammer"
-				tag: {
-					Damage: 0
-				}
-			}
+			icon: "another_furniture:furniture_hammer"
 			id: "7A15100000000002"
 			rewards: [{
 				id: "7A15300000000002"
@@ -62,13 +55,7 @@
 			tasks: [{
 				consume_items: false
 				id: "7A15200000000002"
-				item: {
-					Count: 1
-					id: "another_furniture:furniture_hammer"
-					tag: {
-						Damage: 0
-					}
-				}
+				item: "another_furniture:furniture_hammer"
 				match_nbt: false
 				type: "item"
 			}]
@@ -79,7 +66,7 @@
 		{
 			description: [
 				"Com o Display Delight a comida aparece servida. Coloque o prato na mesa e clique com a refeição na mão; sobremesas vão no prato pequeno."
-				"Funciona com muitas receitas do Caderno de Receitas. A tarefa registra posse, sem consumir: troca e presente também valem."
+				"Funciona com muitas receitas do Caderno de Receitas."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -94,20 +81,20 @@
 			size: 1.0d
 			subtitle: "&bA — Aprendizado"
 			tasks: [
-				{
-					consume_items: false
-					id: "7A15200000000003"
-					item: "displaydelight:food_plate"
-					match_nbt: false
-					type: "item"
-				}
-				{
-					consume_items: false
-					id: "7A15200000000004"
-					item: "displaydelight:small_food_plate"
-					match_nbt: false
-					type: "item"
-				}
+			{
+				consume_items: false
+				id: "7A15200000000003"
+				item: "displaydelight:food_plate"
+				match_nbt: false
+				type: "item"
+			}
+			{
+				consume_items: false
+				id: "7A15200000000004"
+				item: "displaydelight:small_food_plate"
+				match_nbt: false
+				type: "item"
+			}
 			]
 			title: "&ePrato na mesa"
 			x: 2.0d
@@ -116,7 +103,7 @@
 		{
 			description: [
 				"Prateleiras para os potes, gaveteiro para os talheres e um vaso de cerâmica no canto. A cozinha é onde a casa conversa."
-				"As peças são um ponto de partida e contam por posse, em qualquer cor ou madeira. O cômodo de verdade é o que você constrói; o livro não mede beleza."
+				"As peças são um ponto de partida, em qualquer cor ou madeira. O cômodo de verdade é o que você constrói."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -132,39 +119,39 @@
 			size: 1.0d
 			subtitle: "&dC — Opcional"
 			tasks: [
-				{
-					consume_items: false
-					id: "7A15200000000005"
-					item: {
-						Count: 1
-						id: "itemfilters:tag"
-						tag: {
-							value: "another_furniture:shelves"
-						}
+			{
+				consume_items: false
+				id: "7A15200000000005"
+				item: {
+					Count: 1
+					id: "itemfilters:tag"
+					tag: {
+						value: "another_furniture:shelves"
 					}
-					title: "Uma prateleira de qualquer madeira"
-					type: "item"
 				}
-				{
-					consume_items: false
-					id: "7A15200000000006"
-					item: {
-						Count: 1
-						id: "itemfilters:tag"
-						tag: {
-							value: "another_furniture:drawers"
-						}
+				title: "Uma prateleira de qualquer madeira"
+				type: "item"
+			}
+			{
+				consume_items: false
+				id: "7A15200000000006"
+				item: {
+					Count: 1
+					id: "itemfilters:tag"
+					tag: {
+						value: "another_furniture:drawers"
 					}
-					title: "Um gaveteiro de qualquer madeira"
-					type: "item"
 				}
-				{
-					consume_items: false
-					id: "7A15200000000007"
-					item: "dustydecorations:ceramic_pot"
-					match_nbt: false
-					type: "item"
-				}
+				title: "Um gaveteiro de qualquer madeira"
+				type: "item"
+			}
+			{
+				consume_items: false
+				id: "7A15200000000007"
+				item: "dustydecorations:ceramic_pot"
+				match_nbt: false
+				type: "item"
+			}
 			]
 			title: "&dCozinha"
 			x: 0.0d
@@ -173,7 +160,7 @@
 		{
 			description: [
 				"Sofá, mesa de centro e um abajur aceso. Lugar de visita, de livro e de não fazer nada."
-				"As peças são um ponto de partida e contam por posse, em qualquer cor ou madeira. O cômodo de verdade é o que você constrói; o livro não mede beleza."
+				"As peças são um ponto de partida, em qualquer cor ou madeira. O cômodo de verdade é o que você constrói."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -189,45 +176,45 @@
 			size: 1.0d
 			subtitle: "&dC — Opcional"
 			tasks: [
-				{
-					consume_items: false
-					id: "7A15200000000008"
-					item: {
-						Count: 1
-						id: "itemfilters:tag"
-						tag: {
-							value: "another_furniture:sofas"
-						}
+			{
+				consume_items: false
+				id: "7A15200000000008"
+				item: {
+					Count: 1
+					id: "itemfilters:tag"
+					tag: {
+						value: "another_furniture:sofas"
 					}
-					title: "Um sofá de qualquer cor"
-					type: "item"
 				}
-				{
-					consume_items: false
-					id: "7A15200000000009"
-					item: {
-						Count: 1
-						id: "itemfilters:tag"
-						tag: {
-							value: "another_furniture:tables"
-						}
+				title: "Um sofá de qualquer cor"
+				type: "item"
+			}
+			{
+				consume_items: false
+				id: "7A15200000000009"
+				item: {
+					Count: 1
+					id: "itemfilters:tag"
+					tag: {
+						value: "another_furniture:tables"
 					}
-					title: "Uma mesa de qualquer madeira"
-					type: "item"
 				}
-				{
-					consume_items: false
-					id: "7A1520000000000A"
-					item: {
-						Count: 1
-						id: "itemfilters:tag"
-						tag: {
-							value: "another_furniture:lamps"
-						}
+				title: "Uma mesa de qualquer madeira"
+				type: "item"
+			}
+			{
+				consume_items: false
+				id: "7A1520000000000A"
+				item: {
+					Count: 1
+					id: "itemfilters:tag"
+					tag: {
+						value: "another_furniture:lamps"
 					}
-					title: "Um abajur de qualquer cor"
-					type: "item"
 				}
+				title: "Um abajur de qualquer cor"
+				type: "item"
+			}
 			]
 			title: "&dSala de estar"
 			x: 4.0d
@@ -236,7 +223,7 @@
 		{
 			description: [
 				"Cortina para a manhã chegar devagar, uma luminária antiga e a pilha de livros que você jura que vai ler."
-				"As peças são um ponto de partida e contam por posse, em qualquer cor ou madeira. O cômodo de verdade é o que você constrói; o livro não mede beleza."
+				"As peças são um ponto de partida, em qualquer cor ou madeira. O cômodo de verdade é o que você constrói."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -252,33 +239,33 @@
 			size: 1.0d
 			subtitle: "&dC — Opcional"
 			tasks: [
-				{
-					consume_items: false
-					id: "7A1520000000000B"
-					item: {
-						Count: 1
-						id: "itemfilters:tag"
-						tag: {
-							value: "another_furniture:curtains"
-						}
+			{
+				consume_items: false
+				id: "7A1520000000000B"
+				item: {
+					Count: 1
+					id: "itemfilters:tag"
+					tag: {
+						value: "another_furniture:curtains"
 					}
-					title: "Uma cortina de qualquer cor"
-					type: "item"
 				}
-				{
-					consume_items: false
-					id: "7A1520000000000C"
-					item: "cluttered:antique_standing_lamp"
-					match_nbt: false
-					type: "item"
-				}
-				{
-					consume_items: false
-					id: "7A1520000000000D"
-					item: "dustydecorations:bookstack"
-					match_nbt: false
-					type: "item"
-				}
+				title: "Uma cortina de qualquer cor"
+				type: "item"
+			}
+			{
+				consume_items: false
+				id: "7A1520000000000C"
+				item: "cluttered:antique_standing_lamp"
+				match_nbt: false
+				type: "item"
+			}
+			{
+				consume_items: false
+				id: "7A1520000000000D"
+				item: "dustydecorations:bookstack"
+				match_nbt: false
+				type: "item"
+			}
 			]
 			title: "&dQuarto"
 			x: 8.0d
@@ -287,7 +274,7 @@
 		{
 			description: [
 				"Floreira na janela, banco na sombra e um sino de vento de bambu. Os sinos do Chimes tocam com a brisa e mais forte na chuva."
-				"As peças são um ponto de partida e contam por posse, em qualquer cor ou madeira. O cômodo de verdade é o que você constrói; o livro não mede beleza."
+				"As peças são um ponto de partida, em qualquer cor ou madeira. O cômodo de verdade é o que você constrói."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -303,39 +290,39 @@
 			size: 1.0d
 			subtitle: "&dC — Opcional"
 			tasks: [
-				{
-					consume_items: false
-					id: "7A1520000000000E"
-					item: {
-						Count: 1
-						id: "itemfilters:tag"
-						tag: {
-							value: "another_furniture:flower_boxes"
-						}
+			{
+				consume_items: false
+				id: "7A1520000000000E"
+				item: {
+					Count: 1
+					id: "itemfilters:tag"
+					tag: {
+						value: "another_furniture:flower_boxes"
 					}
-					title: "Uma floreira de qualquer madeira"
-					type: "item"
 				}
-				{
-					consume_items: false
-					id: "7A1520000000000F"
-					item: {
-						Count: 1
-						id: "itemfilters:tag"
-						tag: {
-							value: "another_furniture:benches"
-						}
+				title: "Uma floreira de qualquer madeira"
+				type: "item"
+			}
+			{
+				consume_items: false
+				id: "7A1520000000000F"
+				item: {
+					Count: 1
+					id: "itemfilters:tag"
+					tag: {
+						value: "another_furniture:benches"
 					}
-					title: "Um banco de qualquer madeira"
-					type: "item"
 				}
-				{
-					consume_items: false
-					id: "7A15200000000010"
-					item: "chimes:bamboo_chimes"
-					match_nbt: false
-					type: "item"
-				}
+				title: "Um banco de qualquer madeira"
+				type: "item"
+			}
+			{
+				consume_items: false
+				id: "7A15200000000010"
+				item: "chimes:bamboo_chimes"
+				match_nbt: false
+				type: "item"
+			}
 			]
 			title: "&dJardim e varanda"
 			x: 12.0d
@@ -344,7 +331,7 @@
 		{
 			description: [
 				"Cadeiras, banquetas altas e um quadro de avisos: café, taverna, praça ou salão comunitário. Casa cheia é casa viva."
-				"As peças são um ponto de partida e contam por posse, em qualquer cor ou madeira. O cômodo de verdade é o que você constrói; o livro não mede beleza."
+				"As peças são um ponto de partida, em qualquer cor ou madeira. O cômodo de verdade é o que você constrói."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -360,39 +347,39 @@
 			size: 1.0d
 			subtitle: "&dC — Opcional"
 			tasks: [
-				{
-					consume_items: false
-					id: "7A15200000000011"
-					item: {
-						Count: 1
-						id: "itemfilters:tag"
-						tag: {
-							value: "another_furniture:chairs"
-						}
+			{
+				consume_items: false
+				id: "7A15200000000011"
+				item: {
+					Count: 1
+					id: "itemfilters:tag"
+					tag: {
+						value: "another_furniture:chairs"
 					}
-					title: "Uma cadeira de qualquer madeira"
-					type: "item"
 				}
-				{
-					consume_items: false
-					id: "7A15200000000012"
-					item: {
-						Count: 1
-						id: "itemfilters:tag"
-						tag: {
-							value: "another_furniture:tall_stools"
-						}
+				title: "Uma cadeira de qualquer madeira"
+				type: "item"
+			}
+			{
+				consume_items: false
+				id: "7A15200000000012"
+				item: {
+					Count: 1
+					id: "itemfilters:tag"
+					tag: {
+						value: "another_furniture:tall_stools"
 					}
-					title: "Uma banqueta alta de qualquer cor"
-					type: "item"
 				}
-				{
-					consume_items: false
-					id: "7A15200000000013"
-					item: "cluttered:bulletin_board"
-					match_nbt: false
-					type: "item"
-				}
+				title: "Uma banqueta alta de qualquer cor"
+				type: "item"
+			}
+			{
+				consume_items: false
+				id: "7A15200000000013"
+				item: "cluttered:bulletin_board"
+				match_nbt: false
+				type: "item"
+			}
 			]
 			title: "&dPonto de encontro"
 			x: 16.0d
@@ -402,7 +389,6 @@
 			dependencies: ["7A15100000000007"]
 			description: [
 				"Venezianas abrem e fecham com um clique e mudam a cara de qualquer fachada."
-				"A tarefa registra posse, sem consumir: troca e presente também valem."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -437,7 +423,6 @@
 		{
 			description: [
 				"Cada material tem sua voz: ferro, cobre, ametista e os sininhos de vidro. Juntos, fazem a trilha sonora do jardim."
-				"A tarefa registra posse, sem consumir: troca e presente também valem."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -453,34 +438,34 @@
 			size: 1.0d
 			subtitle: "&dC — Opcional"
 			tasks: [
-				{
-					consume_items: false
-					id: "7A15200000000015"
-					item: "chimes:iron_chimes"
-					match_nbt: false
-					type: "item"
-				}
-				{
-					consume_items: false
-					id: "7A15200000000016"
-					item: "chimes:copper_chimes"
-					match_nbt: false
-					type: "item"
-				}
-				{
-					consume_items: false
-					id: "7A15200000000017"
-					item: "chimes:amethyst_chimes"
-					match_nbt: false
-					type: "item"
-				}
-				{
-					consume_items: false
-					id: "7A15200000000018"
-					item: "chimes:glass_bells"
-					match_nbt: false
-					type: "item"
-				}
+			{
+				consume_items: false
+				id: "7A15200000000015"
+				item: "chimes:iron_chimes"
+				match_nbt: false
+				type: "item"
+			}
+			{
+				consume_items: false
+				id: "7A15200000000016"
+				item: "chimes:copper_chimes"
+				match_nbt: false
+				type: "item"
+			}
+			{
+				consume_items: false
+				id: "7A15200000000017"
+				item: "chimes:amethyst_chimes"
+				match_nbt: false
+				type: "item"
+			}
+			{
+				consume_items: false
+				id: "7A15200000000018"
+				item: "chimes:glass_bells"
+				match_nbt: false
+				type: "item"
+			}
 			]
 			title: "&dCoro de vento"
 			x: 14.0d

@@ -40,7 +40,6 @@
 			dependencies: ["7A1B100000000001"]
 			description: [
 				"Com o Harvest with Ease, clique com o botão direito em uma planta madura: ela é colhida e replantada na hora. Com uma enxada na mão, a colheita alcança uma área maior."
-				"A tarefa só confere a colheita no inventário. Nada de pisotear a horta."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -55,30 +54,30 @@
 			size: 1.0d
 			subtitle: "&bA — Aprendizado"
 			tasks: [
-				{
-					consume_items: false
-					count: 16L
-					id: "7A1B200000000002"
-					item: "minecraft:wheat"
-					match_nbt: false
-					type: "item"
-				}
-				{
-					consume_items: false
-					count: 8L
-					id: "7A1B200000000003"
-					item: "minecraft:carrot"
-					match_nbt: false
-					type: "item"
-				}
-				{
-					consume_items: false
-					count: 8L
-					id: "7A1B200000000004"
-					item: "minecraft:potato"
-					match_nbt: false
-					type: "item"
-				}
+			{
+				consume_items: false
+				count: 16L
+				id: "7A1B200000000002"
+				item: "minecraft:wheat"
+				match_nbt: false
+				type: "item"
+			}
+			{
+				consume_items: false
+				count: 8L
+				id: "7A1B200000000003"
+				item: "minecraft:carrot"
+				match_nbt: false
+				type: "item"
+			}
+			{
+				consume_items: false
+				count: 8L
+				id: "7A1B200000000004"
+				item: "minecraft:potato"
+				match_nbt: false
+				type: "item"
+			}
 			]
 			title: "&aColher sem replantar"
 			x: 2.0d
@@ -87,7 +86,6 @@
 		{
 			description: [
 				"O arroz cresce em água rasa, com um bloco de terra embaixo. Um canal de um bloco de profundidade já serve."
-				"A tarefa detecta o plantio."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -115,7 +113,6 @@
 		{
 			description: [
 				"Tomateiros sobem por cordas penduradas acima da planta. A horta fica mais alta, mais organizada e mais bonita."
-				"A tarefa detecta a colheita do tomate amarrado."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -143,7 +140,6 @@
 		{
 			description: [
 				"Quebre capim, trigo ou arroz maduro com uma faca para recolher palha. Ela vira fardos, cordas, lona e cama para os animais."
-				"A tarefa detecta a primeira palha."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -172,7 +168,6 @@
 			dependencies: ["7A1B100000000003"]
 			description: [
 				"Repolho, tomate, cebola e arroz na despensa: a base de metade do Caderno de Receitas."
-				"O marco confere os quatro no inventário, sem consumir. Plantar continua sendo a parte divertida."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -187,34 +182,34 @@
 			size: 1.25d
 			subtitle: "&6M — Marco"
 			tasks: [
-				{
-					consume_items: false
-					id: "7A1B200000000008"
-					item: "farmersdelight:cabbage"
-					match_nbt: false
-					type: "item"
-				}
-				{
-					consume_items: false
-					id: "7A1B200000000009"
-					item: "farmersdelight:tomato"
-					match_nbt: false
-					type: "item"
-				}
-				{
-					consume_items: false
-					id: "7A1B20000000000A"
-					item: "farmersdelight:onion"
-					match_nbt: false
-					type: "item"
-				}
-				{
-					consume_items: false
-					id: "7A1B20000000000B"
-					item: "farmersdelight:rice"
-					match_nbt: false
-					type: "item"
-				}
+			{
+				consume_items: false
+				id: "7A1B200000000008"
+				item: "farmersdelight:cabbage"
+				match_nbt: false
+				type: "item"
+			}
+			{
+				consume_items: false
+				id: "7A1B200000000009"
+				item: "farmersdelight:tomato"
+				match_nbt: false
+				type: "item"
+			}
+			{
+				consume_items: false
+				id: "7A1B20000000000A"
+				item: "farmersdelight:onion"
+				match_nbt: false
+				type: "item"
+			}
+			{
+				consume_items: false
+				id: "7A1B20000000000B"
+				item: "farmersdelight:rice"
+				match_nbt: false
+				type: "item"
+			}
 			]
 			title: "&6&lHorta completa"
 			x: 4.0d
@@ -223,7 +218,6 @@
 		{
 			description: [
 				"Cogumelos plantados em solo rico viram colônias, que podem ser colhidas várias vezes com uma faca."
-				"A tarefa registra posse, sem consumir: troca e presente também valem."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -252,7 +246,6 @@
 		{
 			description: [
 				"Trigo, cenoura, batata, beterraba, abóbora, melancia, cacau, repolho, tomate, cebola, arroz e mais. Um desafio de quem gosta de horta variada."
-				"Usa o avanço do próprio Farmer's Delight."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -282,7 +275,6 @@
 			dependencies: ["7A1B100000000006"]
 			description: [
 				"Caixotes guardam nove unidades da colheita em um bloco e enfeitam qualquer celeiro."
-				"A tarefa registra posse, sem consumir: troca e presente também valem."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -298,27 +290,27 @@
 			size: 1.0d
 			subtitle: "&dC — Opcional"
 			tasks: [
-				{
-					consume_items: false
-					id: "7A1B20000000000E"
-					item: "farmersdelight:cabbage_crate"
-					match_nbt: false
-					type: "item"
-				}
-				{
-					consume_items: false
-					id: "7A1B20000000000F"
-					item: "farmersdelight:tomato_crate"
-					match_nbt: false
-					type: "item"
-				}
-				{
-					consume_items: false
-					id: "7A1B200000000010"
-					item: "farmersdelight:onion_crate"
-					match_nbt: false
-					type: "item"
-				}
+			{
+				consume_items: false
+				id: "7A1B20000000000E"
+				item: "farmersdelight:cabbage_crate"
+				match_nbt: false
+				type: "item"
+			}
+			{
+				consume_items: false
+				id: "7A1B20000000000F"
+				item: "farmersdelight:tomato_crate"
+				match_nbt: false
+				type: "item"
+			}
+			{
+				consume_items: false
+				id: "7A1B200000000010"
+				item: "farmersdelight:onion_crate"
+				match_nbt: false
+				type: "item"
+			}
 			]
 			title: "&dCaixotes no celeiro"
 			x: 4.0d
@@ -328,7 +320,6 @@
 			dependencies: ["7A1B100000000005"]
 			description: [
 				"Fardos de palha decoram o celeiro, amortecem quedas e, de quebra, guardam a palha que sobrou."
-				"A tarefa registra posse, sem consumir: troca e presente também valem."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -358,7 +349,7 @@
 		{
 			description: [
 				"O Chopper's Delight faz tábuas de corte em todas as madeiras do pack. Funcionam como a tábua do Farmer's Delight, só que combinando com a cozinha."
-				"A de carvalho é só um exemplo; qualquer madeira tem receita no EMI. A tarefa registra posse, sem consumir: troca e presente também valem."
+				"A de carvalho é só um exemplo; qualquer madeira tem receita no EMI."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -387,7 +378,7 @@
 		{
 			description: [
 				"Com o Hands-On Delight, a panela, a tábua de corte, a frigideira e a grelha mostram os ingredientes e o preparo no próprio bloco: dá para ver o que está cozinhando e quanto falta."
-				"Na tábua, alguns ingredientes precisam ser montados em ordem: o primeiro vai embaixo. Olhe para a estação para ver as dicas. A tarefa registra posse, sem consumir: troca e presente também valem."
+				"Na tábua, alguns ingredientes precisam ser montados em ordem: o primeiro vai embaixo. Olhe para a estação para ver as dicas."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -415,17 +406,10 @@
 		{
 			description: [
 				"O Vanilla Delight acrescenta uma faca de cobre, para quem quer trocar a de pederneira cedo, e dezenas de receitas com ingredientes que você já tem: maçã, abóbora, mel, frutas vermelhas."
-				"A tarefa registra posse, sem consumir: troca e presente também valem."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
-			icon: {
-				Count: 1
-				id: "vanilladelight:copper_knife"
-				tag: {
-					Damage: 0
-				}
-			}
+			icon: "vanilladelight:copper_knife"
 			id: "7A1B10000000000D"
 			rewards: [{
 				id: "7A1B30000000000D"
@@ -438,13 +422,7 @@
 			tasks: [{
 				consume_items: false
 				id: "7A1B200000000014"
-				item: {
-					Count: 1
-					id: "vanilladelight:copper_knife"
-					tag: {
-						Damage: 0
-					}
-				}
+				item: "vanilladelight:copper_knife"
 				match_nbt: false
 				type: "item"
 			}]
@@ -456,7 +434,6 @@
 			dependencies: ["7A1B10000000000C"]
 			description: [
 				"Fogão e armário modulares aceitam padrões de azulejo, e há fogões e armários em pedra, arenito, deepslate e outros acabamentos."
-				"A tarefa pede o fogão e o armário modulares; o projeto da cozinha é seu."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -472,20 +449,20 @@
 			size: 1.0d
 			subtitle: "&dC — Opcional"
 			tasks: [
-				{
-					consume_items: false
-					id: "7A1B200000000015"
-					item: "vanilladelight:modular_stove"
-					match_nbt: false
-					type: "item"
-				}
-				{
-					consume_items: false
-					id: "7A1B200000000016"
-					item: "vanilladelight:modular_cabinet"
-					match_nbt: false
-					type: "item"
-				}
+			{
+				consume_items: false
+				id: "7A1B200000000015"
+				item: "vanilladelight:modular_stove"
+				match_nbt: false
+				type: "item"
+			}
+			{
+				consume_items: false
+				id: "7A1B200000000016"
+				item: "vanilladelight:modular_cabinet"
+				match_nbt: false
+				type: "item"
+			}
 			]
 			title: "&dCozinha planejada"
 			x: 14.0d
@@ -495,7 +472,6 @@
 			dependencies: ["7A1B10000000000D"]
 			description: [
 				"Um fogão de tijolos de pedra para a cozinha rústica. Funciona como o fogão do Farmer's Delight."
-				"A tarefa registra posse, sem consumir: troca e presente também valem."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -522,7 +498,9 @@
 			y: 2.0d
 		}
 		{
-			description: ["Uma receita do Vanilla Delight, feita com ingredientes do Minecraft de sempre. Registrar exige apenas ter o item uma vez; nada é consumido. A receita e a estação de preparo estão no EMI."]
+			description: [
+				"Uma receita do Vanilla Delight, feita com ingredientes do Minecraft de sempre. A receita e a estação de preparo estão no EMI."
+			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
 			icon: "vanilladelight:apple_salad"
@@ -547,7 +525,9 @@
 			y: 8.0d
 		}
 		{
-			description: ["Uma receita do Vanilla Delight, feita com ingredientes do Minecraft de sempre. Registrar exige apenas ter o item uma vez; nada é consumido. A receita e a estação de preparo estão no EMI."]
+			description: [
+				"Uma receita do Vanilla Delight, feita com ingredientes do Minecraft de sempre. A receita e a estação de preparo estão no EMI."
+			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
 			icon: "vanilladelight:berries_salad"
@@ -572,7 +552,9 @@
 			y: 8.0d
 		}
 		{
-			description: ["Uma receita do Vanilla Delight, feita com ingredientes do Minecraft de sempre. Registrar exige apenas ter o item uma vez; nada é consumido. A receita e a estação de preparo estão no EMI."]
+			description: [
+				"Uma receita do Vanilla Delight, feita com ingredientes do Minecraft de sempre. A receita e a estação de preparo estão no EMI."
+			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
 			icon: "vanilladelight:carrot_salad"
@@ -597,7 +579,9 @@
 			y: 8.0d
 		}
 		{
-			description: ["Uma receita do Vanilla Delight, feita com ingredientes do Minecraft de sempre. Registrar exige apenas ter o item uma vez; nada é consumido. A receita e a estação de preparo estão no EMI."]
+			description: [
+				"Uma receita do Vanilla Delight, feita com ingredientes do Minecraft de sempre. A receita e a estação de preparo estão no EMI."
+			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
 			icon: "vanilladelight:cod_stew"
@@ -622,7 +606,9 @@
 			y: 8.0d
 		}
 		{
-			description: ["Uma receita do Vanilla Delight, feita com ingredientes do Minecraft de sempre. Registrar exige apenas ter o item uma vez; nada é consumido. A receita e a estação de preparo estão no EMI."]
+			description: [
+				"Uma receita do Vanilla Delight, feita com ingredientes do Minecraft de sempre. A receita e a estação de preparo estão no EMI."
+			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
 			icon: "vanilladelight:pufferfish_stew"
@@ -647,7 +633,9 @@
 			y: 8.0d
 		}
 		{
-			description: ["Uma receita do Vanilla Delight, feita com ingredientes do Minecraft de sempre. Registrar exige apenas ter o item uma vez; nada é consumido. A receita e a estação de preparo estão no EMI."]
+			description: [
+				"Uma receita do Vanilla Delight, feita com ingredientes do Minecraft de sempre. A receita e a estação de preparo estão no EMI."
+			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
 			icon: "vanilladelight:sweet_fish_soup"
@@ -672,7 +660,9 @@
 			y: 8.0d
 		}
 		{
-			description: ["Uma receita do Vanilla Delight, feita com ingredientes do Minecraft de sempre. Registrar exige apenas ter o item uma vez; nada é consumido. A receita e a estação de preparo estão no EMI."]
+			description: [
+				"Uma receita do Vanilla Delight, feita com ingredientes do Minecraft de sempre. A receita e a estação de preparo estão no EMI."
+			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
 			icon: "vanilladelight:glow_tropical_fish_stew"
@@ -697,7 +687,9 @@
 			y: 10.0d
 		}
 		{
-			description: ["Uma receita do Vanilla Delight, feita com ingredientes do Minecraft de sempre. Registrar exige apenas ter o item uma vez; nada é consumido. A receita e a estação de preparo estão no EMI."]
+			description: [
+				"Uma receita do Vanilla Delight, feita com ingredientes do Minecraft de sempre. A receita e a estação de preparo estão no EMI."
+			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
 			icon: "vanilladelight:caramelized_chicken"
@@ -722,7 +714,9 @@
 			y: 10.0d
 		}
 		{
-			description: ["Uma receita do Vanilla Delight, feita com ingredientes do Minecraft de sempre. Registrar exige apenas ter o item uma vez; nada é consumido. A receita e a estação de preparo estão no EMI."]
+			description: [
+				"Uma receita do Vanilla Delight, feita com ingredientes do Minecraft de sempre. A receita e a estação de preparo estão no EMI."
+			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
 			icon: "vanilladelight:grilled_beetroot"
@@ -747,7 +741,9 @@
 			y: 10.0d
 		}
 		{
-			description: ["Uma receita do Vanilla Delight, feita com ingredientes do Minecraft de sempre. Registrar exige apenas ter o item uma vez; nada é consumido. A receita e a estação de preparo estão no EMI."]
+			description: [
+				"Uma receita do Vanilla Delight, feita com ingredientes do Minecraft de sempre. A receita e a estação de preparo estão no EMI."
+			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
 			icon: "vanilladelight:honey_pudding"
@@ -772,7 +768,9 @@
 			y: 10.0d
 		}
 		{
-			description: ["Uma receita do Vanilla Delight, feita com ingredientes do Minecraft de sempre. Registrar exige apenas ter o item uma vez; nada é consumido. A receita e a estação de preparo estão no EMI."]
+			description: [
+				"Uma receita do Vanilla Delight, feita com ingredientes do Minecraft de sempre. A receita e a estação de preparo estão no EMI."
+			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
 			icon: "vanilladelight:sweet_berry_custard"
@@ -797,7 +795,9 @@
 			y: 10.0d
 		}
 		{
-			description: ["Uma receita do Vanilla Delight, feita com ingredientes do Minecraft de sempre. Registrar exige apenas ter o item uma vez; nada é consumido. A receita e a estação de preparo estão no EMI."]
+			description: [
+				"Uma receita do Vanilla Delight, feita com ingredientes do Minecraft de sempre. A receita e a estação de preparo estão no EMI."
+			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
 			icon: "vanilladelight:caramel_candy"
@@ -822,7 +822,9 @@
 			y: 10.0d
 		}
 		{
-			description: ["Uma receita do Vanilla Delight, feita com ingredientes do Minecraft de sempre. Registrar exige apenas ter o item uma vez; nada é consumido. A receita e a estação de preparo estão no EMI."]
+			description: [
+				"Uma receita do Vanilla Delight, feita com ingredientes do Minecraft de sempre. A receita e a estação de preparo estão no EMI."
+			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
 			icon: "vanilladelight:honey_candy"
@@ -847,7 +849,9 @@
 			y: 12.0d
 		}
 		{
-			description: ["Uma receita do Vanilla Delight, feita com ingredientes do Minecraft de sempre. Registrar exige apenas ter o item uma vez; nada é consumido. A receita e a estação de preparo estão no EMI."]
+			description: [
+				"Uma receita do Vanilla Delight, feita com ingredientes do Minecraft de sempre. A receita e a estação de preparo estão no EMI."
+			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
 			icon: "vanilladelight:glow_berries_candy"
@@ -872,7 +876,9 @@
 			y: 12.0d
 		}
 		{
-			description: ["Uma receita do Vanilla Delight, feita com ingredientes do Minecraft de sempre. Registrar exige apenas ter o item uma vez; nada é consumido. A receita e a estação de preparo estão no EMI."]
+			description: [
+				"Uma receita do Vanilla Delight, feita com ingredientes do Minecraft de sempre. A receita e a estação de preparo estão no EMI."
+			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
 			icon: "vanilladelight:sweet_berries_jam"
@@ -897,7 +903,9 @@
 			y: 12.0d
 		}
 		{
-			description: ["Uma receita do Vanilla Delight, feita com ingredientes do Minecraft de sempre. Registrar exige apenas ter o item uma vez; nada é consumido. A receita e a estação de preparo estão no EMI."]
+			description: [
+				"Uma receita do Vanilla Delight, feita com ingredientes do Minecraft de sempre. A receita e a estação de preparo estão no EMI."
+			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
 			icon: "vanilladelight:glow_berries_jam"
@@ -922,7 +930,9 @@
 			y: 12.0d
 		}
 		{
-			description: ["Uma receita do Vanilla Delight, feita com ingredientes do Minecraft de sempre. Registrar exige apenas ter o item uma vez; nada é consumido. A receita e a estação de preparo estão no EMI."]
+			description: [
+				"Uma receita do Vanilla Delight, feita com ingredientes do Minecraft de sempre. A receita e a estação de preparo estão no EMI."
+			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
 			icon: "vanilladelight:golden_apple_cider"
@@ -947,7 +957,9 @@
 			y: 12.0d
 		}
 		{
-			description: ["Uma receita do Vanilla Delight, feita com ingredientes do Minecraft de sempre. Registrar exige apenas ter o item uma vez; nada é consumido. A receita e a estação de preparo estão no EMI."]
+			description: [
+				"Uma receita do Vanilla Delight, feita com ingredientes do Minecraft de sempre. A receita e a estação de preparo estão no EMI."
+			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
 			icon: "vanilladelight:carrot_cake"
@@ -972,7 +984,9 @@
 			y: 12.0d
 		}
 		{
-			description: ["Uma receita do Vanilla Delight, feita com ingredientes do Minecraft de sempre. Registrar exige apenas ter o item uma vez; nada é consumido. A receita e a estação de preparo estão no EMI."]
+			description: [
+				"Uma receita do Vanilla Delight, feita com ingredientes do Minecraft de sempre. A receita e a estação de preparo estão no EMI."
+			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
 			icon: "vanilladelight:honey_cake"
@@ -997,7 +1011,9 @@
 			y: 14.0d
 		}
 		{
-			description: ["Uma receita do Vanilla Delight, feita com ingredientes do Minecraft de sempre. Registrar exige apenas ter o item uma vez; nada é consumido. A receita e a estação de preparo estão no EMI."]
+			description: [
+				"Uma receita do Vanilla Delight, feita com ingredientes do Minecraft de sempre. A receita e a estação de preparo estão no EMI."
+			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
 			icon: "vanilladelight:melon_pie"
@@ -1022,7 +1038,9 @@
 			y: 14.0d
 		}
 		{
-			description: ["Uma receita do Vanilla Delight, feita com ingredientes do Minecraft de sempre. Registrar exige apenas ter o item uma vez; nada é consumido. A receita e a estação de preparo estão no EMI."]
+			description: [
+				"Uma receita do Vanilla Delight, feita com ingredientes do Minecraft de sempre. A receita e a estação de preparo estão no EMI."
+			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
 			icon: "vanilladelight:chorus_pie"
@@ -1047,7 +1065,9 @@
 			y: 14.0d
 		}
 		{
-			description: ["Uma receita do Vanilla Delight, feita com ingredientes do Minecraft de sempre. Registrar exige apenas ter o item uma vez; nada é consumido. A receita e a estação de preparo estão no EMI."]
+			description: [
+				"Uma receita do Vanilla Delight, feita com ingredientes do Minecraft de sempre. A receita e a estação de preparo estão no EMI."
+			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
 			icon: "vanilladelight:milky_pumpkin"
@@ -1072,7 +1092,9 @@
 			y: 14.0d
 		}
 		{
-			description: ["Uma receita do Vanilla Delight, feita com ingredientes do Minecraft de sempre. Registrar exige apenas ter o item uma vez; nada é consumido. A receita e a estação de preparo estão no EMI."]
+			description: [
+				"Uma receita do Vanilla Delight, feita com ingredientes do Minecraft de sempre. A receita e a estação de preparo estão no EMI."
+			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
 			icon: "vanilladelight:roasted_beets"
@@ -1097,7 +1119,9 @@
 			y: 14.0d
 		}
 		{
-			description: ["Uma receita do Vanilla Delight, feita com ingredientes do Minecraft de sempre. Registrar exige apenas ter o item uma vez; nada é consumido. A receita e a estação de preparo estão no EMI."]
+			description: [
+				"Uma receita do Vanilla Delight, feita com ingredientes do Minecraft de sempre. A receita e a estação de preparo estão no EMI."
+			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
 			icon: "vanilladelight:cooked_apple"

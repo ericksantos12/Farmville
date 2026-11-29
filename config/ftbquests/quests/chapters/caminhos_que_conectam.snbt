@@ -40,7 +40,7 @@
 			dependencies: ["7A0C100000000001"]
 			description: [
 				"Placas perto de um ponto do caminho viram destinos. Clique nela para ligar ao traçado e dar nome ao lugar."
-				"Com dois destinos ligados pela mesma estrada, dá para viajar de um ao outro. A tarefa pede apenas a placa."
+				"Com dois destinos ligados pela mesma estrada, dá para viajar de um ao outro."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -75,7 +75,6 @@
 			dependencies: ["7A0C100000000002"]
 			description: [
 				"Casa e vila, fazenda e porto, estação e mina: a primeira ligação muda o jeito de morar no mundo."
-				"O marco usa o avanço do próprio Via Romana, concedido ao conectar caminhos."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -103,7 +102,6 @@
 		{
 			description: [
 				"Uma malha de estradas de respeito. Pontes, calçadas e postes de luz são por conta do seu bom gosto."
-				"Usa o avanço do próprio mod. Não depende de ferrovia nem de nenhum outro capítulo."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -132,17 +130,10 @@
 		{
 			description: [
 				"Estrada boa é estrada usada. Viaje pelos seus caminhos até somar cinco quilômetros."
-				"Usa o avanço do próprio mod."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
-			icon: {
-				Count: 1
-				id: "minecraft:leather_boots"
-				tag: {
-					Damage: 0
-				}
-			}
+			icon: "minecraft:leather_boots"
 			id: "7A0C100000000005"
 			optional: true
 			rewards: [{

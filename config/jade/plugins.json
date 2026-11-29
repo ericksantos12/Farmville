@@ -51,9 +51,6 @@
     "painting": true,
     "chiseled_bookshelf": true
   },
-  "camerapture": {
-    "picture_frame": true
-  },
   "jadeaddons": {
     "equipment_requirement": ""
   },
@@ -66,6 +63,10 @@
     "exact_block": true,
     "goggles.detailed": false,
     "placard": true
+  },
+  "exposure": {
+    "lightroom": true,
+    "photograph_frame": true
   },
   "jadeaddons.lootr": {
     "info": true

@@ -11,7 +11,7 @@
 		{
 			description: [
 				"As bancadas do Chipped transformam um bloco comum em dezenas de variações, sem custo extra. A do pedreiro cuida de pedras e tijolos; a do carpinteiro, de madeiras."
-				"Escolha uma paleta de três ou quatro variações e repita pela construção. O livro não cataloga texturas: a coleção é a sua casa."
+				"Escolha uma paleta de três ou quatro variações e repita pela construção. A coleção é a sua casa."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -26,20 +26,20 @@
 			size: 1.0d
 			subtitle: "&bA — Aprendizado"
 			tasks: [
-				{
-					consume_items: false
-					id: "7A14200000000001"
-					item: "chipped:mason_table"
-					match_nbt: false
-					type: "item"
-				}
-				{
-					consume_items: false
-					id: "7A14200000000002"
-					item: "chipped:carpenters_table"
-					match_nbt: false
-					type: "item"
-				}
+			{
+				consume_items: false
+				id: "7A14200000000001"
+				item: "chipped:mason_table"
+				match_nbt: false
+				type: "item"
+			}
+			{
+				consume_items: false
+				id: "7A14200000000002"
+				item: "chipped:carpenters_table"
+				match_nbt: false
+				type: "item"
+			}
 			]
 			title: "&eMil jeitos de ser pedra"
 			x: 0.0d
@@ -49,7 +49,6 @@
 			dependencies: ["7A14100000000001"]
 			description: [
 				"Tear para lãs e tapetes, bancada de botânica para plantas, mesa de engenhocas para redstone e lanternas, e bancada de alquimia para vidros e brilhos."
-				"A tarefa registra posse, sem consumir: troca e presente também valem."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -65,34 +64,34 @@
 			size: 1.0d
 			subtitle: "&dC — Opcional"
 			tasks: [
-				{
-					consume_items: false
-					id: "7A14200000000003"
-					item: "chipped:loom_table"
-					match_nbt: false
-					type: "item"
-				}
-				{
-					consume_items: false
-					id: "7A14200000000004"
-					item: "chipped:botanist_workbench"
-					match_nbt: false
-					type: "item"
-				}
-				{
-					consume_items: false
-					id: "7A14200000000005"
-					item: "chipped:tinkering_table"
-					match_nbt: false
-					type: "item"
-				}
-				{
-					consume_items: false
-					id: "7A14200000000006"
-					item: "chipped:alchemy_bench"
-					match_nbt: false
-					type: "item"
-				}
+			{
+				consume_items: false
+				id: "7A14200000000003"
+				item: "chipped:loom_table"
+				match_nbt: false
+				type: "item"
+			}
+			{
+				consume_items: false
+				id: "7A14200000000004"
+				item: "chipped:botanist_workbench"
+				match_nbt: false
+				type: "item"
+			}
+			{
+				consume_items: false
+				id: "7A14200000000005"
+				item: "chipped:tinkering_table"
+				match_nbt: false
+				type: "item"
+			}
+			{
+				consume_items: false
+				id: "7A14200000000006"
+				item: "chipped:alchemy_bench"
+				match_nbt: false
+				type: "item"
+			}
 			]
 			title: "&dOficina de acabamentos"
 			x: 0.0d
@@ -101,17 +100,11 @@
 		{
 			description: [
 				"A vareta estende a face para a qual você olha, usando blocos do inventário. Paredes, pisos e telhados sobem em poucos cliques."
-				"A de madeira já ajuda; materiais melhores alcançam mais blocos por vez. A tarefa registra posse, sem consumir: troca e presente também valem."
+				"A de madeira já ajuda; materiais melhores alcançam mais blocos por vez."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
-			icon: {
-				Count: 1
-				id: "constructionstick:wooden_stick"
-				tag: {
-					Damage: 0
-				}
-			}
+			icon: "constructionstick:wooden_stick"
 			id: "7A14100000000003"
 			rewards: [{
 				id: "7A14300000000003"
@@ -124,13 +117,7 @@
 			tasks: [{
 				consume_items: false
 				id: "7A14200000000007"
-				item: {
-					Count: 1
-					id: "constructionstick:wooden_stick"
-					tag: {
-						Damage: 0
-					}
-				}
+				item: "constructionstick:wooden_stick"
 				match_nbt: false
 				type: "item"
 			}]
@@ -142,17 +129,10 @@
 			dependencies: ["7A14100000000003"]
 			description: [
 				"Mais alcance, mais durabilidade e espaço para melhorias."
-				"A tarefa registra posse, sem consumir: troca e presente também valem."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
-			icon: {
-				Count: 1
-				id: "constructionstick:iron_stick"
-				tag: {
-					Damage: 0
-				}
-			}
+			icon: "constructionstick:iron_stick"
 			id: "7A14100000000004"
 			optional: true
 			rewards: [{
@@ -166,13 +146,7 @@
 			tasks: [{
 				consume_items: false
 				id: "7A14200000000008"
-				item: {
-					Count: 1
-					id: "constructionstick:iron_stick"
-					tag: {
-						Damage: 0
-					}
-				}
+				item: "constructionstick:iron_stick"
 				match_nbt: false
 				type: "item"
 			}]
@@ -184,7 +158,7 @@
 			dependencies: ["7A14100000000004"]
 			description: [
 				"O molde angelical coloca blocos no ar, sem apoio. O de substituição troca o material de uma parede inteira sem derrubá-la: perfeito para mudar de paleta."
-				"Moldes se aplicam à vareta de ferro ou melhor. A tarefa registra posse, sem consumir: troca e presente também valem."
+				"Moldes se aplicam à vareta de ferro ou melhor."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -200,20 +174,20 @@
 			size: 1.0d
 			subtitle: "&dC — Opcional"
 			tasks: [
-				{
-					consume_items: false
-					id: "7A14200000000009"
-					item: "constructionstick:template_angel"
-					match_nbt: false
-					type: "item"
-				}
-				{
-					consume_items: false
-					id: "7A1420000000000A"
-					item: "constructionstick:template_replacement"
-					match_nbt: false
-					type: "item"
-				}
+			{
+				consume_items: false
+				id: "7A14200000000009"
+				item: "constructionstick:template_angel"
+				match_nbt: false
+				type: "item"
+			}
+			{
+				consume_items: false
+				id: "7A1420000000000A"
+				item: "constructionstick:template_replacement"
+				match_nbt: false
+				type: "item"
+			}
 			]
 			title: "&dKit de reforma"
 			x: 4.0d
@@ -222,7 +196,7 @@
 		{
 			description: [
 				"O Amendments melhora blocos que você já conhece. Lanternas podem ser presas na parede, vasos podem ser pendurados no teto e tapetes cobrem escadas e lajes."
-				"Também dá para misturar corantes no caldeirão e empilhar bolos. A tarefa pede só uma lanterna e um vaso para experimentar."
+				"Também dá para misturar corantes no caldeirão e empilhar bolos."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -237,20 +211,20 @@
 			size: 1.0d
 			subtitle: "&bA — Aprendizado"
 			tasks: [
-				{
-					consume_items: false
-					id: "7A1420000000000B"
-					item: "minecraft:lantern"
-					match_nbt: false
-					type: "item"
-				}
-				{
-					consume_items: false
-					id: "7A1420000000000C"
-					item: "minecraft:flower_pot"
-					match_nbt: false
-					type: "item"
-				}
+			{
+				consume_items: false
+				id: "7A1420000000000B"
+				item: "minecraft:lantern"
+				match_nbt: false
+				type: "item"
+			}
+			{
+				consume_items: false
+				id: "7A1420000000000C"
+				item: "minecraft:flower_pot"
+				match_nbt: false
+				type: "item"
+			}
 			]
 			title: "&eDetalhes que mudam tudo"
 			x: 8.0d
@@ -260,7 +234,6 @@
 			dependencies: ["7A14100000000006"]
 			description: [
 				"Coloque um bolo sobre outro para montar um bolo de dois andares. Uma vela em cima e está pronta a festa."
-				"A tarefa confere dois bolos no inventário; empilhar é a parte divertida."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -285,6 +258,133 @@
 			}]
 			title: "&dBolo de dois andares"
 			x: 8.0d
+			y: 2.0d
+		}
+		{
+			description: [
+				"O giz do Chalk desenha marcas em qualquer face de bloco: pontos e setas para riscar paredes e cômodos antes de construir, ou para sinalizar o caminho de volta numa caverna. Símbolos especiais, como casa, coração e caveira, vão sendo aprendidos pelo caminho."
+				"Há giz de todas as cores, feito com corante."
+			]
+			hide_details_until_startable: false
+			hide_text_until_complete: false
+			icon: "chalk:white_chalk"
+			id: "7A14100000000008"
+			rewards: [{
+				id: "7A14300000000008"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "&bA — Aprendizado"
+			tasks: [{
+				consume_items: false
+				id: "7A1420000000000E"
+				item: {
+					Count: 1
+					id: "itemfilters:tag"
+					tag: {
+						value: "chalk:chalks"
+					}
+				}
+				title: "Um giz de qualquer cor"
+				type: "item"
+			}]
+			title: "&eRiscando a planta"
+			x: 12.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7A14100000000008"]
+			description: [
+				"O estojo guarda vários gizes e desenha com o escolhido, sem lotar a hotbar. Clique com o botão direito no ar para abri-lo."
+			]
+			hide_details_until_startable: false
+			hide_text_until_complete: false
+			icon: "chalk:chalk_box"
+			id: "7A14100000000009"
+			optional: true
+			rewards: [{
+				id: "7A14300000000009"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "square"
+			size: 1.0d
+			subtitle: "&dC — Opcional"
+			tasks: [{
+				consume_items: false
+				id: "7A1420000000000F"
+				item: "chalk:chalk_box"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "&dEstojo de giz"
+			x: 12.0d
+			y: 2.0d
+		}
+		{
+			description: [
+				"O Sooty Chimneys traz chaminés de tijolo, pedra, barro, ferro, cobre e terracota que soltam fumaça levada pelo vento. Uma no telhado e a casa parece habitada mesmo de longe."
+				"As receitas usam carvão e estão no EMI."
+			]
+			hide_details_until_startable: false
+			hide_text_until_complete: false
+			icon: "sootychimneys:brick_chimney"
+			id: "7A1410000000000A"
+			rewards: [{
+				id: "7A1430000000000A"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "&bA — Aprendizado"
+			tasks: [{
+				consume_items: false
+				id: "7A14200000000010"
+				item: {
+					Count: 1
+					id: "itemfilters:tag"
+					tag: {
+						value: "sootychimneys:chimneys"
+					}
+				}
+				title: "Uma chaminé de qualquer material"
+				type: "item"
+			}]
+			title: "&eFumaça no telhado"
+			x: 16.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7A1410000000000A"]
+			description: [
+				"Com o tempo a chaminé acumula fuligem e escurece. Raspe com um machado para deixá-la limpa; às vezes sai corante preto."
+				"Se preferir o visual encardido, é só deixar como está."
+			]
+			hide_details_until_startable: false
+			hide_text_until_complete: false
+			icon: "sootychimneys:dirty_brick_chimney"
+			id: "7A1410000000000B"
+			optional: true
+			rewards: [{
+				id: "7A1430000000000B"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "square"
+			size: 1.0d
+			subtitle: "&dC — Opcional"
+			tasks: [{
+				advancement: "sootychimneys:adventure/just_dont_breathe_it_in"
+				criterion: ""
+				id: "7A14200000000011"
+				title: "Raspe a fuligem de uma chaminé"
+				type: "advancement"
+			}]
+			title: "&dLimpa-chaminés"
+			x: 16.0d
 			y: 2.0d
 		}
 	]

@@ -11,7 +11,6 @@
 		{
 			description: [
 				"No Brewin' and Chewin', o barril fermenta bebidas e conservas com o tempo. Encha com o líquido base, junte os ingredientes e espere."
-				"A tarefa detecta o barril colocado."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -40,7 +39,6 @@
 			dependencies: ["7A1C100000000001"]
 			description: [
 				"Cada receita pede uma temperatura. Barril de aquecimento, caixote de gelo, fogo ou gelo ao redor mudam o clima do barril; o painel dele mostra a faixa atual."
-				"A tarefa detecta o bloco de temperatura colocado junto ao barril."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -68,7 +66,6 @@
 		{
 			description: [
 				"Bebidas do barril se servem em canecas. Um porta-copos na mesa completa a taverna."
-				"A tarefa registra posse, sem consumir: troca e presente também valem."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -126,7 +123,6 @@
 			dependencies: ["7A1C100000000001"]
 			description: [
 				"O barril também coalha leite em rodas de queijo fresco. Coloque a roda no mundo e espere ela curar."
-				"Qualquer um dos dois queijos conta."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -155,7 +151,6 @@
 			dependencies: ["7A1C100000000005"]
 			description: [
 				"Depois de alguns dias no lugar, a roda fresca cura e pode ser fatiada em cunhas com a faca."
-				"O marco registra a roda de queijo dourado curada."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -183,7 +178,6 @@
 		{
 			description: [
 				"O queijo escarlate leva fungos do Nether e cura com um sabor bem mais forte."
-				"A tarefa registra posse, sem consumir: troca e presente também valem."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -213,7 +207,6 @@
 			dependencies: ["7A1C100000000006"]
 			description: [
 				"Queijo escarlate derretido numa panela no centro da mesa. Sirva em porções com pão."
-				"A tarefa registra a panela de fondue pronta."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -242,7 +235,6 @@
 		{
 			description: [
 				"Massa, molho, queijo e as coberturas que quiser. A pizza vai na mesa e se serve em fatias."
-				"A tarefa registra posse, sem consumir: troca e presente também valem."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -271,7 +263,6 @@
 		{
 			description: [
 				"Porta-copos sobre o balcão e um caixote de gelo atrás dele. O resto da decoração fica por conta do taverneiro."
-				"A tarefa registra posse, sem consumir: troca e presente também valem."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -287,27 +278,29 @@
 			size: 1.0d
 			subtitle: "&dC — Opcional"
 			tasks: [
-				{
-					consume_items: false
-					id: "7A1C20000000000A"
-					item: "brewinandchewin:coaster"
-					match_nbt: false
-					type: "item"
-				}
-				{
-					consume_items: false
-					id: "7A1C20000000000B"
-					item: "brewinandchewin:ice_crate"
-					match_nbt: false
-					type: "item"
-				}
+			{
+				consume_items: false
+				id: "7A1C20000000000A"
+				item: "brewinandchewin:coaster"
+				match_nbt: false
+				type: "item"
+			}
+			{
+				consume_items: false
+				id: "7A1C20000000000B"
+				item: "brewinandchewin:ice_crate"
+				match_nbt: false
+				type: "item"
+			}
 			]
 			title: "&dTaverna montada"
 			x: 8.0d
 			y: 0.0d
 		}
 		{
-			description: ["Uma bebida para a carta da taverna. Cada uma pede base, ingredientes e temperatura próprios no barril. Registrar exige apenas ter o item uma vez; nada é consumido. A receita e a estação de preparo estão no EMI."]
+			description: [
+				"Uma bebida para a carta da taverna. Cada uma pede base, ingredientes e temperatura próprios no barril. A receita e a estação de preparo estão no EMI."
+			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
 			icon: "brewinandchewin:beer"
@@ -332,7 +325,9 @@
 			y: 8.0d
 		}
 		{
-			description: ["Uma bebida para a carta da taverna. Cada uma pede base, ingredientes e temperatura próprios no barril. Registrar exige apenas ter o item uma vez; nada é consumido. A receita e a estação de preparo estão no EMI."]
+			description: [
+				"Uma bebida para a carta da taverna. Cada uma pede base, ingredientes e temperatura próprios no barril. A receita e a estação de preparo estão no EMI."
+			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
 			icon: "brewinandchewin:vodka"
@@ -357,7 +352,9 @@
 			y: 8.0d
 		}
 		{
-			description: ["Uma bebida para a carta da taverna. Cada uma pede base, ingredientes e temperatura próprios no barril. Registrar exige apenas ter o item uma vez; nada é consumido. A receita e a estação de preparo estão no EMI."]
+			description: [
+				"Uma bebida para a carta da taverna. Cada uma pede base, ingredientes e temperatura próprios no barril. A receita e a estação de preparo estão no EMI."
+			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
 			icon: "brewinandchewin:mead"
@@ -382,7 +379,9 @@
 			y: 8.0d
 		}
 		{
-			description: ["Uma bebida para a carta da taverna. Cada uma pede base, ingredientes e temperatura próprios no barril. Registrar exige apenas ter o item uma vez; nada é consumido. A receita e a estação de preparo estão no EMI."]
+			description: [
+				"Uma bebida para a carta da taverna. Cada uma pede base, ingredientes e temperatura próprios no barril. A receita e a estação de preparo estão no EMI."
+			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
 			icon: "brewinandchewin:rice_wine"
@@ -407,7 +406,9 @@
 			y: 8.0d
 		}
 		{
-			description: ["Uma bebida para a carta da taverna. Cada uma pede base, ingredientes e temperatura próprios no barril. Registrar exige apenas ter o item uma vez; nada é consumido. A receita e a estação de preparo estão no EMI."]
+			description: [
+				"Uma bebida para a carta da taverna. Cada uma pede base, ingredientes e temperatura próprios no barril. A receita e a estação de preparo estão no EMI."
+			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
 			icon: "brewinandchewin:egg_grog"
@@ -432,7 +433,9 @@
 			y: 8.0d
 		}
 		{
-			description: ["Uma bebida para a carta da taverna. Cada uma pede base, ingredientes e temperatura próprios no barril. Registrar exige apenas ter o item uma vez; nada é consumido. A receita e a estação de preparo estão no EMI."]
+			description: [
+				"Uma bebida para a carta da taverna. Cada uma pede base, ingredientes e temperatura próprios no barril. A receita e a estação de preparo estão no EMI."
+			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
 			icon: "brewinandchewin:strongroot_ale"
@@ -457,7 +460,9 @@
 			y: 8.0d
 		}
 		{
-			description: ["Uma bebida para a carta da taverna. Cada uma pede base, ingredientes e temperatura próprios no barril. Registrar exige apenas ter o item uma vez; nada é consumido. A receita e a estação de preparo estão no EMI."]
+			description: [
+				"Uma bebida para a carta da taverna. Cada uma pede base, ingredientes e temperatura próprios no barril. A receita e a estação de preparo estão no EMI."
+			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
 			icon: "brewinandchewin:saccharine_rum"
@@ -482,7 +487,9 @@
 			y: 8.0d
 		}
 		{
-			description: ["Uma bebida para a carta da taverna. Cada uma pede base, ingredientes e temperatura próprios no barril. Registrar exige apenas ter o item uma vez; nada é consumido. A receita e a estação de preparo estão no EMI."]
+			description: [
+				"Uma bebida para a carta da taverna. Cada uma pede base, ingredientes e temperatura próprios no barril. A receita e a estação de preparo estão no EMI."
+			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
 			icon: "brewinandchewin:pale_jane"
@@ -507,7 +514,9 @@
 			y: 8.0d
 		}
 		{
-			description: ["Uma bebida para a carta da taverna. Cada uma pede base, ingredientes e temperatura próprios no barril. Registrar exige apenas ter o item uma vez; nada é consumido. A receita e a estação de preparo estão no EMI."]
+			description: [
+				"Uma bebida para a carta da taverna. Cada uma pede base, ingredientes e temperatura próprios no barril. A receita e a estação de preparo estão no EMI."
+			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
 			icon: "brewinandchewin:salty_folly"
@@ -532,7 +541,9 @@
 			y: 10.0d
 		}
 		{
-			description: ["Uma bebida para a carta da taverna. Cada uma pede base, ingredientes e temperatura próprios no barril. Registrar exige apenas ter o item uma vez; nada é consumido. A receita e a estação de preparo estão no EMI."]
+			description: [
+				"Uma bebida para a carta da taverna. Cada uma pede base, ingredientes e temperatura próprios no barril. A receita e a estação de preparo estão no EMI."
+			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
 			icon: "brewinandchewin:steel_toe_stout"
@@ -557,7 +568,9 @@
 			y: 10.0d
 		}
 		{
-			description: ["Uma bebida para a carta da taverna. Cada uma pede base, ingredientes e temperatura próprios no barril. Registrar exige apenas ter o item uma vez; nada é consumido. A receita e a estação de preparo estão no EMI."]
+			description: [
+				"Uma bebida para a carta da taverna. Cada uma pede base, ingredientes e temperatura próprios no barril. A receita e a estação de preparo estão no EMI."
+			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
 			icon: "brewinandchewin:glittering_grenadine"
@@ -582,7 +595,9 @@
 			y: 10.0d
 		}
 		{
-			description: ["Uma bebida para a carta da taverna. Cada uma pede base, ingredientes e temperatura próprios no barril. Registrar exige apenas ter o item uma vez; nada é consumido. A receita e a estação de preparo estão no EMI."]
+			description: [
+				"Uma bebida para a carta da taverna. Cada uma pede base, ingredientes e temperatura próprios no barril. A receita e a estação de preparo estão no EMI."
+			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
 			icon: "brewinandchewin:bloody_mary"
@@ -607,7 +622,9 @@
 			y: 10.0d
 		}
 		{
-			description: ["Uma bebida para a carta da taverna. Cada uma pede base, ingredientes e temperatura próprios no barril. Registrar exige apenas ter o item uma vez; nada é consumido. A receita e a estação de preparo estão no EMI."]
+			description: [
+				"Uma bebida para a carta da taverna. Cada uma pede base, ingredientes e temperatura próprios no barril. A receita e a estação de preparo estão no EMI."
+			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
 			icon: "brewinandchewin:red_rum"
@@ -632,7 +649,9 @@
 			y: 10.0d
 		}
 		{
-			description: ["Uma bebida para a carta da taverna. Cada uma pede base, ingredientes e temperatura próprios no barril. Registrar exige apenas ter o item uma vez; nada é consumido. A receita e a estação de preparo estão no EMI."]
+			description: [
+				"Uma bebida para a carta da taverna. Cada uma pede base, ingredientes e temperatura próprios no barril. A receita e a estação de preparo estão no EMI."
+			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
 			icon: "brewinandchewin:withering_dross"
@@ -657,7 +676,9 @@
 			y: 10.0d
 		}
 		{
-			description: ["Uma bebida para a carta da taverna. Cada uma pede base, ingredientes e temperatura próprios no barril. Registrar exige apenas ter o item uma vez; nada é consumido. A receita e a estação de preparo estão no EMI."]
+			description: [
+				"Uma bebida para a carta da taverna. Cada uma pede base, ingredientes e temperatura próprios no barril. A receita e a estação de preparo estão no EMI."
+			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
 			icon: "brewinandchewin:dread_nog"
@@ -682,7 +703,9 @@
 			y: 10.0d
 		}
 		{
-			description: ["Uma bebida para a carta da taverna. Cada uma pede base, ingredientes e temperatura próprios no barril. Registrar exige apenas ter o item uma vez; nada é consumido. A receita e a estação de preparo estão no EMI."]
+			description: [
+				"Uma bebida para a carta da taverna. Cada uma pede base, ingredientes e temperatura próprios no barril. A receita e a estação de preparo estão no EMI."
+			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
 			icon: "brewinandchewin:kombucha"
@@ -707,7 +730,9 @@
 			y: 10.0d
 		}
 		{
-			description: ["Petiscos, conservas e pratos com queijo para acompanhar a bebida. Registrar exige apenas ter o item uma vez; nada é consumido. A receita e a estação de preparo estão no EMI."]
+			description: [
+				"Petiscos, conservas e pratos com queijo para acompanhar a bebida. A receita e a estação de preparo estão no EMI."
+			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
 			icon: "brewinandchewin:kimchi"
@@ -732,7 +757,9 @@
 			y: 14.0d
 		}
 		{
-			description: ["Petiscos, conservas e pratos com queijo para acompanhar a bebida. Registrar exige apenas ter o item uma vez; nada é consumido. A receita e a estação de preparo estão no EMI."]
+			description: [
+				"Petiscos, conservas e pratos com queijo para acompanhar a bebida. A receita e a estação de preparo estão no EMI."
+			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
 			icon: "brewinandchewin:jerky"
@@ -757,7 +784,9 @@
 			y: 14.0d
 		}
 		{
-			description: ["Petiscos, conservas e pratos com queijo para acompanhar a bebida. Registrar exige apenas ter o item uma vez; nada é consumido. A receita e a estação de preparo estão no EMI."]
+			description: [
+				"Petiscos, conservas e pratos com queijo para acompanhar a bebida. A receita e a estação de preparo estão no EMI."
+			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
 			icon: "brewinandchewin:pickled_pickles"
@@ -782,7 +811,9 @@
 			y: 14.0d
 		}
 		{
-			description: ["Petiscos, conservas e pratos com queijo para acompanhar a bebida. Registrar exige apenas ter o item uma vez; nada é consumido. A receita e a estação de preparo estão no EMI."]
+			description: [
+				"Petiscos, conservas e pratos com queijo para acompanhar a bebida. A receita e a estação de preparo estão no EMI."
+			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
 			icon: "brewinandchewin:kippers"
@@ -807,7 +838,9 @@
 			y: 14.0d
 		}
 		{
-			description: ["Petiscos, conservas e pratos com queijo para acompanhar a bebida. Registrar exige apenas ter o item uma vez; nada é consumido. A receita e a estação de preparo estão no EMI."]
+			description: [
+				"Petiscos, conservas e pratos com queijo para acompanhar a bebida. A receita e a estação de preparo estão no EMI."
+			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
 			icon: "brewinandchewin:cocoa_fudge"
@@ -832,7 +865,9 @@
 			y: 14.0d
 		}
 		{
-			description: ["Petiscos, conservas e pratos com queijo para acompanhar a bebida. Registrar exige apenas ter o item uma vez; nada é consumido. A receita e a estação de preparo estão no EMI."]
+			description: [
+				"Petiscos, conservas e pratos com queijo para acompanhar a bebida. A receita e a estação de preparo estão no EMI."
+			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
 			icon: "brewinandchewin:vegetable_omelet"
@@ -857,7 +892,9 @@
 			y: 14.0d
 		}
 		{
-			description: ["Petiscos, conservas e pratos com queijo para acompanhar a bebida. Registrar exige apenas ter o item uma vez; nada é consumido. A receita e a estação de preparo estão no EMI."]
+			description: [
+				"Petiscos, conservas e pratos com queijo para acompanhar a bebida. A receita e a estação de preparo estão no EMI."
+			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
 			icon: "brewinandchewin:cheesy_pasta"
@@ -882,7 +919,9 @@
 			y: 14.0d
 		}
 		{
-			description: ["Petiscos, conservas e pratos com queijo para acompanhar a bebida. Registrar exige apenas ter o item uma vez; nada é consumido. A receita e a estação de preparo estão no EMI."]
+			description: [
+				"Petiscos, conservas e pratos com queijo para acompanhar a bebida. A receita e a estação de preparo estão no EMI."
+			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
 			icon: "brewinandchewin:creamy_onion_soup"
@@ -907,7 +946,9 @@
 			y: 14.0d
 		}
 		{
-			description: ["Petiscos, conservas e pratos com queijo para acompanhar a bebida. Registrar exige apenas ter o item uma vez; nada é consumido. A receita e a estação de preparo estão no EMI."]
+			description: [
+				"Petiscos, conservas e pratos com queijo para acompanhar a bebida. A receita e a estação de preparo estão no EMI."
+			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
 			icon: "brewinandchewin:scarlet_pierogi"
@@ -932,7 +973,9 @@
 			y: 16.0d
 		}
 		{
-			description: ["Petiscos, conservas e pratos com queijo para acompanhar a bebida. Registrar exige apenas ter o item uma vez; nada é consumido. A receita e a estação de preparo estão no EMI."]
+			description: [
+				"Petiscos, conservas e pratos com queijo para acompanhar a bebida. A receita e a estação de preparo estão no EMI."
+			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
 			icon: "brewinandchewin:horror_lasagna"
@@ -957,7 +1000,9 @@
 			y: 16.0d
 		}
 		{
-			description: ["Petiscos, conservas e pratos com queijo para acompanhar a bebida. Registrar exige apenas ter o item uma vez; nada é consumido. A receita e a estação de preparo estão no EMI."]
+			description: [
+				"Petiscos, conservas e pratos com queijo para acompanhar a bebida. A receita e a estação de preparo estão no EMI."
+			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
 			icon: "brewinandchewin:quiche"
@@ -982,7 +1027,9 @@
 			y: 16.0d
 		}
 		{
-			description: ["Petiscos, conservas e pratos com queijo para acompanhar a bebida. Registrar exige apenas ter o item uma vez; nada é consumido. A receita e a estação de preparo estão no EMI."]
+			description: [
+				"Petiscos, conservas e pratos com queijo para acompanhar a bebida. A receita e a estação de preparo estão no EMI."
+			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
 			icon: "brewinandchewin:ham_and_cheese_sandwich"
@@ -1007,7 +1054,9 @@
 			y: 16.0d
 		}
 		{
-			description: ["Petiscos, conservas e pratos com queijo para acompanhar a bebida. Registrar exige apenas ter o item uma vez; nada é consumido. A receita e a estação de preparo estão no EMI."]
+			description: [
+				"Petiscos, conservas e pratos com queijo para acompanhar a bebida. A receita e a estação de preparo estão no EMI."
+			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
 			icon: "brewinandchewin:sweet_berry_jam"
@@ -1032,7 +1081,9 @@
 			y: 16.0d
 		}
 		{
-			description: ["Petiscos, conservas e pratos com queijo para acompanhar a bebida. Registrar exige apenas ter o item uma vez; nada é consumido. A receita e a estação de preparo estão no EMI."]
+			description: [
+				"Petiscos, conservas e pratos com queijo para acompanhar a bebida. A receita e a estação de preparo estão no EMI."
+			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
 			icon: "brewinandchewin:glow_berry_marmalade"
@@ -1057,7 +1108,9 @@
 			y: 16.0d
 		}
 		{
-			description: ["Petiscos, conservas e pratos com queijo para acompanhar a bebida. Registrar exige apenas ter o item uma vez; nada é consumido. A receita e a estação de preparo estão no EMI."]
+			description: [
+				"Petiscos, conservas e pratos com queijo para acompanhar a bebida. A receita e a estação de preparo estão no EMI."
+			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
 			icon: "brewinandchewin:apple_jelly"

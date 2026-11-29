@@ -11,7 +11,7 @@
 		{
 			description: [
 				"Os portais de passagem levam às ilhas externas. Jogue uma pérola do Ender dentro dele para atravessar."
-				"O Endercon redesenha o End: ilhas maiores, cavernas, pilares e ruínas. A tarefa detecta a travessia."
+				"O Endercon redesenha o End: ilhas maiores, cavernas, pilares e ruínas."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -39,7 +39,6 @@
 		{
 			description: [
 				"Os Hallows são as terras altas do novo End: pilares, lâmpadas pendentes e um silêncio comprido."
-				"A tarefa detecta a visita ao bioma."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -67,7 +66,6 @@
 		{
 			description: [
 				"Na fronteira, as ilhas se desfazem em pedaços sobre o nada. Leve blocos, pérolas e cuidado."
-				"A tarefa detecta a visita ao bioma."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -95,7 +93,6 @@
 		{
 			description: [
 				"Ruínas espalhadas pelas ilhas guardam barris com suprimentos de outros viajantes."
-				"A tarefa detecta a chegada à estrutura."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -123,7 +120,6 @@
 		{
 			description: [
 				"Torres roxas, shulkers nas paredes e, com sorte, um navio ancorado no ar."
-				"A tarefa detecta a chegada à estrutura."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -152,17 +148,10 @@
 			dependencies: ["7A19100000000005"]
 			description: [
 				"A élitra espera no navio do End. Depois dela, o mundo inteiro fica a um salto de distância."
-				"A tarefa registra posse, sem consumir: troca e presente também valem."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
-			icon: {
-				Count: 1
-				id: "minecraft:elytra"
-				tag: {
-					Damage: 0
-				}
-			}
+			icon: "minecraft:elytra"
 			id: "7A19100000000006"
 			optional: true
 			rewards: [{
@@ -176,13 +165,7 @@
 			tasks: [{
 				consume_items: false
 				id: "7A19200000000006"
-				item: {
-					Count: 1
-					id: "minecraft:elytra"
-					tag: {
-						Damage: 0
-					}
-				}
+				item: "minecraft:elytra"
 				match_nbt: false
 				type: "item"
 			}]
@@ -193,7 +176,6 @@
 		{
 			description: [
 				"Duas cascas e um baú fazem uma caixa de shulker, que guarda o conteúdo ao ser quebrada."
-				"A tarefa pede as duas cascas."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -223,7 +205,7 @@
 		{
 			description: [
 				"Flores de coro crescem em pedra do End em qualquer dimensão. Leve as duas para casa e plante um pomar esquisito."
-				"Projeto sugerido: uma ponte entre ilhas ou um observatório sobre o vazio. O livro não mede a obra; a vista é a recompensa."
+				"Projeto sugerido: uma ponte entre ilhas ou um observatório sobre o vazio. A vista é a recompensa."
 			]
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -239,21 +221,21 @@
 			size: 1.0d
 			subtitle: "&dC — Opcional"
 			tasks: [
-				{
-					consume_items: false
-					id: "7A19200000000008"
-					item: "minecraft:chorus_flower"
-					match_nbt: false
-					type: "item"
-				}
-				{
-					consume_items: false
-					count: 16L
-					id: "7A19200000000009"
-					item: "minecraft:end_stone"
-					match_nbt: false
-					type: "item"
-				}
+			{
+				consume_items: false
+				id: "7A19200000000008"
+				item: "minecraft:chorus_flower"
+				match_nbt: false
+				type: "item"
+			}
+			{
+				consume_items: false
+				count: 16L
+				id: "7A19200000000009"
+				item: "minecraft:end_stone"
+				match_nbt: false
+				type: "item"
+			}
 			]
 			title: "&dPomar do vazio"
 			x: 2.0d
