@@ -1,5 +1,11 @@
 # Changelog
 
+## [Unreleased]
+
+### Receitas
+
+- O **Andaime** agora também pode ser feito com gravetos: 6 gravetos e 1 linha, no mesmo formato da receita de bambu, rendem 4 andaimes. A receita de bambu continua rendendo 6.
+
 ## [1.7.0]
 
 ### Mods novos
