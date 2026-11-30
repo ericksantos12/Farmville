@@ -125,3 +125,12 @@ config/fancymenu/custom_gui_screens.txt
 
 # FancyMenu: opções distribuídas com o pack (Modo Modpack ligado)
 !config/fancymenu/options.txt
+
+# Gerados em tempo de execução
+config/crash_assistant/modlist.json
+config/fancymenu/layout_editor/
+config/konkrete/
+data/scholar_loaded_built_in_resource_packs.dat
+
+# Exposure: fotos tiradas no jogo
+exposures/
